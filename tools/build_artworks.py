@@ -61,8 +61,8 @@ OIL_ORDER = [
 # never carry a sold price: sold prices live in Joshua's private records.
 KNOWN_FACTS = {
     "desert-jewel-bloom-1": (24, 36, "Oil on linen", "sold", None, None),
-    "desert-jewel-bloom-2": (24, 36, "Oil on linen", "price_to_decide", None, None),
-    "desert-jewel-bloom-3": (24, 36, "Oil on linen", "price_to_decide", None, None),
+    "desert-jewel-bloom-2": (24, 36, "Oil on linen", "available", None, 8000),
+    "desert-jewel-bloom-3": (24, 36, "Oil on linen", "available", None, 8000),
     "violet-wanderer": (24, 18, "Oil on linen", "sold", None, None),
     "endless-expanse": (16, 20, "Oil on linen", "sold", None, None),
     "solitude-in-the-red-sands": (16, 12, "Oil on linen", "sold", None, None),
