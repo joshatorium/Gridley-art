@@ -87,6 +87,14 @@ KNOWN_FACTS = {
     "toms-thumb": (16, 12, "Oil on linen", "available", None, 1300),
     "bloom-and-solitude": (24, 18, "Oil on linen", "available", None, 4000),
     "evolving-voyage": (30, 24, "Oil on linen", "available", None, 6500),
+    # Adventures Sparrow Ziggy acrylics — Joshua 2026-11-28: all 16x20
+    # acrylic on canvas, $1,600. Photos are landscape, so width 20, height 16.
+    "adventures-sparrow-ziggy-saguaro-walk-arizona": (20, 16, "Acrylic on canvas", "available", None, 1600),
+    "adventures-sparrow-ziggy-prismatic-aspen-trees": (20, 16, "Acrylic on canvas", "available", None, 1600),
+    "adventures-sparrow-ziggy-prismatic-sedona-views": (20, 16, "Acrylic on canvas", "available", None, 1600),
+    "adventures-sparrow-ziggy-prismatic-tonto-national-forest": (20, 16, "Acrylic on canvas", "available", None, 1600),
+    "adventures-sparrow-ziggy-the-rim-arizona": (20, 16, "Acrylic on canvas", "available", None, 1600),
+    "adventures-sparrow-ziggy-prismatic-horton-creek": (20, 16, "Acrylic on canvas", "available", None, 1600),
 }
 
 # The five works first put on the site: id -> (width, height, status, sold_price)
@@ -182,8 +190,8 @@ def main():
             works.append(w)
             print(f"moved to Acrylics: {w['title']}")
         else:
-            works.append(work_from_manifest(e, "acrylics", "Acrylic painting",
-                                            e["pixel_width"], e["pixel_height"]))
+            works.append(apply_facts(work_from_manifest(e, "acrylics", "Acrylic painting",
+                                            e["pixel_width"], e["pixel_height"])))
     for e in gouache:
         flag = e.get("flag") or ""
         if any(f in flag for f in EXCLUDED_FLAGS):
