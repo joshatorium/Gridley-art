@@ -274,19 +274,19 @@
       "gallery": "oil"
     },
     {
-      "description": "Original oil painting by Joshua Patrick Gridley.",
-      "height": null,
+      "description": "Original oil on linen by Joshua Patrick Gridley. Sold.",
+      "height": 18,
       "id": "the-gold",
       "image": "images/the-gold.jpg",
-      "medium": "Oil painting",
+      "medium": "Oil on linen",
       "price": null,
       "photo_width": 1280,
       "photo_height": 1600,
       "shop_url": "https://joshatorium.com",
       "sold_price": null,
-      "status": "price_to_decide",
+      "status": "sold",
       "title": "The Gold",
-      "width": null,
+      "width": 24,
       "gallery": "oil"
     },
     {
