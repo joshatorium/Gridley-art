@@ -95,6 +95,15 @@ KNOWN_FACTS = {
     "adventures-sparrow-ziggy-prismatic-tonto-national-forest": (20, 16, "Acrylic on canvas", "available", None, 1600),
     "adventures-sparrow-ziggy-the-rim-arizona": (20, 16, "Acrylic on canvas", "available", None, 1600),
     "adventures-sparrow-ziggy-prismatic-horton-creek": (20, 16, "Acrylic on canvas", "available", None, 1600),
+    # Saguaro Serenade — Joshua 2026-11-28: all 24x18. Photos are portrait,
+    # so width 18, height 24. 1, 2, 3 are acrylic on wood panel and sold;
+    # 4 is acrylic on canvas and sold; 5 and 6 are acrylic on canvas, $2,160.
+    "saguaro-serenade-1": (18, 24, "Acrylic on wood panel", "sold", None, None),
+    "saguaro-serenade-2": (18, 24, "Acrylic on wood panel", "sold", None, None),
+    "saguaro-serenade-3": (18, 24, "Acrylic on wood panel", "sold", None, None),
+    "saguaro-serenade-4": (18, 24, "Acrylic on canvas", "sold", None, None),
+    "saguaro-serenade-5": (18, 24, "Acrylic on canvas", "available", None, 2160),
+    "saguaro-serenade-6": (18, 24, "Acrylic on canvas", "available", None, 2160),
 }
 
 # The five works first put on the site: id -> (width, height, status, sold_price)
