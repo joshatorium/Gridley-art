@@ -89,7 +89,7 @@ KNOWN_FACTS = {
     "evolving-voyage": (30, 24, "Oil on linen", "available", None, 6500),
     # Adventures Sparrow Ziggy acrylics — Joshua 2026-11-28: all 16x20
     # acrylic on canvas, $1,600. Photos are landscape, so width 20, height 16.
-    "adventures-sparrow-ziggy-saguaro-walk-arizona": (20, 16, "Acrylic on canvas", "available", None, 1600),
+    "adventures-sparrow-ziggy-saguaro-walk-arizona": (20, 16, "Acrylic on canvas", "sold", None, None),
     "adventures-sparrow-ziggy-prismatic-aspen-trees": (20, 16, "Acrylic on canvas", "available", None, 1600),
     "adventures-sparrow-ziggy-prismatic-sedona-views": (20, 16, "Acrylic on canvas", "available", None, 1600),
     "adventures-sparrow-ziggy-prismatic-tonto-national-forest": (20, 16, "Acrylic on canvas", "available", None, 1600),
@@ -110,6 +110,14 @@ KNOWN_FACTS = {
     # acrylic on wood panel, sold. Photos are landscape, so width 24, height 18.
     "the-great-tree": (24, 18, "Acrylic on wood panel", "sold", None, None),
     "the-desert-highway": (24, 18, "Acrylic on wood panel", "sold", None, None),
+    # Sold, size and medium not yet given — Joshua 2026-11-28. The None size
+    # keeps "Size to be added" on the page; the build stays reproducible.
+    "desert-serenity": (None, None, "Acrylic painting", "sold", None, None),
+    "red-mountain-bloom": (None, None, "Acrylic painting", "sold", None, None),
+    "superstition-in-prismatic": (None, None, "Acrylic painting", "sold", None, None),
+    "red-rock-in-prismatic-in-bloom": (None, None, "Acrylic painting", "sold", None, None),
+    "prismatic-rider": (None, None, "Acrylic painting", "sold", None, None),
+    "desert-dreamscapes-a-cowboys-odyssey": (None, None, "Acrylic painting", "sold", None, None),
 }
 
 # The five works first put on the site: id -> (width, height, status, sold_price)

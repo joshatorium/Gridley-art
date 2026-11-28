@@ -498,17 +498,17 @@
       "gallery": "oil"
     },
     {
-      "description": "Original acrylic on canvas by Joshua Patrick Gridley.",
+      "description": "Original acrylic on canvas by Joshua Patrick Gridley. Sold.",
       "height": 16,
       "id": "adventures-sparrow-ziggy-saguaro-walk-arizona",
       "image": "images/adventures-sparrow-ziggy-saguaro-walk-arizona.jpg",
       "medium": "Acrylic on canvas",
-      "price": 1600,
+      "price": null,
       "photo_width": 1920,
       "photo_height": 1536,
       "shop_url": "https://joshatorium.com",
       "sold_price": null,
-      "status": "available",
+      "status": "sold",
       "title": "Adventures Sparrow Ziggy Saguaro Walk Arizona",
       "width": 20,
       "gallery": "acrylics"
@@ -898,7 +898,7 @@
       "gallery": "acrylics"
     },
     {
-      "description": "Original acrylic painting by Joshua Patrick Gridley.",
+      "description": "Original acrylic painting by Joshua Patrick Gridley. Sold.",
       "height": null,
       "id": "desert-dreamscapes-a-cowboys-odyssey",
       "image": "images/desert-dreamscapes-a-cowboys-odyssey.jpg",
@@ -908,7 +908,7 @@
       "photo_height": 1920,
       "shop_url": "https://joshatorium.com",
       "sold_price": null,
-      "status": "price_to_decide",
+      "status": "sold",
       "title": "Desert Dreamscapes a Cowboys Odyssey",
       "width": null,
       "gallery": "acrylics"
@@ -930,7 +930,7 @@
       "photo_height": 1920
     },
     {
-      "description": "Original acrylic painting by Joshua Patrick Gridley.",
+      "description": "Original acrylic painting by Joshua Patrick Gridley. Sold.",
       "height": null,
       "id": "prismatic-rider",
       "image": "images/prismatic-rider.jpg",
@@ -940,7 +940,7 @@
       "photo_height": 1920,
       "shop_url": "https://joshatorium.com",
       "sold_price": null,
-      "status": "price_to_decide",
+      "status": "sold",
       "title": "Prismatic Rider",
       "width": null,
       "gallery": "acrylics"
@@ -978,7 +978,7 @@
       "gallery": "acrylics"
     },
     {
-      "description": "Original acrylic painting by Joshua Patrick Gridley.",
+      "description": "Original acrylic painting by Joshua Patrick Gridley. Sold.",
       "height": null,
       "id": "red-rock-in-prismatic-in-bloom",
       "image": "images/red-rock-in-prismatic-in-bloom.jpg",
@@ -988,7 +988,7 @@
       "photo_height": 1536,
       "shop_url": "https://joshatorium.com",
       "sold_price": null,
-      "status": "price_to_decide",
+      "status": "sold",
       "title": "Red Rock in Prismatic in Bloom",
       "width": null,
       "gallery": "acrylics"
@@ -1026,7 +1026,7 @@
       "gallery": "acrylics"
     },
     {
-      "description": "Original acrylic painting by Joshua Patrick Gridley.",
+      "description": "Original acrylic painting by Joshua Patrick Gridley. Sold.",
       "height": null,
       "id": "superstition-in-prismatic",
       "image": "images/superstition-in-prismatic.jpg",
@@ -1036,13 +1036,13 @@
       "photo_height": 1600,
       "shop_url": "https://joshatorium.com",
       "sold_price": null,
-      "status": "price_to_decide",
+      "status": "sold",
       "title": "Superstition in Prismatic",
       "width": null,
       "gallery": "acrylics"
     },
     {
-      "description": "Original acrylic painting by Joshua Patrick Gridley.",
+      "description": "Original acrylic painting by Joshua Patrick Gridley. Sold.",
       "height": null,
       "id": "red-mountain-bloom",
       "image": "images/red-mountain-bloom.jpg",
@@ -1052,13 +1052,13 @@
       "photo_height": 2000,
       "shop_url": "https://joshatorium.com",
       "sold_price": null,
-      "status": "price_to_decide",
+      "status": "sold",
       "title": "Red Mountain Bloom",
       "width": null,
       "gallery": "acrylics"
     },
     {
-      "description": "Original acrylic painting by Joshua Patrick Gridley.",
+      "description": "Original acrylic painting by Joshua Patrick Gridley. Sold.",
       "height": null,
       "id": "desert-serenity",
       "image": "images/desert-serenity.jpg",
@@ -1068,7 +1068,7 @@
       "photo_height": 1536,
       "shop_url": "https://joshatorium.com",
       "sold_price": null,
-      "status": "price_to_decide",
+      "status": "sold",
       "title": "Desert Serenity",
       "width": null,
       "gallery": "acrylics"
