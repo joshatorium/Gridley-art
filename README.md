@@ -49,7 +49,7 @@ do not end with a single orphaned word.
 | `about.html` | About Joshua — short, only verified facts |
 | `contact.html` | Enquiry form (placeholder endpoint — see below), email + Instagram links |
 | `artwork.html` | Template page: `artwork.html?id=<work-id>`, renders from `artworks.json` |
-| `artwork-<id>.html` × 5 | One static, SEO-ready page per work (generated — see below) |
+| `artwork-<id>.html` × 68 | One static, SEO-ready page per work (generated — see below) |
 | `artworks.json` | **The single data file — edit this to add or change a work** |
 | `site.js` | Small script that renders the gallery grid and the template page |
 | `styles.css` | All styles; no framework |
@@ -125,7 +125,7 @@ The biblical works in progress are **not** on this site, as decided.
 
 ## Still placeholders — do not publish until these are filled
 
-1. **Photos.** Done 2026-11-28. Real photos are in `images/` (web versions 201–251 KB each, originals in `images/originals/` locally only, not in the repo). See `images/README.md` for source Drive IDs. Orientation settled 2026-11-28: Joshua confirmed the photos are right, sizes were swapped for Companions (18 × 24), Prismatic (24 × 18), and Golden Trail (24 × 18).
+1. **Photos.** Done 2026-11-28. Real photos are in `images/` (web versions 201–251 KB each, originals in `images/originals/` locally only, not in the repo). See `images/README.md` for source Drive IDs. Sizes are listed height by width, and the inch sides follow the photo: the long side of the photo takes the larger number (Joshua, 2026-11-28).
 2. **Email address.** Done 2026-11-28. `contact.html` now links to `mailto:jpg@joshatorium.com`, confirmed by Joshua.
 3. **Contact form.** `contact.html` posts to
    `https://formspree.io/f/REPLACE_WITH_YOUR_FORM_ID`. Replace that

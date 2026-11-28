@@ -50,9 +50,11 @@ def frame(w):
 
 
 def dims_text(w):
-    """'18 × 24 in' when the inch size is known, else 'Size to be added'."""
+    """Sizes are listed height by width, e.g. '36 × 24 in' for a 36 in tall,
+    24 in wide work. The stored width/height are the true horizontal and
+    vertical inches; the display order is height first, per Joshua."""
     if w.get("width") and w.get("height"):
-        return f"{w['width']} × {w['height']} in"
+        return f"{w['height']} × {w['width']} in"
     return "Size to be added"
 
 

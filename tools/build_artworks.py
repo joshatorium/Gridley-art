@@ -53,18 +53,22 @@ OIL_ORDER = [
 # Sizes and prices are added here only when Joshua gives them — never guessed.
 # Sold works never carry a sold price here: Joshua decided 2026-11-28 that sold
 # works show only "Sold". Sold prices live in his private records, not on the site.
+# Sizes are stored as true (width, height) inches. The site displays them
+# height by width. The inch sides follow the photo: the long side of the
+# photo takes the larger number (Joshua, 2026-11-28 — his spoken order may
+# have been height-first, so go by the image).
 KNOWN_FACTS = {
-    "desert-jewel-bloom-1": (36, 24, "Oil on linen", "sold", None),
-    "desert-jewel-bloom-2": (36, 24, "Oil on linen", "price_to_decide", None),
-    "desert-jewel-bloom-3": (36, 24, "Oil on linen", "price_to_decide", None),
-    "violet-wanderer": (18, 24, "Oil on linen", "sold", None),
-    "endless-expanse": (20, 16, "Oil on linen", "sold", None),
-    "solitude-in-the-red-sands": (16, 20, "Oil on linen", "sold", None),
-    "endless-expanse-2": (18, 24, "Oil on linen", "sold", None),
-    "rustic-elegance": (20, 16, "Oil on linen", "sold", None),
-    "the-gold": (24, 18, "Oil on linen", "sold", None),
-    "the-summit": (20, 16, "Oil on linen", "sold", None),
-    "hike-to-the-vortex": (20, 16, "Oil on linen", "sold", None),
+    "desert-jewel-bloom-1": (24, 36, "Oil on linen", "sold", None),
+    "desert-jewel-bloom-2": (24, 36, "Oil on linen", "price_to_decide", None),
+    "desert-jewel-bloom-3": (24, 36, "Oil on linen", "price_to_decide", None),
+    "violet-wanderer": (24, 18, "Oil on linen", "sold", None),
+    "endless-expanse": (16, 20, "Oil on linen", "sold", None),
+    "solitude-in-the-red-sands": (20, 16, "Oil on linen", "sold", None),
+    "endless-expanse-2": (24, 18, "Oil on linen", "sold", None),
+    "rustic-elegance": (16, 20, "Oil on linen", "sold", None),
+    "the-gold": (18, 24, "Oil on linen", "sold", None),
+    "the-summit": (16, 20, "Oil on linen", "sold", None),
+    "hike-to-the-vortex": (16, 20, "Oil on linen", "sold", None),
 }
 
 # The five works first put on the site: id -> (width, height, status, sold_price)

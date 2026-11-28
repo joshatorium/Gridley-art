@@ -15,7 +15,8 @@
     return "landscape";
   }
   function dimsText(w) {
-    return (w.width && w.height) ? (w.width + " × " + w.height + " in") : "Size to be added";
+    // Sizes are listed height by width, e.g. "36 × 24 in".
+    return (w.width && w.height) ? (w.height + " × " + w.width + " in") : "Size to be added";
   }
   // If the photo file exists it is shown; if not, the placeholder block
   // is shown instead (the onerror fallback swaps it in).

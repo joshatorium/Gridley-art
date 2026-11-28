@@ -3,7 +3,7 @@
   "works": [
     {
       "description": "Original oil on linen by Joshua Patrick Gridley. Sold.",
-      "height": 24,
+      "height": 36,
       "id": "desert-jewel-bloom-1",
       "image": "images/desert-jewel-bloom-1.jpg",
       "medium": "Oil on linen",
@@ -14,12 +14,12 @@
       "sold_price": null,
       "status": "sold",
       "title": "Desert Jewel Bloom 1",
-      "width": 36,
+      "width": 24,
       "gallery": "oil"
     },
     {
       "description": "Original oil on linen by Joshua Patrick Gridley.",
-      "height": 24,
+      "height": 36,
       "id": "desert-jewel-bloom-2",
       "image": "images/desert-jewel-bloom-2.jpg",
       "medium": "Oil on linen",
@@ -30,12 +30,12 @@
       "sold_price": null,
       "status": "price_to_decide",
       "title": "Desert Jewel Bloom 2",
-      "width": 36,
+      "width": 24,
       "gallery": "oil"
     },
     {
       "description": "Original oil on linen by Joshua Patrick Gridley.",
-      "height": 24,
+      "height": 36,
       "id": "desert-jewel-bloom-3",
       "image": "images/desert-jewel-bloom-3.jpg",
       "medium": "Oil on linen",
@@ -46,7 +46,7 @@
       "sold_price": null,
       "status": "price_to_decide",
       "title": "Desert Jewel Bloom 3",
-      "width": 36,
+      "width": 24,
       "gallery": "oil"
     },
     {
@@ -99,7 +99,7 @@
     },
     {
       "description": "Original oil on linen by Joshua Patrick Gridley. Sold.",
-      "height": 24,
+      "height": 18,
       "id": "violet-wanderer",
       "image": "images/violet-wanderer.jpg",
       "medium": "Oil on linen",
@@ -110,7 +110,7 @@
       "sold_price": null,
       "status": "sold",
       "title": "Violet Wanderer",
-      "width": 18,
+      "width": 24,
       "gallery": "oil"
     },
     {
@@ -179,7 +179,7 @@
     },
     {
       "description": "Original oil on linen by Joshua Patrick Gridley. Sold.",
-      "height": 16,
+      "height": 20,
       "id": "endless-expanse",
       "image": "images/endless-expanse.jpg",
       "medium": "Oil on linen",
@@ -190,12 +190,12 @@
       "sold_price": null,
       "status": "sold",
       "title": "Endless Expanse",
-      "width": 20,
+      "width": 16,
       "gallery": "oil"
     },
     {
       "description": "Original oil on linen by Joshua Patrick Gridley. Sold.",
-      "height": 24,
+      "height": 18,
       "id": "endless-expanse-2",
       "image": "images/endless-expanse-2.jpg",
       "medium": "Oil on linen",
@@ -206,12 +206,12 @@
       "sold_price": null,
       "status": "sold",
       "title": "Endless Expanse 2",
-      "width": 18,
+      "width": 24,
       "gallery": "oil"
     },
     {
       "description": "Original oil on linen by Joshua Patrick Gridley. Sold.",
-      "height": 20,
+      "height": 16,
       "id": "solitude-in-the-red-sands",
       "image": "images/solitude-in-the-red-sands.jpg",
       "medium": "Oil on linen",
@@ -222,7 +222,7 @@
       "sold_price": null,
       "status": "sold",
       "title": "Solitude in the Red Sands",
-      "width": 16,
+      "width": 20,
       "gallery": "oil"
     },
     {
@@ -259,7 +259,7 @@
     },
     {
       "description": "Original oil on linen by Joshua Patrick Gridley. Sold.",
-      "height": 16,
+      "height": 20,
       "id": "rustic-elegance",
       "image": "images/rustic-elegance.jpg",
       "medium": "Oil on linen",
@@ -270,12 +270,12 @@
       "sold_price": null,
       "status": "sold",
       "title": "Rustic Elegance",
-      "width": 20,
+      "width": 16,
       "gallery": "oil"
     },
     {
       "description": "Original oil on linen by Joshua Patrick Gridley. Sold.",
-      "height": 18,
+      "height": 24,
       "id": "the-gold",
       "image": "images/the-gold.jpg",
       "medium": "Oil on linen",
@@ -286,12 +286,12 @@
       "sold_price": null,
       "status": "sold",
       "title": "The Gold",
-      "width": 24,
+      "width": 18,
       "gallery": "oil"
     },
     {
       "description": "Original oil on linen by Joshua Patrick Gridley. Sold.",
-      "height": 16,
+      "height": 20,
       "id": "the-summit",
       "image": "images/the-summit.jpg",
       "medium": "Oil on linen",
@@ -302,7 +302,7 @@
       "sold_price": null,
       "status": "sold",
       "title": "The Summit",
-      "width": 20,
+      "width": 16,
       "gallery": "oil"
     },
     {
@@ -355,7 +355,7 @@
     },
     {
       "description": "Original oil on linen by Joshua Patrick Gridley. Sold.",
-      "height": 16,
+      "height": 20,
       "id": "hike-to-the-vortex",
       "image": "images/hike-to-the-vortex.jpg",
       "medium": "Oil on linen",
@@ -366,7 +366,7 @@
       "sold_price": null,
       "status": "sold",
       "title": "Hike to the Vortex",
-      "width": 20,
+      "width": 16,
       "gallery": "oil"
     },
     {
