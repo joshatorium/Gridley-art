@@ -4,13 +4,19 @@
 Usage (from the site folder):
     python3 tools/build_artworks.py
 
-Reads images/oils-manifest.json ({"works": [...]}) and
-images/acrylics-manifest.json ({"files": [...]}), and writes artworks.json.
+Reads images/oils-manifest.json ({"works": [...]}),
+images/acrylics-manifest.json ({"files": [...]}) and
+images/gouache-manifest.json ({"files": [...]}), and writes artworks.json.
 
 Rules, all from Joshua 2026-11-28:
 - Oil gallery = the 31 works from the Oils Drive folder only.
 - Acrylics gallery = the Acrylics Drive folder, minus the mug and the two
   Polaroids (flagged as not paintings, Joshua has not confirmed them).
+- Gouache gallery = the Gouache Drive folder (12 works, added 2026-11-28).
+  Eight are Adventures Sparrow Ziggy works; they are different files from
+  the Sparrow Ziggy works in Acrylics, so they are not duplicates.
+- Mixed Media gallery = the Mixed Media Drive folder (3 works, added
+  2026-11-28): The Primal Spark, The Birth of Light, Elemental Awakening.
 - The five works first put on the site are ACRYLIC, not oil. They move to
   the Acrylics gallery with their corrected sizes kept; Palo Verde Pathway
   stays Sold (no sold price is shown on the site, per Joshua 2026-11-28).
@@ -139,6 +145,8 @@ def apply_facts(w):
 def main():
     oils = json.loads((IMG / "oils-manifest.json").read_text())["works"]
     acrylics = json.loads((IMG / "acrylics-manifest.json").read_text())["files"]
+    gouache = json.loads((IMG / "gouache-manifest.json").read_text())["files"]
+    mixed_media = json.loads((IMG / "mixed-media-manifest.json").read_text())["files"]
     old = json.loads((ROOT / "artworks.json").read_text())
     old_by_id = {w["id"]: w for w in old["works"]}
 
@@ -176,6 +184,20 @@ def main():
         else:
             works.append(work_from_manifest(e, "acrylics", "Acrylic painting",
                                             e["pixel_width"], e["pixel_height"]))
+    for e in gouache:
+        flag = e.get("flag") or ""
+        if any(f in flag for f in EXCLUDED_FLAGS):
+            print(f"excluded (flagged, not a painting): {e['proposed_title']}")
+            continue
+        works.append(work_from_manifest(e, "gouache", "Gouache painting",
+                                        e["pixel_width"], e["pixel_height"]))
+    for e in mixed_media:
+        flag = e.get("flag") or ""
+        if any(f in flag for f in EXCLUDED_FLAGS):
+            print(f"excluded (flagged, not a painting): {e['proposed_title']}")
+            continue
+        works.append(work_from_manifest(e, "mixed-media", "Mixed media painting",
+                                        e["pixel_width"], e["pixel_height"]))
 
     data = {
         "_note": "The single file to edit to add or change a work. Set \"gallery\" to oil, acrylics, gouache or mixed-media. Sizes and prices for the 2026-11-28 batch are to be added later — never guess them. Palo Verde Pathway is the only sold work.",
@@ -185,7 +207,9 @@ def main():
     (ROOT / "artworks.json").write_text(json.dumps(data, indent=2) + "\n")
     n_oil = sum(1 for w in works if w["gallery"] == "oil")
     n_acr = sum(1 for w in works if w["gallery"] == "acrylics")
-    print(f"wrote artworks.json: {len(works)} works ({n_oil} Oil, {n_acr} Acrylics)")
+    n_gou = sum(1 for w in works if w["gallery"] == "gouache")
+    n_mix = sum(1 for w in works if w["gallery"] == "mixed-media")
+    print(f"wrote artworks.json: {len(works)} works ({n_oil} Oil, {n_acr} Acrylics, {n_gou} Gouache, {n_mix} Mixed Media)")
     missing_size = [w["title"] for w in works if w["width"] is None]
     print(f"works without an inch size yet: {len(missing_size)}")
 
