@@ -9,9 +9,10 @@ for prints and merchandise.
 
 ## Look
 
-Cathedral Light: dark `#0E0D0B`, Bone `#F2EDE3`, Candle Gold `#C5A880`,
-Cormorant Garamond titles, Inter body. Museum-quiet, no sliders, no
-pop-ups, no dead ends — every page has navigation and a next step
+Cathedral Light: white `#FFFFFF`, dark purple `#3B2A4D`, dark bronze-gold
+`#8A6D2F` (changed from dark Cathedral Light on 2026-11-28 at Joshua's
+request — white page, dark purple text), Cormorant Garamond titles, Inter body.
+Museum-quiet, no sliders, no pop-ups, no dead ends — every page has navigation and a next step
 (gallery / enquire / shop / about).
 
 Headings use balanced text wrapping (`text-wrap: balance`), so titles
