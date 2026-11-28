@@ -56,6 +56,7 @@ KNOWN_FACTS = {
     "desert-jewel-bloom-2": (36, 24, "Oil on linen", "price_to_decide", None),
     "desert-jewel-bloom-3": (36, 24, "Oil on linen", "price_to_decide", None),
     "violet-wanderer": (18, 24, "Oil on linen", "sold", None),
+    "endless-expanse": (20, 16, "Oil on linen", "sold", 2500),
 }
 
 # The five works first put on the site: id -> (width, height, status, sold_price)

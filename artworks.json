@@ -178,19 +178,19 @@
       "gallery": "oil"
     },
     {
-      "description": "Original oil painting by Joshua Patrick Gridley.",
-      "height": null,
+      "description": "Original oil on linen by Joshua Patrick Gridley. Sold.",
+      "height": 16,
       "id": "endless-expanse",
       "image": "images/endless-expanse.jpg",
-      "medium": "Oil painting",
+      "medium": "Oil on linen",
       "price": null,
       "photo_width": 1200,
       "photo_height": 1600,
       "shop_url": "https://joshatorium.com",
-      "sold_price": null,
-      "status": "price_to_decide",
+      "sold_price": 2500,
+      "status": "sold",
       "title": "Endless Expanse",
-      "width": null,
+      "width": 20,
       "gallery": "oil"
     },
     {
