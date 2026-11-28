@@ -46,7 +46,22 @@
   }
   function render(data) {
     var grid = document.getElementById("gallery-grid");
-    if (grid) grid.innerHTML = data.works.map(card).join("");
+    if (grid) {
+      var works = data.works;
+      if (grid.getAttribute("data-gallery")) {
+        works = works.filter(function (w) { return w.gallery === grid.getAttribute("data-gallery"); });
+      }
+      if (works.length) {
+        grid.innerHTML = works.map(card).join("");
+      } else {
+        grid.innerHTML = '<li><p>No works in this gallery yet. <a href="gallery-oil.html">See the Oil gallery</a> or <a href="contact.html">contact Joshua</a>.</p></li>';
+      }
+    }
+    var counts = document.querySelectorAll("[data-gallery-count]");
+    counts.forEach(function (el) {
+      var n = data.works.filter(function (w) { return w.gallery === el.getAttribute("data-gallery-count"); }).length;
+      el.textContent = n === 1 ? "1 work" : n === 0 ? "Coming soon" : n + " works";
+    });
     var select = document.getElementById("work-interest");
     if (select) {
       data.works.forEach(function (w) {
