@@ -98,19 +98,19 @@
       "gallery": "oil"
     },
     {
-      "description": "Original oil painting by Joshua Patrick Gridley.",
-      "height": null,
+      "description": "Original oil on linen by Joshua Patrick Gridley. Sold.",
+      "height": 24,
       "id": "violet-wanderer",
       "image": "images/violet-wanderer.jpg",
-      "medium": "Oil painting",
+      "medium": "Oil on linen",
       "price": null,
       "photo_width": 1600,
       "photo_height": 1200,
       "shop_url": "https://joshatorium.com",
       "sold_price": null,
-      "status": "price_to_decide",
+      "status": "sold",
       "title": "Violet Wanderer",
-      "width": null,
+      "width": 18,
       "gallery": "oil"
     },
     {
