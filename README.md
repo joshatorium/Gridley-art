@@ -5,7 +5,7 @@ paintings. No shop or checkout here — this site shows the originals and
 sends buyers to enquire, or to [joshatorium.com](https://joshatorium.com)
 for prints and merchandise.
 
-**Status: DRAFT — pushed to GitHub (joshatorium/Gridley-art, main), photos in the repo, not yet live on Cloudflare Pages.** Email is done (jpg@joshatorium.com). The contact-form endpoint is still a placeholder (see below).
+**Status: LIVE on GitHub Pages at https://joshatorium.github.io/Gridley-art/ (joshatorium/Gridley-art, main).** Light theme verified live 2026-11-28. Email is done (jpg@joshatorium.com). The contact-form endpoint is still a placeholder (see below). Four medium galleries live 2026-11-28: Oil (5 works), Acrylics, Gouache, Mixed Media (coming soon).
 
 ## Look
 
@@ -15,6 +15,26 @@ request — white page, dark purple text), Cormorant Garamond titles, Inter body
 Museum-quiet, no sliders, no pop-ups, no dead ends — every page has navigation and a next step
 (gallery / enquire / shop / about).
 
+Logo: `images/gridley-logo.png` — the word GRIDLEY in block letters filled
+with Joshua's paintings, transparent background, shown in the header on
+every page in place of the text wordmark (added 2026-11-28). Web version
+900 × 185 px, 153 KB; the original 1500 × 309 px PNG is in the user's
+media library.
+
+## Galleries
+
+Original works are grouped by medium into four galleries:
+
+- Oil — `gallery-oil.html` — 5 works (2026-11-28)
+- Acrylics — `gallery-acrylics.html` — coming soon
+- Gouache — `gallery-gouache.html` — coming soon
+- Mixed Media — `gallery-mixed-media.html` — coming soon
+
+`galleries.html` lists all four. Home shows the four gallery tiles.
+Each gallery page renders its works from `artworks.json` via `site.js`
+(`data-gallery` filter); a gallery with no works yet shows a short
+note with links to the Oil gallery and Contact — never a dead end.
+
 Headings use balanced text wrapping (`text-wrap: balance`), so titles
 do not end with a single orphaned word.
 
@@ -22,7 +42,10 @@ do not end with a single orphaned word.
 
 | File | What it is |
 |---|---|
-| `index.html` | Home: hero, gallery grid (rendered from `artworks.json`), About teaser, shop link |
+| `index.html` | Home: hero, four gallery tiles, About teaser, shop link |
+| `galleries.html` | All four galleries |
+| `gallery-oil.html`, `gallery-acrylics.html`, `gallery-gouache.html`, `gallery-mixed-media.html` | One page per medium gallery |
+| `images/gridley-logo.png` | Header logo (GRIDLEY letters filled with paintings) |
 | `about.html` | About Joshua — short, only verified facts |
 | `contact.html` | Enquiry form (placeholder endpoint — see below), email + Instagram links |
 | `artwork.html` | Template page: `artwork.html?id=<work-id>`, renders from `artworks.json` |
@@ -45,6 +68,7 @@ do not end with a single orphaned word.
      "id": "my-new-painting",
      "title": "My New Painting",
      "medium": "Oil painting",
+     "gallery": "oil",
      "width": 24,
      "height": 18,
      "price": null,
@@ -60,6 +84,8 @@ do not end with a single orphaned word.
      these to pick landscape (4:3) or portrait (3:4).
    - `medium`: keep it as "Oil painting" unless Joshua confirms the
      surface (canvas, panel, board, etc.). Do not guess.
+   - `gallery`: `oil`, `acrylics`, `gouache`, or `mixed-media` — this
+     decides which gallery page the work appears in.
    - `price`: a number (e.g. `2500`) only once Joshua has decided it.
      Leave it `null` until then — the site will **not** show a price.
    - `status`: `available` · `sold` · `reserved` · `price_to_decide`.
