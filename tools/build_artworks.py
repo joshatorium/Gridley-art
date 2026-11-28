@@ -57,20 +57,29 @@ OIL_ORDER = [
 # height by width. The inch sides follow the photo: the long side of the
 # photo takes the larger number (Joshua, 2026-11-28 — his spoken order may
 # have been height-first, so go by the image).
+# Tuple: (width, height, medium, status, sold_price, price). Sold works
+# never carry a sold price: sold prices live in Joshua's private records.
 KNOWN_FACTS = {
-    "desert-jewel-bloom-1": (24, 36, "Oil on linen", "sold", None),
-    "desert-jewel-bloom-2": (24, 36, "Oil on linen", "price_to_decide", None),
-    "desert-jewel-bloom-3": (24, 36, "Oil on linen", "price_to_decide", None),
-    "violet-wanderer": (24, 18, "Oil on linen", "sold", None),
-    "endless-expanse": (16, 20, "Oil on linen", "sold", None),
-    "solitude-in-the-red-sands": (20, 16, "Oil on linen", "sold", None),
-    "endless-expanse-2": (24, 18, "Oil on linen", "sold", None),
-    "rustic-elegance": (16, 20, "Oil on linen", "sold", None),
-    "the-gold": (18, 24, "Oil on linen", "sold", None),
-    "the-summit": (16, 20, "Oil on linen", "sold", None),
-    "hike-to-the-vortex": (16, 20, "Oil on linen", "sold", None),
-    "rivers-wonder": (18, 24, "Oil on linen", "price_to_decide", None),
-    "at-the-edge-of-light": (24, 30, "Oil on linen", "price_to_decide", None),
+    "desert-jewel-bloom-1": (24, 36, "Oil on linen", "sold", None, None),
+    "desert-jewel-bloom-2": (24, 36, "Oil on linen", "price_to_decide", None, None),
+    "desert-jewel-bloom-3": (24, 36, "Oil on linen", "price_to_decide", None, None),
+    "violet-wanderer": (24, 18, "Oil on linen", "sold", None, None),
+    "endless-expanse": (16, 20, "Oil on linen", "sold", None, None),
+    "solitude-in-the-red-sands": (16, 12, "Oil on linen", "sold", None, None),
+    "endless-expanse-2": (20, 16, "Oil on linen", "sold", None, None),
+    "rustic-elegance": (12, 16, "Oil on linen", "sold", None, None),
+    "the-gold": (18, 24, "Oil on linen", "sold", None, None),
+    "the-summit": (16, 20, "Oil on linen", "sold", None, None),
+    "hike-to-the-vortex": (12, 16, "Oil on linen", "sold", None, None),
+    "rivers-wonder": (18, 24, "Oil on linen", "available", None, 4000),
+    "at-the-edge-of-light": (24, 30, "Oil on linen", "price_to_decide", None, None),
+    "boundless-spirit": (20, 16, "Oil on linen", "available", None, 1600),
+    "hillside-harmony": (36, 24, "Oil on canvas", "available", None, 4400),
+    "a-mountains-secret": (12, 16, "Oil on linen", "available", None, 1300),
+    "whispers-of-the-river": (12, 16, "Oil on linen", "available", None, 1300),
+    "dawn-over-red-rock": (36, 24, "Oil on linen", "available", None, 4400),
+    "toms-thumb": (16, 12, "Oil on linen", "available", None, 1300),
+    "bloom-and-solitude": (24, 18, "Oil on linen", "available", None, 4000),
 }
 
 # The five works first put on the site: id -> (width, height, status, sold_price)
@@ -117,9 +126,9 @@ def apply_facts(w):
     facts = KNOWN_FACTS.get(w["id"])
     if not facts:
         return w
-    width, height, medium, status, sold = facts
+    width, height, medium, status, sold, price = facts
     w.update({"width": width, "height": height, "medium": medium,
-              "status": status, "sold_price": sold})
+              "status": status, "sold_price": sold, "price": price})
     w["description"] = f"Original {medium.lower()} by Joshua Patrick Gridley."
     if status == "sold":
         w["description"] += " Sold."
