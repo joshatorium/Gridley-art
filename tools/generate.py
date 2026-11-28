@@ -91,6 +91,9 @@ def og_image(w):
     return '  <!-- TODO: add og:image once the real photo is in /images. Do not point it at a missing file. -->\n'
 
 
+GALLERY_NAMES = {"oil": "Oil", "acrylics": "Acrylics", "gouache": "Gouache", "mixed-media": "Mixed Media"}
+
+
 def page(w, prev_w, next_w):
     title = html.escape(w["title"])
     desc = html.escape(w["description"])
@@ -102,16 +105,16 @@ def page(w, prev_w, next_w):
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{title} — Gridley.art</title>
-  <meta name="description" content="{title} — original oil painting by Joshua Patrick Gridley, {w['width']} × {w['height']} in. {desc}">
+  <meta name="description" content="{title} — original {html.escape(w['medium'].lower())} by Joshua Patrick Gridley, {w['width']} × {w['height']} in. {desc}">
   <link rel="canonical" href="{BASE}/artwork-{w['id']}.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="{title} — Gridley.art">
-  <meta property="og:description" content="{title} — original oil painting by Joshua Patrick Gridley, {w['width']} × {w['height']} in.">
+  <meta property="og:description" content="{title} — original {html.escape(w['medium'].lower())} by Joshua Patrick Gridley, {w['width']} × {w['height']} in.">
   <meta property="og:url" content="{BASE}/artwork-{w['id']}.html">
   <meta property="og:site_name" content="Gridley.art">
 {og_image(w)}  <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="{title} — Gridley.art">
-  <meta name="twitter:description" content="Original oil painting by Joshua Patrick Gridley, {w['width']} × {w['height']} in.">
+  <meta name="twitter:description" content="Original {html.escape(w['medium'].lower())} by Joshua Patrick Gridley, {w['width']} × {w['height']} in.">
   <script type="application/ld+json">
 {json_ld(w)}
   </script>
@@ -123,9 +126,9 @@ def page(w, prev_w, next_w):
 <body>
   <header class="site-header">
     <div class="wrap">
-      <a class="wordmark" href="index.html">GRIDLEY<span>.ART</span></a>
+      <a class="wordmark" href="index.html"><img src="images/gridley-logo.png" alt="Gridley.art" width="900" height="185"></a>
       <nav class="nav" aria-label="Main navigation">
-        <a href="index.html">Gallery</a>
+        <a href="galleries.html">Galleries</a>
         <a href="about.html">About</a>
         <a href="https://joshatorium.com">Shop</a>
         <a href="contact.html">Contact</a>
@@ -138,7 +141,7 @@ def page(w, prev_w, next_w):
         {art_visual(w)}
       </div>
       <div>
-        <p class="eyebrow">Original oil painting</p>
+        <p class="eyebrow">Original {html.escape(w['medium'].lower())}</p>
         <h1>{title}</h1>
         <dl class="wall-label">
           <dt>Medium</dt><dd>{html.escape(w['medium'])}</dd>
@@ -154,7 +157,7 @@ def page(w, prev_w, next_w):
     </div>
     <nav class="pager" aria-label="More works">
       <a href="artwork-{prev_w['id']}.html"><span class="pager-label">Previous work</span>← {html.escape(prev_w['title'])}</a>
-      <a href="index.html#gallery">All works</a>
+      <a href="gallery-{w.get('gallery', 'oil')}.html">All {GALLERY_NAMES.get(w.get('gallery', 'oil'), 'Oil')} works</a>
       <a href="artwork-{next_w['id']}.html"><span class="pager-label">Next work</span>{html.escape(next_w['title'])} →</a>
     </nav>
   </main>
@@ -162,13 +165,13 @@ def page(w, prev_w, next_w):
     <div class="wrap">
       <div>
         <h2>Gridley.art</h2>
-        <p class="small">Original oil paintings by Joshua Patrick Gridley. Love, Light, and Creativity.</p>
-        <div class="actions"><a class="btn" href="index.html#gallery">View the gallery</a></div>
+        <p class="small">Original paintings by Joshua Patrick Gridley. Love, Light, and Creativity.</p>
+        <div class="actions"><a class="btn" href="galleries.html">View the galleries</a></div>
       </div>
       <div>
         <h3>Visit</h3>
         <ul>
-          <li><a href="index.html">Gallery</a></li>
+          <li><a href="galleries.html">Galleries</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
@@ -196,11 +199,11 @@ def main():
         next_w = works[(i + 1) % len(works)]
         (ROOT / f"artwork-{w['id']}.html").write_text(page(w, prev_w, next_w))
         print(f"wrote artwork-{w['id']}.html")
-    urls = ["", "about.html", "contact.html"] + [f"artwork-{w['id']}.html" for w in works]
+    urls = ["", "galleries.html", "gallery-oil.html", "gallery-acrylics.html", "gallery-gouache.html", "gallery-mixed-media.html", "about.html", "contact.html"] + [f"artwork-{w['id']}.html" for w in works]
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u in urls:
-        pri = "1.0" if u == "" else "0.9" if u.startswith("artwork-") else "0.8" if u == "about.html" else "0.7"
+        pri = "1.0" if u == "" else "0.9" if u.startswith("artwork-") else "0.8" if u in ("about.html", "galleries.html") or u.startswith("gallery-") else "0.7"
         lines.append(f'  <url><loc>{BASE}/{u}</loc><changefreq>monthly</changefreq><priority>{pri}</priority></url>')
     lines.append("</urlset>")
     (ROOT / "sitemap.xml").write_text("\n".join(lines) + "\n")
