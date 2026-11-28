@@ -72,7 +72,7 @@ KNOWN_FACTS = {
     "the-summit": (16, 20, "Oil on linen", "sold", None, None),
     "hike-to-the-vortex": (12, 16, "Oil on linen", "sold", None, None),
     "rivers-wonder": (18, 24, "Oil on linen", "available", None, 4000),
-    "at-the-edge-of-light": (24, 30, "Oil on linen", "price_to_decide", None, None),
+    "at-the-edge-of-light": (24, 30, "Oil on linen", "available", None, 8000),
     "boundless-spirit": (20, 16, "Oil on linen", "available", None, 1600),
     "hillside-harmony": (36, 24, "Oil on canvas", "available", None, 4400),
     "a-mountains-secret": (12, 16, "Oil on linen", "available", None, 1300),
