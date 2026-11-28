@@ -962,19 +962,19 @@
       "gallery": "acrylics"
     },
     {
-      "description": "Original acrylic painting by Joshua Patrick Gridley.",
-      "height": null,
+      "description": "Original acrylic on wood panel by Joshua Patrick Gridley. Sold.",
+      "height": 24,
       "id": "horse-with-no-name",
       "image": "images/horse-with-no-name.jpg",
-      "medium": "Acrylic painting",
+      "medium": "Acrylic on wood panel",
       "price": null,
       "photo_width": 1440,
       "photo_height": 1920,
       "shop_url": "https://joshatorium.com",
       "sold_price": null,
-      "status": "price_to_decide",
+      "status": "sold",
       "title": "Horse with No Name",
-      "width": null,
+      "width": 18,
       "gallery": "acrylics"
     },
     {

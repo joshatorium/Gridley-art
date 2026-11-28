@@ -104,6 +104,8 @@ KNOWN_FACTS = {
     "saguaro-serenade-4": (18, 24, "Acrylic on canvas", "sold", None, None),
     "saguaro-serenade-5": (18, 24, "Acrylic on canvas", "available", None, 2160),
     "saguaro-serenade-6": (18, 24, "Acrylic on canvas", "available", None, 2160),
+    # Horse with No Name — Joshua 2026-11-28: 24x18 acrylic on wood panel, sold.
+    "horse-with-no-name": (18, 24, "Acrylic on wood panel", "sold", None, None),
 }
 
 # The five works first put on the site: id -> (width, height, status, sold_price)
