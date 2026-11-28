@@ -1,0 +1,272 @@
+/* Gridley.art — Cathedral Light (DRAFT)
+   Dark #0E0D0B · Bone #F2EDE3 · Candle Gold #C5A880
+   Cormorant Garamond for titles, Inter for body.
+   No framework, no JavaScript required for the core pages.
+   The gallery grid on index.html is rendered from artworks.json;
+   every artwork also has a static page, so search engines see it. */
+
+:root {
+  --ink: #0e0d0b;
+  --ink-soft: #1a1815;
+  --bone: #f2ede3;
+  --bone-dim: #d8d0bf;
+  --gold: #c5a880;
+  --gold-deep: #a9885f;
+  --line: rgba(242, 237, 227, 0.18);
+  --max: 1120px;
+  --pad: clamp(1.25rem, 4vw, 2.5rem);
+  --radius: 2px;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--ink);
+  color: var(--bone);
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* No widows / no orphaned words in headings: balanced wrapping. */
+h1, h2, h3, .art-title, .wall-label {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 500;
+  line-height: 1.15;
+  text-wrap: balance;
+  margin: 0 0 0.6em;
+}
+p, li { text-wrap: pretty; }
+
+h1 { font-size: clamp(2.4rem, 6vw, 4.2rem); letter-spacing: 0.01em; }
+h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); }
+h3 { font-size: 1.5rem; }
+
+a { color: var(--gold); text-underline-offset: 3px; }
+a:hover, a:focus-visible { color: var(--bone); }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+img { max-width: 100%; height: auto; display: block; }
+
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--pad); }
+.narrow { max-width: 720px; }
+.section { padding: clamp(3rem, 8vw, 5.5rem) 0; }
+.eyebrow {
+  margin: 0 0 1rem;
+  color: var(--gold);
+  font-size: 0.78rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+.lede { font-size: 1.2rem; color: var(--bone-dim); max-width: 60ch; }
+.small { font-size: 0.9rem; color: var(--bone-dim); }
+.gold { color: var(--gold); }
+.rule { border: 0; border-top: 1px solid var(--line); margin: 2.5rem 0; }
+
+/* Header / navigation — present on every page, so there is always a next step. */
+.site-header {
+  border-bottom: 1px solid var(--line);
+  background: rgba(14, 13, 11, 0.96);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.site-header .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 0.9rem;
+  padding-bottom: 0.9rem;
+}
+.wordmark {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.5rem;
+  letter-spacing: 0.28em;
+  color: var(--bone);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.wordmark span { color: var(--gold); }
+.nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.4rem; }
+.nav a {
+  color: var(--bone-dim);
+  text-decoration: none;
+  font-size: 0.92rem;
+  letter-spacing: 0.06em;
+}
+.nav a[aria-current="page"] { color: var(--gold); }
+.nav a:hover { color: var(--bone); }
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border: 1px solid var(--gold);
+  border-radius: var(--radius);
+  color: var(--ink);
+  background: var(--gold);
+  text-decoration: none;
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+}
+.btn:hover, .btn:focus-visible { background: var(--bone); border-color: var(--bone); color: var(--ink); }
+.btn-ghost {
+  background: transparent;
+  color: var(--bone);
+  border-color: rgba(242, 237, 227, 0.45);
+}
+.btn-ghost:hover, .btn-ghost:focus-visible { border-color: var(--gold); color: var(--gold); background: transparent; }
+.actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem; }
+
+/* Hero */
+.hero { padding: clamp(4rem, 10vw, 7rem) 0 clamp(3rem, 7vw, 5rem); text-align: center; }
+.hero .lede { margin: 0 auto; }
+.hero .actions { justify-content: center; }
+.hero-rule { width: 64px; height: 1px; background: var(--gold); border: 0; margin: 2rem auto; }
+
+/* Gallery grid */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2.5rem 2rem;
+  list-style: none;
+  margin: 2.5rem 0 0;
+  padding: 0;
+}
+.card a { text-decoration: none; color: inherit; display: block; }
+.card a:hover .art-title { color: var(--gold); }
+.card .art-title { font-size: 1.6rem; margin: 1rem 0 0.25rem; }
+.card p { margin: 0.15rem 0; color: var(--bone-dim); font-size: 0.95rem; }
+
+/* Real artwork photo (shown when the file exists in /images). */
+.art-photo { width: 100%; height: auto; border: 1px solid var(--line); }
+
+/* Placeholder artwork block — replaced by the real photo from Google Drive.
+   Aspect ratio follows the work: 24x18 = 4/3, 18x24 = 3/4. */
+.art-frame {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background:
+    linear-gradient(155deg, #2b2118 0%, #171310 52%, #241a12 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.art-frame.landscape { aspect-ratio: 4 / 3; }
+.art-frame.portrait { aspect-ratio: 3 / 4; }
+.art-frame::after {
+  content: "";
+  position: absolute;
+  inset: 10px;
+  border: 1px solid rgba(197, 168, 128, 0.45);
+  pointer-events: none;
+}
+.art-frame-inner { padding: 1.5rem; position: relative; z-index: 1; }
+.art-frame .art-frame-title {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.5rem;
+  line-height: 1.2;
+  text-wrap: balance;
+  margin: 0 0 0.4rem;
+}
+.art-frame .art-frame-note { margin: 0; font-size: 0.85rem; color: var(--bone-dim); letter-spacing: 0.08em; }
+
+/* Status badges — sold works are unmistakable, and the sold price is shown. */
+.badge {
+  display: inline-block;
+  padding: 0.2rem 0.65rem;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+.badge-sold { background: var(--gold); color: var(--ink); }
+.status-line { margin: 0.6rem 0 0; font-size: 0.95rem; }
+.status-line strong { font-weight: 600; }
+
+/* Wall label — the museum label beside each work. */
+.wall-label { font-size: 1.1rem; color: var(--bone-dim); }
+.wall-label dt { color: var(--gold); font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; font-family: "Inter", sans-serif; }
+.wall-label dd { margin: 0 0 1rem; font-family: "Cormorant Garamond", Georgia, serif; font-size: 1.35rem; color: var(--bone); }
+
+/* Single artwork layout */
+.artwork-layout {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: start;
+}
+.pager { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.pager a { text-decoration: none; }
+.pager .pager-label { display: block; font-size: 0.75rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); }
+
+/* Trust strip + about teaser */
+.trust-strip {
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 1.4rem 0;
+}
+.trust-strip ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 2.5rem;
+  justify-content: center;
+  color: var(--bone-dim);
+  font-size: 0.95rem;
+  text-align: center;
+}
+.about-teaser { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 5vw, 4rem); align-items: center; }
+
+/* Forms */
+form { display: grid; gap: 1.1rem; max-width: 620px; }
+label { display: block; font-size: 0.9rem; letter-spacing: 0.05em; margin-bottom: 0.35rem; }
+input, select, textarea {
+  width: 100%;
+  padding: 0.75rem 0.9rem;
+  background: var(--ink-soft);
+  border: 1px solid rgba(242, 237, 227, 0.3);
+  border-radius: var(--radius);
+  color: var(--bone);
+  font: inherit;
+  font-size: 1rem;
+}
+textarea { min-height: 140px; resize: vertical; }
+.notice {
+  border: 1px solid var(--gold);
+  background: rgba(197, 168, 128, 0.08);
+  padding: 1rem 1.25rem;
+  margin: 0 0 2rem;
+}
+.notice p { margin: 0; }
+
+/* Footer — every page ends with a next step, never a dead end. */
+.site-footer { border-top: 1px solid var(--line); padding: 3rem 0 2.5rem; margin-top: 2rem; }
+.site-footer .wrap { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 2rem; }
+.site-footer h2, .site-footer h3 { font-size: 1.25rem; }
+.site-footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.45rem; }
+.site-footer a { color: var(--bone-dim); text-decoration: none; }
+.site-footer a:hover { color: var(--gold); }
+.footer-note { grid-column: 1 / -1; border-top: 1px solid var(--line); padding-top: 1.5rem; }
+
+/* Small screens */
+@media (max-width: 760px) {
+  body { font-size: 1rem; }
+  .site-header .wrap { flex-direction: column; align-items: flex-start; gap: 0.6rem; }
+  .artwork-layout, .about-teaser, .site-footer .wrap { grid-template-columns: 1fr; }
+  .gallery { gap: 2rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

@@ -1,0 +1,70 @@
+{
+  "_note": "DRAFT DATA \u2014 the single file to edit to add or change a work. Do not list a for-sale price here until Joshua decides it. Palo Verde Pathway is the only sold work in this draft.",
+  "works": [
+    {
+      "description": "Original oil painting by Joshua Patrick Gridley.",
+      "height": 24,
+      "id": "companions-journey-to-red-rock",
+      "image": "images/companions-journey-to-red-rock.jpg",
+      "medium": "Oil painting",
+      "price": null,
+      "shop_url": "https://joshatorium.com",
+      "sold_price": null,
+      "status": "price_to_decide",
+      "title": "Companions Journey to Red Rock",
+      "width": 18
+    },
+    {
+      "description": "Original oil painting by Joshua Patrick Gridley.",
+      "height": 18,
+      "id": "prismatic-dixie-mine",
+      "image": "images/prismatic-dixie-mine.jpg",
+      "medium": "Oil painting",
+      "price": null,
+      "shop_url": "https://joshatorium.com",
+      "sold_price": null,
+      "status": "price_to_decide",
+      "title": "Prismatic Dixie Mine",
+      "width": 24
+    },
+    {
+      "description": "Original oil painting by Joshua Patrick Gridley.",
+      "height": 18,
+      "id": "golden-trail-through-the-desert",
+      "image": "images/golden-trail-through-the-desert.jpg",
+      "medium": "Oil painting",
+      "price": null,
+      "shop_url": "https://joshatorium.com",
+      "sold_price": null,
+      "status": "price_to_decide",
+      "title": "Golden Trail Through the Desert",
+      "width": 24
+    },
+    {
+      "description": "Original oil painting by Joshua Patrick Gridley.",
+      "height": 18,
+      "id": "a-world-awaits",
+      "image": "images/a-world-awaits.jpg",
+      "medium": "Oil painting",
+      "price": null,
+      "shop_url": "https://joshatorium.com",
+      "sold_price": null,
+      "status": "price_to_decide",
+      "title": "A World Awaits",
+      "width": 24
+    },
+    {
+      "description": "Original oil painting by Joshua Patrick Gridley. Sold.",
+      "height": 24,
+      "id": "palo-verde-pathway",
+      "image": "images/palo-verde-pathway.jpg",
+      "medium": "Oil painting",
+      "price": null,
+      "shop_url": "https://joshatorium.com",
+      "sold_price": 2500,
+      "status": "sold",
+      "title": "Palo Verde Pathway",
+      "width": 18
+    }
+  ]
+}

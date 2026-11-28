@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Joshua — Gridley.art</title>
+  <meta name="description" content="Enquire about an original oil painting by Joshua Patrick Gridley, by email, through this form, or by direct message on Instagram @artbygridley.">
+  <link rel="canonical" href="https://gridley.art/contact.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact Joshua — Gridley.art">
+  <meta property="og:description" content="Enquire about an original oil painting, by email, form, or Instagram DM.">
+  <meta property="og:url" content="https://gridley.art/contact.html">
+  <meta property="og:site_name" content="Gridley.art">
+  <meta name="twitter:card" content="summary">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="wordmark" href="index.html">GRIDLEY<span>.ART</span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html">Gallery</a>
+        <a href="about.html">About</a>
+        <a href="https://joshatorium.com">Shop</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section wrap narrow">
+    <p class="eyebrow">Contact</p>
+    <h1>Enquire about a work</h1>
+    <p class="lede">This site shows the originals. It does not sell them. To enquire, use the form, email, or Instagram DM.</p>
+
+    <!-- TODO — FORM ENDPOINT NOT LIVE YET.
+         The form below points at a Formspree placeholder.
+         Replace REPLACE_WITH_YOUR_FORM_ID with a real free Formspree
+         form ID (or another free endpoint) before launch, and remove
+         this notice. Until then, do not treat the form as working. -->
+    <div class="notice" role="note">
+      <p><strong>Draft note:</strong> this form is not live yet. The form endpoint is a placeholder. Email and Instagram below are the working ways to reach Joshua for now.</p>
+    </div>
+
+    <form action="https://formspree.io/f/REPLACE_WITH_YOUR_FORM_ID" method="POST">
+      <div>
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" autocomplete="name" required>
+      </div>
+      <div>
+        <label for="email">Your email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+      </div>
+      <div>
+        <label for="work-interest">Work you are asking about (optional)</label>
+        <select id="work-interest" name="work">
+          <option value="">— No single work —</option>
+        </select>
+      </div>
+      <div>
+        <label for="message">Your message</label>
+        <textarea id="message" name="message" required></textarea>
+      </div>
+      <div>
+        <button class="btn" type="submit">Send the enquiry</button>
+      </div>
+    </form>
+
+    <hr class="rule">
+    <h2>Other ways to reach Joshua</h2>
+    <ul>
+      <li>Email: <a href="mailto:jpg@joshatorium.com">Email Joshua at jpg@joshatorium.com</a></li>
+      <li>Instagram: <a href="https://www.instagram.com/artbygridley/">DM @artbygridley</a></li>
+      <li>Prints &amp; merchandise: <a href="https://joshatorium.com">joshatorium.com</a></li>
+    </ul>
+    <div class="actions">
+      <a class="btn" href="index.html#gallery">Back to the gallery</a>
+      <a class="btn btn-ghost" href="about.html">About Joshua</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <h2>Gridley.art</h2>
+        <p class="small">Original oil paintings by Joshua Patrick Gridley. Love, Light, and Creativity.</p>
+        <div class="actions"><a class="btn" href="index.html#gallery">View the gallery</a></div>
+      </div>
+      <div>
+        <h3>Visit</h3>
+        <ul>
+          <li><a href="index.html">Gallery</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Elsewhere</h3>
+        <ul>
+          <li><a href="https://joshatorium.com">Shop prints &amp; merchandise</a></li>
+          <li><a href="https://www.instagram.com/artbygridley/">Instagram — @artbygridley</a></li>
+        </ul>
+      </div>
+      <p class="small footer-note">© Joshua Patrick Gridley. <a href="index.html#gallery">View the gallery</a> to enquire about any work.</p>
+    </div>
+  </footer>
+  <script src="site.js" defer></script>
+  <script>
+    // Pre-select the work from ?work=<title> links on artwork pages.
+    var w = new URLSearchParams(location.search).get("work");
+    if (w) { var m = document.getElementById("message"); if (m) m.value = "I am asking about: " + w + "\n\n"; }
+  </script>
+</body>
+</html>

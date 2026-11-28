@@ -1,0 +1,89 @@
+// Gridley.art — tiny, dependency-free gallery script (DRAFT).
+// Reads artworks.json, the single data file, and renders the grid.
+// Every work also has a static page, so the site works with no JavaScript.
+(function () {
+  var STATUS = {
+    available: "Available",
+    sold: "Sold",
+    reserved: "Reserved",
+    price_to_decide: "Price to decide"
+  };
+  function money(n) { return "$" + Number(n).toLocaleString("en-US"); }
+  function frameClass(w) { return w.width >= w.height ? "landscape" : "portrait"; }
+  // If the photo file exists it is shown; if not, the placeholder block
+  // is shown instead (the onerror fallback swaps it in).
+  function artVisual(w) {
+    var dims = w.width + " × " + w.height + " in";
+    return '<img src="' + w.image + '" alt="' + w.title + ' — original oil painting, ' + dims + '" loading="lazy" class="art-photo ' + frameClass(w) + '" onerror="gridleyImgFallback(this, \'' + w.title.replace(/'/g, "\\'") + "', '" + dims + "')\">" +
+      '<div class="art-frame ' + frameClass(w) + '" role="img" aria-label="Photo coming soon: ' + w.title + '" hidden>' +
+      '<div class="art-frame-inner"><p class="art-frame-title">' + w.title + '</p>' +
+      '<p class="art-frame-note">PHOTO COMING SOON · ' + dims.toUpperCase() + '</p></div></div>';
+  }
+  window.gridleyImgFallback = function (img, title, dims) {
+    var ph = img.nextElementSibling;
+    if (ph) { ph.hidden = false; }
+    img.remove();
+  };
+  function statusLine(w) {
+    if (w.status === "sold") {
+      return '<p class="status-line"><span class="badge badge-sold">Sold</span> ' +
+        (w.sold_price ? " &nbsp;Sold for <strong>" + money(w.sold_price) + "</strong>" : "") + "</p>";
+    }
+    if (w.status === "price_to_decide") {
+      return '<p class="status-line"><span class="badge">Price to decide</span> &nbsp;Enquire for the price.</p>';
+    }
+    if (w.price) {
+      return '<p class="status-line"><span class="badge">' + STATUS[w.status] + "</span> &nbsp;<strong>" + money(w.price) + "</strong></p>";
+    }
+    return '<p class="status-line"><span class="badge">' + (STATUS[w.status] || w.status) + "</span></p>";
+  }
+  function card(w) {
+    return '<li class="card"><a href="artwork-' + w.id + '.html">' +
+      artVisual(w) +
+      '<h3 class="art-title">' + w.title + "</h3>" +
+      "<p>" + w.medium + " · " + w.width + " × " + w.height + " in</p>" +
+      statusLine(w) + "</a></li>";
+  }
+  function render(data) {
+    var grid = document.getElementById("gallery-grid");
+    if (grid) grid.innerHTML = data.works.map(card).join("");
+    var select = document.getElementById("work-interest");
+    if (select) {
+      data.works.forEach(function (w) {
+        var o = document.createElement("option");
+        o.value = w.title; o.textContent = w.title;
+        select.appendChild(o);
+      });
+    }
+    // Artwork template page: artwork.html?id=<id>
+    var detail = document.getElementById("artwork-detail");
+    if (detail) {
+      var id = new URLSearchParams(location.search).get("id");
+      var w = data.works.find(function (x) { return x.id === id; });
+      if (!w) {
+        detail.innerHTML = '<p>That work was not found. <a href="index.html#gallery">See the full gallery</a>.</p>';
+        return;
+      }
+      var i = data.works.indexOf(w);
+      var prev = data.works[(i - 1 + data.works.length) % data.works.length];
+      var next = data.works[(i + 1) % data.works.length];
+      document.title = w.title + " — Gridley.art";
+      detail.innerHTML =
+        '<div class="artwork-layout"><div>' +
+        artVisual(w) + '</div>' +
+        '<div><p class="eyebrow">Original oil painting</p><h1>' + w.title + '</h1>' +
+        '<dl class="wall-label"><dt>Medium</dt><dd>' + w.medium + '</dd>' +
+        '<dt>Size</dt><dd>' + w.width + ' × ' + w.height + ' in</dd></dl>' +
+        statusLine(w) + "<p>" + w.description + "</p>" +
+        '<div class="actions"><a class="btn" href="contact.html?work=' + encodeURIComponent(w.title) + '">Enquire about this work</a>' +
+        '<a class="btn btn-ghost" href="' + w.shop_url + '">Shop prints &amp; merchandise</a></div></div></div>' +
+        '<nav class="pager" aria-label="More works"><a href="artwork-' + prev.id + '.html"><span class="pager-label">Previous work</span>← ' + prev.title + '</a>' +
+        '<a href="index.html#gallery">All works</a>' +
+        '<a href="artwork-' + next.id + '.html"><span class="pager-label">Next work</span>' + next.title + ' →</a></nav>';
+    }
+  }
+  fetch("artworks.json").then(function (r) { return r.json(); }).then(render).catch(function () {
+    var grid = document.getElementById("gallery-grid");
+    if (grid) grid.innerHTML = '<li><p>Gallery could not load. <a href="about.html">Read about Joshua</a> or <a href="contact.html">contact Joshua</a>.</p></li>';
+  });
+})();

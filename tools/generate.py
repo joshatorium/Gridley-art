@@ -1,0 +1,211 @@
+#!/usr/bin/env python3
+"""Generate one static page per work from artworks.json, plus sitemap.xml.
+
+Usage (from the site folder):
+    python3 tools/generate.py
+
+Edit artworks.json first, then run this. It rewrites
+artwork-<id>.html for every work and sitemap.xml.
+It never edits index.html, about.html, contact.html or styles.css.
+No dependencies — Python 3 standard library only.
+"""
+import html
+import json
+from pathlib import Path
+from urllib.parse import quote_plus
+
+ROOT = Path(__file__).resolve().parent.parent
+BASE = "https://gridley.art"
+
+STATUS_LABELS = {
+    "available": "Available",
+    "sold": "Sold",
+    "reserved": "Reserved",
+    "price_to_decide": "Price to decide",
+}
+
+
+def money(n):
+    return f"${n:,}"
+
+
+def status_html(w):
+    if w["status"] == "sold":
+        sold = f" &nbsp;Sold for <strong>{money(w['sold_price'])}</strong>" if w.get("sold_price") else ""
+        return f'<p class="status-line"><span class="badge badge-sold">Sold</span>{sold}</p>'
+    if w["status"] == "price_to_decide":
+        return '<p class="status-line"><span class="badge">Price to decide</span> &nbsp;Enquire for the price.</p>'
+    label = STATUS_LABELS.get(w["status"], w["status"])
+    price = f" &nbsp;<strong>{money(w['price'])}</strong>" if w.get("price") else ""
+    return f'<p class="status-line"><span class="badge">{label}</span>{price}</p>'
+
+
+def json_ld(w):
+    data = {
+        "@context": "https://schema.org",
+        "@type": "VisualArtwork",
+        "name": w["title"],
+        "creator": {"@type": "Person", "name": "Joshua Patrick Gridley"},
+        "artMedium": w["medium"],
+        "description": w["description"],
+        "width": {"@type": "QuantitativeValue", "value": w["width"], "unitCode": "INH"},
+        "height": {"@type": "QuantitativeValue", "value": w["height"], "unitCode": "INH"},
+        "url": f"{BASE}/artwork-{w['id']}.html",
+    }
+    if w["status"] == "sold" and w.get("sold_price"):
+        data["offers"] = {
+            "@type": "Offer",
+            "price": w["sold_price"],
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/OutOfStock",
+            "description": "Sold",
+        }
+    elif w.get("price"):
+        data["offers"] = {
+            "@type": "Offer",
+            "price": w["price"],
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+        }
+    return json.dumps(data, indent=2)
+
+
+def art_visual(w):
+    """Real <img> when the photo file exists, placeholder block otherwise."""
+    frame = "landscape" if w["width"] >= w["height"] else "portrait"
+    dims = f"{w['width']} × {w['height']} in"
+    if (ROOT / w["image"]).exists():
+        return (f'<img src="{html.escape(w["image"])}" '
+                f'alt="{html.escape(w["title"])} — original oil painting, {dims}" '
+                f'class="art-photo {frame}">')
+    return (f'<div class="art-frame {frame}" role="img" aria-label="Photo coming soon: {html.escape(w["title"])}">'
+            f'<div class="art-frame-inner">'
+            f'<p class="art-frame-title">{html.escape(w["title"])}</p>'
+            f'<p class="art-frame-note">PHOTO COMING SOON · {dims.upper()}</p>'
+            f'</div></div>')
+
+
+def og_image(w):
+    if (ROOT / w["image"]).exists():
+        return f'  <meta property="og:image" content="{BASE}/{html.escape(w["image"])}">\n'
+    return '  <!-- TODO: add og:image once the real photo is in /images. Do not point it at a missing file. -->\n'
+
+
+def page(w, prev_w, next_w):
+    title = html.escape(w["title"])
+    desc = html.escape(w["description"])
+    frame = "landscape" if w["width"] >= w["height"] else "portrait"
+    shop = html.escape(w.get("shop_url") or "https://joshatorium.com")
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{title} — Gridley.art</title>
+  <meta name="description" content="{title} — original oil painting by Joshua Patrick Gridley, {w['width']} × {w['height']} in. {desc}">
+  <link rel="canonical" href="{BASE}/artwork-{w['id']}.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{title} — Gridley.art">
+  <meta property="og:description" content="{title} — original oil painting by Joshua Patrick Gridley, {w['width']} × {w['height']} in.">
+  <meta property="og:url" content="{BASE}/artwork-{w['id']}.html">
+  <meta property="og:site_name" content="Gridley.art">
+{og_image(w)}  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="{title} — Gridley.art">
+  <meta name="twitter:description" content="Original oil painting by Joshua Patrick Gridley, {w['width']} × {w['height']} in.">
+  <script type="application/ld+json">
+{json_ld(w)}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="wordmark" href="index.html">GRIDLEY<span>.ART</span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html">Gallery</a>
+        <a href="about.html">About</a>
+        <a href="https://joshatorium.com">Shop</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main class="section wrap">
+    <div class="artwork-layout">
+      <div>
+        {art_visual(w)}
+      </div>
+      <div>
+        <p class="eyebrow">Original oil painting</p>
+        <h1>{title}</h1>
+        <dl class="wall-label">
+          <dt>Medium</dt><dd>{html.escape(w['medium'])}</dd>
+          <dt>Size</dt><dd>{w['width']} × {w['height']} in</dd>
+        </dl>
+        {status_html(w)}
+        <p>{desc}</p>
+        <div class="actions">
+          <a class="btn" href="contact.html?work={quote_plus(w['title'])}">Enquire about this work</a>
+          <a class="btn btn-ghost" href="{shop}">Shop prints &amp; merchandise</a>
+        </div>
+      </div>
+    </div>
+    <nav class="pager" aria-label="More works">
+      <a href="artwork-{prev_w['id']}.html"><span class="pager-label">Previous work</span>← {html.escape(prev_w['title'])}</a>
+      <a href="index.html#gallery">All works</a>
+      <a href="artwork-{next_w['id']}.html"><span class="pager-label">Next work</span>{html.escape(next_w['title'])} →</a>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <h2>Gridley.art</h2>
+        <p class="small">Original oil paintings by Joshua Patrick Gridley. Love, Light, and Creativity.</p>
+        <div class="actions"><a class="btn" href="index.html#gallery">View the gallery</a></div>
+      </div>
+      <div>
+        <h3>Visit</h3>
+        <ul>
+          <li><a href="index.html">Gallery</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Elsewhere</h3>
+        <ul>
+          <li><a href="https://joshatorium.com">Shop prints &amp; merchandise</a></li>
+          <li><a href="https://www.instagram.com/artbygridley/">Instagram — @artbygridley</a></li>
+        </ul>
+      </div>
+      <p class="small footer-note">© Joshua Patrick Gridley. <a href="contact.html">Contact Joshua</a> to enquire about any work.</p>
+    </div>
+  </footer>
+</body>
+</html>
+"""
+
+
+def main():
+    data = json.loads((ROOT / "artworks.json").read_text())
+    works = data["works"]
+    for i, w in enumerate(works):
+        prev_w = works[i - 1]
+        next_w = works[(i + 1) % len(works)]
+        (ROOT / f"artwork-{w['id']}.html").write_text(page(w, prev_w, next_w))
+        print(f"wrote artwork-{w['id']}.html")
+    urls = ["", "about.html", "contact.html"] + [f"artwork-{w['id']}.html" for w in works]
+    lines = ['<?xml version="1.0" encoding="UTF-8"?>',
+             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for u in urls:
+        pri = "1.0" if u == "" else "0.9" if u.startswith("artwork-") else "0.8" if u == "about.html" else "0.7"
+        lines.append(f'  <url><loc>{BASE}/{u}</loc><changefreq>monthly</changefreq><priority>{pri}</priority></url>')
+    lines.append("</urlset>")
+    (ROOT / "sitemap.xml").write_text("\n".join(lines) + "\n")
+    print("wrote sitemap.xml")
+
+
+if __name__ == "__main__":
+    main()
