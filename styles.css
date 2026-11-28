@@ -270,6 +270,13 @@ img { max-width: 100%; height: auto; display: block; }
   text-align: center;
 }
 .about-teaser { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 5vw, 4rem); align-items: center; }
+/* Artist portrait on Home — the file is 300 px wide, so cap it at native
+   size instead of stretching it across the column. */
+.about-teaser .art-photo { max-width: 300px; margin-inline: auto; display: block; }
+
+/* Artist portrait on the About page — 300 px wide, centred above the bio. */
+.portrait-figure { max-width: 300px; margin: 0 auto 2rem; }
+.portrait-figure img { width: 100%; height: auto; display: block; border: 1px solid var(--line); }
 
 /* Forms */
 form { display: grid; gap: 1.1rem; max-width: 620px; }
