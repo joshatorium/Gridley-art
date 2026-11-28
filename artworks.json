@@ -1,5 +1,5 @@
 {
-  "_note": "DRAFT DATA \u2014 the single file to edit to add or change a work. Do not list a for-sale price here until Joshua decides it. Palo Verde Pathway is the only sold work in this draft.",
+  "_note": "DRAFT DATA \u2014 the single file to edit to add or change a work. Set \"gallery\" to oil, acrylics, gouache or mixed-media. Do not list a for-sale price here until Joshua decides it. Palo Verde Pathway is the only sold work in this draft.",
   "works": [
     {
       "description": "Original oil painting by Joshua Patrick Gridley.",
@@ -12,7 +12,8 @@
       "sold_price": null,
       "status": "price_to_decide",
       "title": "Companions Journey to Red Rock",
-      "width": 18
+      "width": 18,
+      "gallery": "oil"
     },
     {
       "description": "Original oil painting by Joshua Patrick Gridley.",
@@ -25,7 +26,8 @@
       "sold_price": null,
       "status": "price_to_decide",
       "title": "Prismatic Dixie Mine",
-      "width": 24
+      "width": 24,
+      "gallery": "oil"
     },
     {
       "description": "Original oil painting by Joshua Patrick Gridley.",
@@ -38,7 +40,8 @@
       "sold_price": null,
       "status": "price_to_decide",
       "title": "Golden Trail Through the Desert",
-      "width": 24
+      "width": 24,
+      "gallery": "oil"
     },
     {
       "description": "Original oil painting by Joshua Patrick Gridley.",
@@ -51,7 +54,8 @@
       "sold_price": null,
       "status": "price_to_decide",
       "title": "A World Awaits",
-      "width": 24
+      "width": 24,
+      "gallery": "oil"
     },
     {
       "description": "Original oil painting by Joshua Patrick Gridley. Sold.",
@@ -64,7 +68,30 @@
       "sold_price": 2500,
       "status": "sold",
       "title": "Palo Verde Pathway",
-      "width": 18
+      "width": 18,
+      "gallery": "oil"
+    }
+  ],
+  "galleries": [
+    {
+      "slug": "oil",
+      "name": "Oil",
+      "plural": "Oil paintings"
+    },
+    {
+      "slug": "acrylics",
+      "name": "Acrylics",
+      "plural": "Acrylic paintings"
+    },
+    {
+      "slug": "gouache",
+      "name": "Gouache",
+      "plural": "Gouache paintings"
+    },
+    {
+      "slug": "mixed-media",
+      "name": "Mixed Media",
+      "plural": "Mixed media works"
     }
   ]
 }
