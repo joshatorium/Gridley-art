@@ -5,7 +5,7 @@ paintings. No shop or checkout here — this site shows the originals and
 sends buyers to enquire, or to [joshatorium.com](https://joshatorium.com)
 for prints and merchandise.
 
-**Status: LIVE on GitHub Pages at https://joshatorium.github.io/Gridley-art/ (joshatorium/Gridley-art, main).** Light theme verified live 2026-11-28. Email is done (jpg@joshatorium.com). The contact-form endpoint is still a placeholder (see below). Four medium galleries live 2026-11-28: Oil (5 works), Acrylics, Gouache, Mixed Media (coming soon).
+**Status: LIVE on GitHub Pages at https://joshatorium.github.io/Gridley-art/ (joshatorium/Gridley-art, main).** Light theme verified live 2026-11-28. Email is done (jpg@joshatorium.com). The contact-form endpoint is still a placeholder (see below). Four medium galleries live 2026-11-28: Oil (31 works), Acrylics (37 works), Gouache, Mixed Media (coming soon). The five works first listed are acrylic, not oil (corrected 2026-11-28). Sizes and prices for the 2026-11-28 batch are still to be added — works without a size show "Size to be added", works without a price show "Price to decide".
 
 ## Look
 
@@ -25,8 +25,8 @@ media library.
 
 Original works are grouped by medium into four galleries:
 
-- Oil — `gallery-oil.html` — 5 works (2026-11-28)
-- Acrylics — `gallery-acrylics.html` — coming soon
+- Oil — `gallery-oil.html` — 31 works (2026-11-28)
+- Acrylics — `gallery-acrylics.html` — 37 works (2026-11-28)
 - Gouache — `gallery-gouache.html` — coming soon
 - Mixed Media — `gallery-mixed-media.html` — coming soon
 

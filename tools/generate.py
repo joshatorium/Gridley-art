@@ -40,6 +40,22 @@ def status_html(w):
     return f'<p class="status-line"><span class="badge">{label}</span>{price}</p>'
 
 
+def frame(w):
+    """landscape or portrait. Inch size when known, else the photo pixels."""
+    width = w.get("width") or w.get("photo_width")
+    height = w.get("height") or w.get("photo_height")
+    if width and height:
+        return "landscape" if width >= height else "portrait"
+    return "landscape"
+
+
+def dims_text(w):
+    """'18 × 24 in' when the inch size is known, else 'Size to be added'."""
+    if w.get("width") and w.get("height"):
+        return f"{w['width']} × {w['height']} in"
+    return "Size to be added"
+
+
 def json_ld(w):
     data = {
         "@context": "https://schema.org",
@@ -48,10 +64,11 @@ def json_ld(w):
         "creator": {"@type": "Person", "name": "Joshua Patrick Gridley"},
         "artMedium": w["medium"],
         "description": w["description"],
-        "width": {"@type": "QuantitativeValue", "value": w["width"], "unitCode": "INH"},
-        "height": {"@type": "QuantitativeValue", "value": w["height"], "unitCode": "INH"},
         "url": f"{BASE}/artwork-{w['id']}.html",
     }
+    if w.get("width") and w.get("height"):
+        data["width"] = {"@type": "QuantitativeValue", "value": w["width"], "unitCode": "INH"}
+        data["height"] = {"@type": "QuantitativeValue", "value": w["height"], "unitCode": "INH"}
     if w["status"] == "sold" and w.get("sold_price"):
         data["offers"] = {
             "@type": "Offer",
@@ -72,13 +89,15 @@ def json_ld(w):
 
 def art_visual(w):
     """Real <img> when the photo file exists, placeholder block otherwise."""
-    frame = "landscape" if w["width"] >= w["height"] else "portrait"
-    dims = f"{w['width']} × {w['height']} in"
+    dims = dims_text(w)
+    alt = f"{html.escape(w['title'])} — original {html.escape(w['medium'].lower())}"
+    if w.get("width") and w.get("height"):
+        alt += f", {dims}"
     if (ROOT / w["image"]).exists():
         return (f'<img src="{html.escape(w["image"])}" '
-                f'alt="{html.escape(w["title"])} — original oil painting, {dims}" '
-                f'class="art-photo {frame}">')
-    return (f'<div class="art-frame {frame}" role="img" aria-label="Photo coming soon: {html.escape(w["title"])}">'
+                f'alt="{alt}" '
+                f'class="art-photo {frame(w)}">')
+    return (f'<div class="art-frame {frame(w)}" role="img" aria-label="Photo coming soon: {html.escape(w["title"])}">'
             f'<div class="art-frame-inner">'
             f'<p class="art-frame-title">{html.escape(w["title"])}</p>'
             f'<p class="art-frame-note">PHOTO COMING SOON · {dims.upper()}</p>'
@@ -97,7 +116,8 @@ GALLERY_NAMES = {"oil": "Oil", "acrylics": "Acrylics", "gouache": "Gouache", "mi
 def page(w, prev_w, next_w):
     title = html.escape(w["title"])
     desc = html.escape(w["description"])
-    frame = "landscape" if w["width"] >= w["height"] else "portrait"
+    dims = dims_text(w)
+    size_bits = f", {dims}" if w.get("width") and w.get("height") else ""
     shop = html.escape(w.get("shop_url") or "https://joshatorium.com")
     return f"""<!doctype html>
 <html lang="en">
@@ -105,16 +125,16 @@ def page(w, prev_w, next_w):
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{title} — Gridley.art</title>
-  <meta name="description" content="{title} — original {html.escape(w['medium'].lower())} by Joshua Patrick Gridley, {w['width']} × {w['height']} in. {desc}">
+  <meta name="description" content="{title} — original {html.escape(w['medium'].lower())} by Joshua Patrick Gridley{size_bits}. {desc}">
   <link rel="canonical" href="{BASE}/artwork-{w['id']}.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="{title} — Gridley.art">
-  <meta property="og:description" content="{title} — original {html.escape(w['medium'].lower())} by Joshua Patrick Gridley, {w['width']} × {w['height']} in.">
+  <meta property="og:description" content="{title} — original {html.escape(w['medium'].lower())} by Joshua Patrick Gridley{size_bits}.">
   <meta property="og:url" content="{BASE}/artwork-{w['id']}.html">
   <meta property="og:site_name" content="Gridley.art">
 {og_image(w)}  <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="{title} — Gridley.art">
-  <meta name="twitter:description" content="Original {html.escape(w['medium'].lower())} by Joshua Patrick Gridley, {w['width']} × {w['height']} in.">
+  <meta name="twitter:description" content="Original {html.escape(w['medium'].lower())} by Joshua Patrick Gridley{size_bits}.">
   <script type="application/ld+json">
 {json_ld(w)}
   </script>
@@ -145,7 +165,7 @@ def page(w, prev_w, next_w):
         <h1>{title}</h1>
         <dl class="wall-label">
           <dt>Medium</dt><dd>{html.escape(w['medium'])}</dd>
-          <dt>Size</dt><dd>{w['width']} × {w['height']} in</dd>
+          <dt>Size</dt><dd>{dims}</dd>
         </dl>
         {status_html(w)}
         <p>{desc}</p>

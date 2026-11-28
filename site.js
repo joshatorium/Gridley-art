@@ -9,12 +9,20 @@
     price_to_decide: "Price to decide"
   };
   function money(n) { return "$" + Number(n).toLocaleString("en-US"); }
-  function frameClass(w) { return w.width >= w.height ? "landscape" : "portrait"; }
+  function frameClass(w) {
+    var pw = w.width || w.photo_width, ph = w.height || w.photo_height;
+    if (pw && ph) return pw >= ph ? "landscape" : "portrait";
+    return "landscape";
+  }
+  function dimsText(w) {
+    return (w.width && w.height) ? (w.width + " × " + w.height + " in") : "Size to be added";
+  }
   // If the photo file exists it is shown; if not, the placeholder block
   // is shown instead (the onerror fallback swaps it in).
   function artVisual(w) {
-    var dims = w.width + " × " + w.height + " in";
-    return '<img src="' + w.image + '" alt="' + w.title + ' — original oil painting, ' + dims + '" loading="lazy" class="art-photo ' + frameClass(w) + '" onerror="gridleyImgFallback(this, \'' + w.title.replace(/'/g, "\\'") + "', '" + dims + "')\">" +
+    var dims = dimsText(w);
+    var alt = w.title + " — original " + w.medium.toLowerCase() + ((w.width && w.height) ? ", " + dims : "");
+    return '<img src="' + w.image + '" alt="' + alt + '" loading="lazy" class="art-photo ' + frameClass(w) + '" onerror="gridleyImgFallback(this, \'' + w.title.replace(/'/g, "\\'") + "', '" + dims + "')\">" +
       '<div class="art-frame ' + frameClass(w) + '" role="img" aria-label="Photo coming soon: ' + w.title + '" hidden>' +
       '<div class="art-frame-inner"><p class="art-frame-title">' + w.title + '</p>' +
       '<p class="art-frame-note">PHOTO COMING SOON · ' + dims.toUpperCase() + '</p></div></div>';
@@ -41,7 +49,7 @@
     return '<li class="card"><a href="artwork-' + w.id + '.html">' +
       artVisual(w) +
       '<h3 class="art-title">' + w.title + "</h3>" +
-      "<p>" + w.medium + " · " + w.width + " × " + w.height + " in</p>" +
+      "<p>" + w.medium + " · " + dimsText(w) + "</p>" +
       statusLine(w) + "</a></li>";
   }
   function render(data) {
@@ -86,9 +94,9 @@
       detail.innerHTML =
         '<div class="artwork-layout"><div>' +
         artVisual(w) + '</div>' +
-        '<div><p class="eyebrow">Original oil painting</p><h1>' + w.title + '</h1>' +
+        '<div><p class="eyebrow">Original ' + w.medium.toLowerCase() + '</p><h1>' + w.title + '</h1>' +
         '<dl class="wall-label"><dt>Medium</dt><dd>' + w.medium + '</dd>' +
-        '<dt>Size</dt><dd>' + w.width + ' × ' + w.height + ' in</dd></dl>' +
+        '<dt>Size</dt><dd>' + dimsText(w) + '</dd></dl>' +
         statusLine(w) + "<p>" + w.description + "</p>" +
         '<div class="actions"><a class="btn" href="contact.html?work=' + encodeURIComponent(w.title) + '">Enquire about this work</a>' +
         '<a class="btn btn-ghost" href="' + w.shop_url + '">Shop prints &amp; merchandise</a></div></div></div>' +
