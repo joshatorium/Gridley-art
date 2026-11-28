@@ -31,6 +31,30 @@ IMG = ROOT / "images"
 TITLE_FIXES = {
     "Toms Thumb": "Tom's Thumb",
     "A Mountains Secret": "A Mountain's Secret",
+    "Warriors Sunset Path": "Warrior's Sunset Path",
+    "Rivers Wonder": "River's Wonder",
+    "Superstition At Sunset": "Superstition at Sunset",
+}
+
+# Oil gallery order set by Joshua 2026-11-28. Works not listed here go after,
+# in manifest order.
+OIL_ORDER = [
+    "Desert Jewel Bloom 1", "Desert Jewel Bloom 2", "Desert Jewel Bloom 3",
+    "Welcome to AZ", "At the Edge of Light", "Warrior's Sunset Path",
+    "Violet Wanderer", "Superstition at Sunset", "River's Wonder",
+    "Bloom and Solitude", "Hillside Harmony", "Endless Expanse",
+    "Endless Expanse 2", "Solitude in the Red Sands", "Boundless Spirit",
+    "Whispers of the River", "Rustic Elegance", "The Gold", "The Summit",
+    "Dawn Over Red Rock", "Golden Grazing", "Tom's Thumb", "Hike to the Vortex",
+    "A Mountain's Secret", "Wild Horses", "Sunrise Over the Desert", "Lake Powell",
+]
+
+# Known facts per work id: (width_in, height_in, medium, status, sold_price).
+# Sizes and prices are added here only when Joshua gives them — never guessed.
+KNOWN_FACTS = {
+    "desert-jewel-bloom-1": (36, 24, "Oil on linen", "sold", 8000),
+    "desert-jewel-bloom-2": (36, 24, "Oil on linen", "price_to_decide", None),
+    "desert-jewel-bloom-3": (36, 24, "Oil on linen", "price_to_decide", None),
 }
 
 # The five works first put on the site: id -> (width, height, status, sold_price)
@@ -72,16 +96,34 @@ def work_from_manifest(e, gallery, medium, photo_w, photo_h):
     }
 
 
+def apply_facts(w):
+    """Apply Joshua's known size/medium/price facts for a work, if any."""
+    facts = KNOWN_FACTS.get(w["id"])
+    if not facts:
+        return w
+    width, height, medium, status, sold = facts
+    w.update({"width": width, "height": height, "medium": medium,
+              "status": status, "sold_price": sold})
+    w["description"] = f"Original {medium.lower()} by Joshua Patrick Gridley."
+    if status == "sold":
+        w["description"] += " Sold."
+    return w
+
+
 def main():
     oils = json.loads((IMG / "oils-manifest.json").read_text())["works"]
     acrylics = json.loads((IMG / "acrylics-manifest.json").read_text())["files"]
     old = json.loads((ROOT / "artworks.json").read_text())
     old_by_id = {w["id"]: w for w in old["works"]}
 
-    works = []
+    oil_works = []
     for e in oils:
-        works.append(work_from_manifest(e, "oil", "Oil painting",
-                                        e["web_width"], e["web_height"]))
+        oil_works.append(apply_facts(work_from_manifest(e, "oil", "Oil painting",
+                                        e["web_width"], e["web_height"])))
+    # Joshua's Oil order first, then the rest in manifest order.
+    order_index = {t: i for i, t in enumerate(OIL_ORDER)}
+    oil_works.sort(key=lambda w: order_index.get(w["title"], len(order_index)))
+    works = oil_works
     for e in acrylics:
         flag = e.get("flag") or ""
         if any(f in flag for f in EXCLUDED_FLAGS):
