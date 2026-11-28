@@ -69,6 +69,8 @@ KNOWN_FACTS = {
     "the-gold": (18, 24, "Oil on linen", "sold", None),
     "the-summit": (16, 20, "Oil on linen", "sold", None),
     "hike-to-the-vortex": (16, 20, "Oil on linen", "sold", None),
+    "rivers-wonder": (18, 24, "Oil on linen", "price_to_decide", None),
+    "at-the-edge-of-light": (24, 30, "Oil on linen", "price_to_decide", None),
 }
 
 # The five works first put on the site: id -> (width, height, status, sold_price)

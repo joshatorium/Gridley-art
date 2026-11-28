@@ -66,11 +66,11 @@
       "gallery": "oil"
     },
     {
-      "description": "Original oil painting by Joshua Patrick Gridley.",
-      "height": null,
+      "description": "Original oil on linen by Joshua Patrick Gridley.",
+      "height": 30,
       "id": "at-the-edge-of-light",
       "image": "images/at-the-edge-of-light.jpg",
-      "medium": "Oil painting",
+      "medium": "Oil on linen",
       "price": null,
       "photo_width": 1333,
       "photo_height": 1600,
@@ -78,7 +78,7 @@
       "sold_price": null,
       "status": "price_to_decide",
       "title": "At the Edge of Light",
-      "width": null,
+      "width": 24,
       "gallery": "oil"
     },
     {
@@ -130,11 +130,11 @@
       "gallery": "oil"
     },
     {
-      "description": "Original oil painting by Joshua Patrick Gridley.",
-      "height": null,
+      "description": "Original oil on linen by Joshua Patrick Gridley.",
+      "height": 24,
       "id": "rivers-wonder",
       "image": "images/rivers-wonder.jpg",
-      "medium": "Oil painting",
+      "medium": "Oil on linen",
       "price": null,
       "photo_width": 1200,
       "photo_height": 1600,
@@ -142,7 +142,7 @@
       "sold_price": null,
       "status": "price_to_decide",
       "title": "River's Wonder",
-      "width": null,
+      "width": 18,
       "gallery": "oil"
     },
     {
