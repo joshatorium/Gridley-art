@@ -148,7 +148,11 @@ img { max-width: 100%; height: auto; display: block; }
 .art-photo { width: 100%; height: auto; border: 1px solid var(--line); }
 
 /* Placeholder artwork block — replaced by the real photo from Google Drive.
-   Aspect ratio follows the work: 24x18 = 4/3, 18x24 = 3/4. */
+   Aspect ratio follows the work: 24x18 = 4/3, 18x24 = 3/4.
+   The [hidden] rule is needed: .art-frame sets display:flex, which
+   otherwise overrides the browser's built-in display:none for hidden,
+   so the placeholder would show under every real photo. */
+[hidden] { display: none !important; }
 .art-frame {
   position: relative;
   overflow: hidden;
