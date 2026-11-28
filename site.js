@@ -53,6 +53,35 @@
       "<p>" + w.medium + " · " + dimsText(w) + "</p>" +
       statusLine(w) + "</a></li>";
   }
+  // Tile slideshows on the home page: the Oil and Acrylics tiles cycle
+  // through their gallery's works, one every 4 seconds, crossfading.
+  // The two <img> elements in the tile take turns as the visible one.
+  // No rotation when the visitor prefers reduced motion, and no slide
+  // advances while the tab is hidden. Without JavaScript the first
+  // image in the tile simply stays put.
+  function startSlideshows(data) {
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    document.querySelectorAll("[data-slideshow]").forEach(function (el) {
+      var works = data.works.filter(function (w) { return w.gallery === el.getAttribute("data-slideshow"); });
+      if (works.length < 2) return;
+      var imgs = el.querySelectorAll("img");
+      if (imgs.length < 2) return;
+      var i = 0;
+      var ahead = new Image(); ahead.src = works[2 % works.length].image;
+      setInterval(function () {
+        if (document.hidden) return;
+        var next = (i + 1) % works.length;
+        var w = works[next];
+        var inn = imgs[(i + 1) % 2], out = imgs[i % 2];
+        inn.src = w.image;
+        inn.alt = w.title + " — original " + w.medium.toLowerCase();
+        inn.classList.add("is-current");
+        out.classList.remove("is-current");
+        var p = new Image(); p.src = works[(next + 1) % works.length].image;
+        i = next;
+      }, 4000);
+    });
+  }
   function render(data) {
     var grid = document.getElementById("gallery-grid");
     if (grid) {
@@ -79,6 +108,7 @@
         select.appendChild(o);
       });
     }
+    startSlideshows(data);
     // Artwork template page: artwork.html?id=<id>
     var detail = document.getElementById("artwork-detail");
     if (detail) {

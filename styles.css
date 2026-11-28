@@ -158,6 +158,16 @@ img { max-width: 100%; height: auto; display: block; }
 .gallery-tile p { margin: 0.15rem 0; color: var(--bone-dim); font-size: 0.95rem; }
 .gallery-tile .count { color: var(--gold); font-size: 0.78rem; letter-spacing: 0.22em; text-transform: uppercase; }
 
+/* Tile slideshow — a small rotating image on the Oil and Acrylics tiles.
+   Two stacked images crossfade; site.js swaps them every 4 seconds.
+   Without JavaScript the first image stays put. */
+.tile-slideshow { position: relative; aspect-ratio: 4 / 3; overflow: hidden; margin: -2rem -1.5rem 1.25rem; background: var(--ink-soft); }
+.tile-slideshow img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 1s ease; }
+.tile-slideshow img.is-current { opacity: 1; }
+@media (prefers-reduced-motion: reduce) {
+  .tile-slideshow img { transition: none; }
+}
+
 /* Gallery grid */
 .gallery {
   display: grid;
