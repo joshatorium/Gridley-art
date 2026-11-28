@@ -80,6 +80,7 @@ KNOWN_FACTS = {
     "dawn-over-red-rock": (36, 24, "Oil on linen", "available", None, 4400),
     "toms-thumb": (16, 12, "Oil on linen", "available", None, 1300),
     "bloom-and-solitude": (24, 18, "Oil on linen", "available", None, 4000),
+    "evolving-voyage": (30, 24, "Oil on linen", "available", None, 6500),
 }
 
 # The five works first put on the site: id -> (width, height, status, sold_price)

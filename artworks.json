@@ -466,19 +466,19 @@
       "gallery": "oil"
     },
     {
-      "description": "Original oil painting by Joshua Patrick Gridley.",
-      "height": null,
+      "description": "Original oil on linen by Joshua Patrick Gridley.",
+      "height": 24,
       "id": "evolving-voyage",
       "image": "images/evolving-voyage.jpg",
-      "medium": "Oil painting",
-      "price": null,
+      "medium": "Oil on linen",
+      "price": 6500,
       "photo_width": 1600,
       "photo_height": 1387,
       "shop_url": "https://joshatorium.com",
       "sold_price": null,
-      "status": "price_to_decide",
+      "status": "available",
       "title": "Evolving Voyage",
-      "width": null,
+      "width": 30,
       "gallery": "oil"
     },
     {
