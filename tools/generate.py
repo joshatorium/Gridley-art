@@ -30,9 +30,9 @@ def money(n):
 
 
 def status_html(w):
+    # Sold works show only the Sold badge — never a sold price.
     if w["status"] == "sold":
-        sold = f" &nbsp;Sold for <strong>{money(w['sold_price'])}</strong>" if w.get("sold_price") else ""
-        return f'<p class="status-line"><span class="badge badge-sold">Sold</span>{sold}</p>'
+        return '<p class="status-line"><span class="badge badge-sold">Sold</span></p>'
     if w["status"] == "price_to_decide":
         return '<p class="status-line"><span class="badge">Price to decide</span> &nbsp;Enquire for the price.</p>'
     label = STATUS_LABELS.get(w["status"], w["status"])
@@ -69,15 +69,8 @@ def json_ld(w):
     if w.get("width") and w.get("height"):
         data["width"] = {"@type": "QuantitativeValue", "value": w["width"], "unitCode": "INH"}
         data["height"] = {"@type": "QuantitativeValue", "value": w["height"], "unitCode": "INH"}
-    if w["status"] == "sold" and w.get("sold_price"):
-        data["offers"] = {
-            "@type": "Offer",
-            "price": w["sold_price"],
-            "priceCurrency": "USD",
-            "availability": "https://schema.org/OutOfStock",
-            "description": "Sold",
-        }
-    elif w.get("price"):
+    # Sold works never carry an offer/price in the structured data either.
+    if w.get("price") and w["status"] != "sold":
         data["offers"] = {
             "@type": "Offer",
             "price": w["price"],
@@ -211,6 +204,22 @@ def page(w, prev_w, next_w):
 """
 
 
+def noscript_block(works):
+    """Fallback list for visitors with JavaScript off. No prices, ever."""
+    if not works:
+        return ('      <noscript>\n'
+                '        <p>No works in this gallery yet. See the <a href="gallery-oil.html">Oil gallery</a> or <a href="contact.html">contact Joshua</a>.</p>\n'
+                '      </noscript>')
+    lines = ['      <noscript>', '        <ul>']
+    for w in works:
+        bits = [dims_text(w)]
+        if w["status"] == "sold":
+            bits.append("Sold")
+        lines.append(f'          <li><a href="artwork-{w["id"]}.html">{html.escape(w["title"])}</a> — {", ".join(bits)}</li>')
+    lines += ['        </ul>', '      </noscript>']
+    return "\n".join(lines)
+
+
 def main():
     data = json.loads((ROOT / "artworks.json").read_text())
     works = data["works"]
@@ -219,6 +228,18 @@ def main():
         next_w = works[(i + 1) % len(works)]
         (ROOT / f"artwork-{w['id']}.html").write_text(page(w, prev_w, next_w))
         print(f"wrote artwork-{w['id']}.html")
+    import re
+    for slug in ("oil", "acrylics", "gouache", "mixed-media"):
+        path = ROOT / f"gallery-{slug}.html"
+        if not path.exists():
+            continue
+        t = path.read_text()
+        t2, n = re.subn(r"      <noscript>.*?</noscript>",
+                        noscript_block([w for w in works if w["gallery"] == slug]),
+                        t, count=1, flags=re.S)
+        if n:
+            path.write_text(t2)
+            print(f"refreshed gallery-{slug}.html noscript list")
     urls = ["", "galleries.html", "gallery-oil.html", "gallery-acrylics.html", "gallery-gouache.html", "gallery-mixed-media.html", "about.html", "contact.html"] + [f"artwork-{w['id']}.html" for w in works]
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']

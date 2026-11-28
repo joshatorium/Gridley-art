@@ -13,7 +13,7 @@ Rules, all from Joshua 2026-11-28:
   Polaroids (flagged as not paintings, Joshua has not confirmed them).
 - The five works first put on the site are ACRYLIC, not oil. They move to
   the Acrylics gallery with their corrected sizes kept; Palo Verde Pathway
-  stays Sold for $2,500.
+  stays Sold (no sold price is shown on the site, per Joshua 2026-11-28).
 - Titles fixed per Joshua: "Tom's Thumb", "A Mountain's Secret".
 - "At the Edge of Light" is an oil original on gridley.art; its limited
   edition lives on joshatorium.com only and is NOT listed here.
@@ -51,13 +51,16 @@ OIL_ORDER = [
 
 # Known facts per work id: (width_in, height_in, medium, status, sold_price).
 # Sizes and prices are added here only when Joshua gives them — never guessed.
+# Sold works never carry a sold price here: Joshua decided 2026-11-28 that sold
+# works show only "Sold". Sold prices live in his private records, not on the site.
 KNOWN_FACTS = {
-    "desert-jewel-bloom-1": (36, 24, "Oil on linen", "sold", 8000),
+    "desert-jewel-bloom-1": (36, 24, "Oil on linen", "sold", None),
     "desert-jewel-bloom-2": (36, 24, "Oil on linen", "price_to_decide", None),
     "desert-jewel-bloom-3": (36, 24, "Oil on linen", "price_to_decide", None),
     "violet-wanderer": (18, 24, "Oil on linen", "sold", None),
-    "endless-expanse": (20, 16, "Oil on linen", "sold", 2500),
-    "solitude-in-the-red-sands": (16, 20, "Oil on linen", "sold", 2100),
+    "endless-expanse": (20, 16, "Oil on linen", "sold", None),
+    "solitude-in-the-red-sands": (16, 20, "Oil on linen", "sold", None),
+    "endless-expanse-2": (18, 24, "Oil on linen", "sold", None),
 }
 
 # The five works first put on the site: id -> (width, height, status, sold_price)
@@ -66,7 +69,7 @@ FIVE = {
     "prismatic-dixie-mine": (24, 18, "price_to_decide", None),
     "golden-trail-through-the-desert": (24, 18, "price_to_decide", None),
     "a-world-awaits": (24, 18, "price_to_decide", None),
-    "palo-verde-pathway": (18, 24, "sold", 2500),
+    "palo-verde-pathway": (18, 24, "sold", None),
 }
 
 EXCLUDED_FLAGS = (

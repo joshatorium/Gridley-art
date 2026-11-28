@@ -99,34 +99,27 @@ do not end with a single orphaned word.
 
 ## How sold works show
 
-Set `status` to `"sold"` and `sold_price` to the amount, e.g. `2500`:
+Set `status` to `"sold"` and leave `sold_price` as `null`:
 
 ```json
 "status": "sold",
-"sold_price": 2500
+"sold_price": null
 ```
 
-The work then shows a gold **SOLD** badge plus “Sold for $2,500” on
-the gallery card and on its own page, and its JSON-LD marks it
-OutOfStock. It stays listed — it is never hidden or deleted. To mark a
-work reserved instead, use `"status": "reserved"` and leave
-`sold_price` as `null`.
+The work then shows a gold **SOLD** badge only, on the gallery card
+and on its own page. No sold price is shown anywhere on the site —
+not on the page, not in the data file, not in the search data. Sold
+prices are Joshua's private records, not site content. The work stays
+listed — it is never hidden or deleted. To mark a work reserved
+instead, use `"status": "reserved"` and leave `sold_price` as `null`.
 
-## Draft data in this folder
+## Data in this folder
 
-The five works in `artworks.json` are **draft data only**:
-
-- Companions Journey to Red Rock — 18 × 24 in — price to decide
-- Prismatic Dixie Mine — 24 × 18 in — price to decide
-- Golden Trail Through the Desert — 24 × 18 in — price to decide
-- A World Awaits — 24 × 18 in — price to decide
-- Palo Verde Pathway — 18 × 24 in — **Sold for $2,500**
-
-The four unsold works have `price: null` and `status:
-"price_to_decide"`. **No $2,500 for-sale price is shown for them** —
-that price was only the sold price of Palo Verde Pathway, and Joshua
-has not decided the price of the others yet. Do not publish with a
-price until he confirms it.
+`artworks.json` holds 68 works (2026-11-28): 31 Oil, 37 Acrylics.
+Sold works show only the Sold badge, with no price. Works with no
+size yet show "Size to be added"; works with no price yet show "Price
+to decide" and have `price: null` and `status: "price_to_decide"`. Do
+not publish a size or a price until Joshua confirms it.
 
 The biblical works in progress are **not** on this site, as decided.
 

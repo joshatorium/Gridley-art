@@ -33,9 +33,9 @@
     img.remove();
   };
   function statusLine(w) {
+    // Sold works show only the Sold badge — never a sold price.
     if (w.status === "sold") {
-      return '<p class="status-line"><span class="badge badge-sold">Sold</span> ' +
-        (w.sold_price ? " &nbsp;Sold for <strong>" + money(w.sold_price) + "</strong>" : "") + "</p>";
+      return '<p class="status-line"><span class="badge badge-sold">Sold</span></p>';
     }
     if (w.status === "price_to_decide") {
       return '<p class="status-line"><span class="badge">Price to decide</span> &nbsp;Enquire for the price.</p>';
