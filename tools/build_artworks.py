@@ -61,6 +61,7 @@ KNOWN_FACTS = {
     "endless-expanse": (20, 16, "Oil on linen", "sold", None),
     "solitude-in-the-red-sands": (16, 20, "Oil on linen", "sold", None),
     "endless-expanse-2": (18, 24, "Oil on linen", "sold", None),
+    "rustic-elegance": (20, 16, "Oil on linen", "sold", None),
 }
 
 # The five works first put on the site: id -> (width, height, status, sold_price)
