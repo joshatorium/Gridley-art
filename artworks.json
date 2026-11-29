@@ -161,7 +161,34 @@
       "status": "price_to_decide",
       "title": "Superstition at Sunset",
       "width": null,
-      "gallery": "oil"
+      "gallery": "oil",
+      "videos": [
+        {
+          "url": "https://www.instagram.com/reel/DFEfRv2vlpO/",
+          "label": "Starting out \u2014 January 20, 2025",
+          "thumb": "images/superstition-at-sunset-reel-1.jpg"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DFHR97yJ2Si/",
+          "label": "More progress \u2014 January 21, 2025",
+          "thumb": "images/superstition-at-sunset-reel-2.jpg"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DFJOZ-oSfas/",
+          "label": "Today's progress \u2014 January 22, 2025",
+          "thumb": "images/superstition-at-sunset-reel-3.jpg"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DFL0xyjSla5/",
+          "label": "Painting the saguaro \u2014 January 23, 2025",
+          "thumb": "images/superstition-at-sunset-reel-4.jpg"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DFWRnERyegR/",
+          "label": "Nearly finished \u2014 January 27, 2025",
+          "thumb": "images/superstition-at-sunset-reel-5.jpg"
+        }
+      ]
     },
     {
       "description": "Original oil on linen by Joshua Patrick Gridley.",
@@ -215,7 +242,24 @@
       "status": "available",
       "title": "Bloom and Solitude",
       "width": 24,
-      "gallery": "oil"
+      "gallery": "oil",
+      "videos": [
+        {
+          "url": "https://www.instagram.com/reel/DE5oHBwzp7d/",
+          "label": "Starting out \u2014 January 16, 2025",
+          "thumb": "images/bloom-and-solitude-reel-1.jpg"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DE79y69SlbO/",
+          "label": "More progress \u2014 January 17, 2025",
+          "thumb": "images/bloom-and-solitude-reel-2.jpg"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DFDuHMDSQeX/",
+          "label": "More progress \u2014 January 20, 2025",
+          "thumb": "images/bloom-and-solitude-reel-3.jpg"
+        }
+      ]
     },
     {
       "description": "Original oil on canvas by Joshua Patrick Gridley.",

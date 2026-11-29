@@ -397,6 +397,44 @@ MEDIA = {
              "thumb": "images/rivers-wonder-reel-4.jpg"},
         ],
     },
+    # Superstition at Sunset — Joshua 2026-11-29: five Instagram reels,
+    # a progress series from January 20 to 27, 2025 (starting out, more
+    # progress, today's progress, the saguaro, nearly finished).
+    "superstition-at-sunset": {
+        "videos": [
+            {"url": "https://www.instagram.com/reel/DFEfRv2vlpO/",
+             "label": "Starting out — January 20, 2025",
+             "thumb": "images/superstition-at-sunset-reel-1.jpg"},
+            {"url": "https://www.instagram.com/reel/DFHR97yJ2Si/",
+             "label": "More progress — January 21, 2025",
+             "thumb": "images/superstition-at-sunset-reel-2.jpg"},
+            {"url": "https://www.instagram.com/reel/DFJOZ-oSfas/",
+             "label": "Today's progress — January 22, 2025",
+             "thumb": "images/superstition-at-sunset-reel-3.jpg"},
+            {"url": "https://www.instagram.com/reel/DFL0xyjSla5/",
+             "label": "Painting the saguaro — January 23, 2025",
+             "thumb": "images/superstition-at-sunset-reel-4.jpg"},
+            {"url": "https://www.instagram.com/reel/DFWRnERyegR/",
+             "label": "Nearly finished — January 27, 2025",
+             "thumb": "images/superstition-at-sunset-reel-5.jpg"},
+        ],
+    },
+    # Bloom and Solitude — Joshua 2026-11-29: three Instagram reels, a
+    # progress series from January 16 to 20, 2025 (starting out, more
+    # progress, more progress).
+    "bloom-and-solitude": {
+        "videos": [
+            {"url": "https://www.instagram.com/reel/DE5oHBwzp7d/",
+             "label": "Starting out — January 16, 2025",
+             "thumb": "images/bloom-and-solitude-reel-1.jpg"},
+            {"url": "https://www.instagram.com/reel/DE79y69SlbO/",
+             "label": "More progress — January 17, 2025",
+             "thumb": "images/bloom-and-solitude-reel-2.jpg"},
+            {"url": "https://www.instagram.com/reel/DFDuHMDSQeX/",
+             "label": "More progress — January 20, 2025",
+             "thumb": "images/bloom-and-solitude-reel-3.jpg"},
+        ],
+    },
 }
 
 
