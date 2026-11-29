@@ -492,11 +492,11 @@
       "gallery": "oil"
     },
     {
-      "description": "Original oil painting by Joshua Patrick Gridley.",
-      "height": null,
+      "description": "Original oil on linen by Joshua Patrick Gridley.",
+      "height": 24,
       "id": "awakening-in-cosmic-waters",
       "image": "images/awakening-in-cosmic-waters.jpg",
-      "medium": "Oil painting",
+      "medium": "Oil on linen",
       "price": null,
       "photo_width": 1600,
       "photo_height": 1067,
@@ -504,7 +504,7 @@
       "sold_price": null,
       "status": "price_to_decide",
       "title": "Awakening in Cosmic Waters",
-      "width": null,
+      "width": 36,
       "gallery": "oil",
       "video_url": "https://youtube.com/shorts/lQyCsnTCu-M"
     },
