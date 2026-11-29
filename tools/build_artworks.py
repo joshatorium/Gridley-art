@@ -261,6 +261,15 @@ MEDIA = {
              "thumb": "images/primal-crash-reel.jpg"},
         ],
     },
+    # Lake Powell — Joshua 2026-11-29: one Instagram reel, work in
+    # progress, June 14, 2025.
+    "lake-powell": {
+        "videos": [
+            {"url": "https://www.instagram.com/reel/DK5u5pPPJwg/",
+             "label": "Work in progress — June 14, 2025",
+             "thumb": "images/lake-powell-reel.jpg"},
+        ],
+    },
 }
 
 

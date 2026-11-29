@@ -448,7 +448,14 @@
       "status": "price_to_decide",
       "title": "Lake Powell",
       "width": null,
-      "gallery": "oil"
+      "gallery": "oil",
+      "videos": [
+        {
+          "url": "https://www.instagram.com/reel/DK5u5pPPJwg/",
+          "label": "Work in progress \u2014 June 14, 2025",
+          "thumb": "images/lake-powell-reel.jpg"
+        }
+      ]
     },
     {
       "description": "Original oil painting by Joshua Patrick Gridley.",
