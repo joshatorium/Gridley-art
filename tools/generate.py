@@ -109,6 +109,17 @@ def og_image(w):
     return '  <!-- TODO: add og:image once the real photo is in /images. Do not point it at a missing file. -->\n'
 
 
+def meta_description(title, medium, size_bits, desc):
+    """Search-result description: at most 155 characters, cut at a word
+    boundary with an ellipsis when shortened. Inputs are already
+    HTML-escaped; the cut falls on a space, so no entity is split."""
+    text = f"{title} — original {medium} by Joshua Patrick Gridley{size_bits}. {desc}"
+    if len(text) <= 155:
+        return text
+    cut = text[:154].rsplit(" ", 1)[0]
+    return cut + "…"
+
+
 GALLERY_NAMES = {"oil": "Oil", "acrylics": "Acrylics", "gouache": "Gouache", "mixed-media": "Mixed Media"}
 
 
@@ -124,7 +135,7 @@ def page(w, prev_w, next_w):
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{title} — Gridley.art</title>
-  <meta name="description" content="{title} — original {html.escape(w['medium'].lower())} by Joshua Patrick Gridley{size_bits}. {desc}">
+  <meta name="description" content="{meta_description(title, html.escape(w['medium'].lower()), size_bits, desc)}">
   <link rel="canonical" href="{BASE}/artwork-{w['id']}.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="{title} — Gridley.art">
