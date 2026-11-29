@@ -139,6 +139,22 @@
         '<a href="artwork-' + next.id + '.html"><span class="pager-label">Next work</span>' + next.title + ' →</a></nav>';
     }
   }
+  // Progress-video facade (artwork pages): tap the thumbnail to load the
+  // YouTube player in place. Without JavaScript the facade is a plain
+  // link to the video on YouTube.
+  document.addEventListener("click", function (e) {
+    var btn = e.target.closest ? e.target.closest("[data-youtube]") : null;
+    if (!btn) return;
+    e.preventDefault();
+    var frame = document.createElement("iframe");
+    frame.src = "https://www.youtube-nocookie.com/embed/" + btn.getAttribute("data-youtube") + "?autoplay=1&rel=0";
+    frame.title = btn.getAttribute("data-youtube-title") || "Watch the video";
+    frame.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+    frame.allowFullscreen = true;
+    frame.className = "video-player" + (btn.classList.contains("vertical") ? " vertical" : "");
+    btn.replaceWith(frame);
+  });
+
   fetch("artworks.json").then(function (r) { return r.json(); }).then(render).catch(function () {
     var grid = document.getElementById("gallery-grid");
     if (grid) grid.innerHTML = '<li><p>Gallery could not load. <a href="about.html">Read about Joshua</a> or <a href="contact.html">contact Joshua</a>.</p></li>';

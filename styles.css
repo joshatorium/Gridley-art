@@ -343,3 +343,22 @@ textarea { min-height: 140px; resize: vertical; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
 }
+
+/* Extra media on an artwork page: framed photo and progress video (2026-11-29).
+   The video is a click-to-play facade: a thumbnail that loads the YouTube
+   player only when tapped, so the page stays fast. */
+.artwork-media { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.artwork-media h2 { margin-bottom: 1rem; }
+.framed-photo { margin: 0 0 2rem; max-width: 720px; }
+.framed-photo img { border: 1px solid var(--line); }
+.framed-photo figcaption { margin-top: 0.5rem; color: var(--bone-dim); font-size: 0.95rem; }
+.video-facade { position: relative; display: block; width: 100%; margin: 0 auto; padding: 0; border: 1px solid var(--line); background: #000; cursor: pointer; text-decoration: none; overflow: hidden; }
+.video-facade.vertical { max-width: 400px; aspect-ratio: 9 / 16; }
+.video-facade:not(.vertical) { max-width: 720px; aspect-ratio: 16 / 9; }
+.video-facade img { width: 100%; height: 100%; object-fit: cover; }
+.video-play { position: absolute; inset: 0; display: grid; place-items: center; color: #fff; background: rgba(59, 42, 77, 0.25); transition: background 200ms var(--ease); }
+.video-facade:hover .video-play, .video-facade:focus-visible .video-play { background: rgba(59, 42, 77, 0.45); }
+.video-player { display: block; width: 100%; margin: 0 auto; border: 1px solid var(--line); }
+.video-player.vertical { max-width: 400px; aspect-ratio: 9 / 16; }
+.video-player:not(.vertical) { max-width: 720px; aspect-ratio: 16 / 9; }
+.video-note { text-align: center; color: var(--bone-dim); font-size: 0.95rem; margin-top: 0.75rem; }

@@ -12,7 +12,7 @@ No dependencies — Python 3 standard library only.
 import html
 import json
 from pathlib import Path
-from urllib.parse import quote_plus
+from urllib.parse import parse_qs, quote_plus, urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 BASE = "https://gridley.art"
@@ -109,6 +109,55 @@ def og_image(w):
     return '  <!-- TODO: add og:image once the real photo is in /images. Do not point it at a missing file. -->\n'
 
 
+def youtube_id(url):
+    """YouTube video ID from a watch, Shorts, or youtu.be link; else None."""
+    if not url:
+        return None
+    u = urlparse(url)
+    host = (u.hostname or "").lower()
+    if host.endswith("youtube.com"):
+        if u.path.startswith("/shorts/"):
+            parts = u.path.split("/")
+            return parts[2] if len(parts) > 2 and parts[2] else None
+        if u.path == "/watch":
+            return parse_qs(u.query).get("v", [None])[0]
+    if host == "youtu.be":
+        return u.path.lstrip("/") or None
+    return None
+
+
+def media_section(w):
+    """Extra media under the painting: framed photo and/or progress video.
+    Empty when the work has neither. The video is a click-to-play facade:
+    a thumbnail that loads the YouTube player only when tapped, so the page
+    stays fast. Without JavaScript the facade is a plain link to YouTube."""
+    parts = []
+    framed = w.get("framed_image")
+    if framed and (ROOT / framed).exists():
+        parts.append(
+            f'<figure class="framed-photo">'
+            f'<img src="{html.escape(framed)}" alt="{html.escape(w["title"])} — framed" loading="lazy">'
+            f'<figcaption>Framed</figcaption></figure>')
+    vid = youtube_id(w.get("video_url"))
+    if vid:
+        vertical = "/shorts/" in (w.get("video_url") or "")
+        cls = "video-facade vertical" if vertical else "video-facade"
+        title = html.escape(w["title"])
+        parts.append(
+            f'<h2>Watch it come to life</h2>'
+            f'<a class="{cls}" href="{html.escape(w["video_url"])}" target="_blank" rel="noopener" '
+            f'data-youtube="{vid}" data-youtube-title="Watch {title} come to life" '
+            f'aria-label="Play the video: {title} in progress">'
+            f'<img src="https://i.ytimg.com/vi/{vid}/hqdefault.jpg" alt="" loading="lazy">'
+            f'<span class="video-play" aria-hidden="true">'
+            f'<svg viewBox="0 0 24 24" width="64" height="64"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>'
+            f'</span></a>'
+            f'<p class="video-note">A short film of this painting in progress, on YouTube. It plays here.</p>')
+    if not parts:
+        return ""
+    return '<section class="artwork-media" aria-label="More of this painting">\n' + "\n".join(parts) + "\n</section>"
+
+
 def meta_description(title, medium, size_bits, desc):
     """Search-result description: at most 155 characters, cut at a word
     boundary with an ellipsis when shortened. Inputs are already
@@ -151,7 +200,7 @@ def page(w, prev_w, next_w):
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261128-audit">
+  <link rel="stylesheet" href="styles.css?v=20261129-media">
   <link rel="icon" href="favicon.ico">
 </head>
 <body>
@@ -185,6 +234,7 @@ def page(w, prev_w, next_w):
         </div>
       </div>
     </div>
+{media_section(w)}
     <nav class="pager" aria-label="More works">
       <a href="artwork-{prev_w['id']}.html"><span class="pager-label">Previous work</span>← {html.escape(prev_w['title'])}</a>
       <a href="gallery-{w.get('gallery', 'oil')}.html">All {GALLERY_NAMES.get(w.get('gallery', 'oil'), 'Oil')} works</a>
@@ -216,6 +266,7 @@ def page(w, prev_w, next_w):
       <p class="small footer-note">© Joshua Patrick Gridley. <a href="contact.html">Contact Joshua</a> to enquire about any work.</p>
     </div>
   </footer>
+  <script src="site.js?v=20261129-media" defer></script>
 </body>
 </html>
 """

@@ -144,6 +144,25 @@ EXCLUDED_FLAGS = (
 )
 
 
+# Extra media per work, from Joshua 2026-11-29. video_url is a YouTube link
+# (a Short or a normal video); framed_image is a photo of the work framed,
+# a path in images/, shown under the painting on the work's page.
+MEDIA = {
+    "desert-jewel-bloom-1": {
+        "video_url": "https://youtube.com/shorts/geU-wbnRl9Q",
+    },
+}
+
+
+def apply_media(w):
+    """Attach Joshua's extra media (video, framed photo) for a work, if any."""
+    media = MEDIA.get(w["id"])
+    if not media:
+        return w
+    w.update(media)
+    return w
+
+
 def fix_title(t):
     return TITLE_FIXES.get(t, t)
 
@@ -241,7 +260,7 @@ def main():
 
     data = {
         "_note": "The single file to edit to add or change a work. Set \"gallery\" to oil, acrylics, gouache or mixed-media. Sizes and prices for the 2026-11-28 batch are to be added later — never guess them. Palo Verde Pathway is the only sold work.",
-        "works": works,
+        "works": [apply_media(w) for w in works],
         "galleries": old["galleries"],
     }
     (ROOT / "artworks.json").write_text(json.dumps(data, indent=2) + "\n")
