@@ -1409,11 +1409,11 @@
       "gallery": "gouache"
     },
     {
-      "description": "Original mixed media painting by Joshua Patrick Gridley.",
-      "height": null,
+      "description": "Original mixed media on cold press panel by Joshua Patrick Gridley.",
+      "height": 20,
       "id": "the-primal-spark",
       "image": "images/the-primal-spark.jpg",
-      "medium": "Mixed media painting",
+      "medium": "Mixed Media on Cold Press Panel",
       "price": null,
       "photo_width": 1440,
       "photo_height": 1920,
@@ -1421,7 +1421,7 @@
       "sold_price": null,
       "status": "price_to_decide",
       "title": "The Primal Spark",
-      "width": null,
+      "width": 16,
       "gallery": "mixed-media",
       "videos": [
         {
@@ -1432,11 +1432,11 @@
       ]
     },
     {
-      "description": "Original mixed media painting by Joshua Patrick Gridley.",
-      "height": null,
+      "description": "Original mixed media on cold press panel by Joshua Patrick Gridley.",
+      "height": 20,
       "id": "the-birth-of-light",
       "image": "images/the-birth-of-light.jpg",
-      "medium": "Mixed media painting",
+      "medium": "Mixed Media on Cold Press Panel",
       "price": null,
       "photo_width": 1440,
       "photo_height": 1920,
@@ -1444,8 +1444,15 @@
       "sold_price": null,
       "status": "price_to_decide",
       "title": "The Birth of Light",
-      "width": null,
-      "gallery": "mixed-media"
+      "width": 16,
+      "gallery": "mixed-media",
+      "videos": [
+        {
+          "url": "https://www.instagram.com/reel/DIeQrCxJ2qe/",
+          "label": "Work in progress \u2014 April 15, 2025",
+          "thumb": "images/birth-of-light-reel.jpg"
+        }
+      ]
     },
     {
       "description": "Original mixed media painting by Joshua Patrick Gridley.",

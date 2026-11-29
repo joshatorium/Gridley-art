@@ -104,6 +104,10 @@ KNOWN_FACTS = {
     # Panel, 20"x16". Photo is portrait, so width 16, height 20.
     # Price to decide.
     "the-primal-spark": (16, 20, "Mixed Media on Cold Press Panel", "price_to_decide", None, None),
+    # The Birth of Light — Joshua 2026-11-29: Mixed Media on Cold Press
+    # Panel, 20"x16". Photo is portrait, so width 16, height 20.
+    # Price to decide.
+    "the-birth-of-light": (16, 20, "Mixed Media on Cold Press Panel", "price_to_decide", None, None),
     # Lateralus — Joshua 2026-11-29: Oil on linen, 36"x48". Photo is
     # landscape, so width 48, height 36. Commission painting — not for sale,
     # so it shows Sold. No price given.
@@ -283,6 +287,15 @@ MEDIA = {
              "thumb": "images/primal-spark-reel.jpg"},
         ],
     },
+    # The Birth of Light — Joshua 2026-11-29: one Instagram reel, work in
+    # progress, April 15, 2025.
+    "the-birth-of-light": {
+        "videos": [
+            {"url": "https://www.instagram.com/reel/DIeQrCxJ2qe/",
+             "label": "Work in progress — April 15, 2025",
+             "thumb": "images/birth-of-light-reel.jpg"},
+        ],
+    },
 }
 
 
@@ -380,15 +393,15 @@ def main():
         if any(f in flag for f in EXCLUDED_FLAGS):
             print(f"excluded (flagged, not a painting): {e['proposed_title']}")
             continue
-        works.append(work_from_manifest(e, "gouache", "Gouache painting",
-                                        e["pixel_width"], e["pixel_height"]))
+        works.append(apply_facts(work_from_manifest(e, "gouache", "Gouache painting",
+                                        e["pixel_width"], e["pixel_height"])))
     for e in mixed_media:
         flag = e.get("flag") or ""
         if any(f in flag for f in EXCLUDED_FLAGS):
             print(f"excluded (flagged, not a painting): {e['proposed_title']}")
             continue
-        works.append(work_from_manifest(e, "mixed-media", "Mixed media painting",
-                                        e["pixel_width"], e["pixel_height"]))
+        works.append(apply_facts(work_from_manifest(e, "mixed-media", "Mixed media painting",
+                                        e["pixel_width"], e["pixel_height"])))
 
     data = {
         "_note": "The single file to edit to add or change a work. Set \"gallery\" to oil, acrylics, gouache or mixed-media. Sizes and prices for the 2026-11-28 batch are to be added later — never guess them. Palo Verde Pathway is the only sold work.",
