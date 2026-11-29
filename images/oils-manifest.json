@@ -1,5 +1,5 @@
 {
-  "note": "Proposed titles only \u2014 Joshua to confirm.",
+  "note": "Proposed titles only — Joshua to confirm.",
   "works": [
     {
       "drive_id": "19fzG8Cstb8vSGFa32e-98ieZ1Lwa3jFv",
@@ -18,11 +18,11 @@
       "drive_filename": "DesertJewelBloom2.jpg",
       "slug": "desert-jewel-bloom-2",
       "web_filename": "desert-jewel-bloom-2.jpg",
-      "width": 1333,
-      "height": 2000,
-      "web_width": 1066,
+      "width": 1536,
+      "height": 1920,
+      "web_width": 1280,
       "web_height": 1600,
-      "web_bytes": 158326,
+      "web_bytes": 206951,
       "proposed_title": "Desert Jewel Bloom 2"
     },
     {
@@ -30,11 +30,11 @@
       "drive_filename": "DesertJewelBloom3.jpg",
       "slug": "desert-jewel-bloom-3",
       "web_filename": "desert-jewel-bloom-3.jpg",
-      "width": 1333,
-      "height": 2000,
-      "web_width": 1066,
+      "width": 1536,
+      "height": 1920,
+      "web_width": 1280,
       "web_height": 1600,
-      "web_bytes": 192917,
+      "web_bytes": 254578,
       "proposed_title": "Desert Jewel Bloom 3"
     },
     {
