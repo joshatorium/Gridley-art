@@ -309,6 +309,34 @@ MEDIA = {
              "thumb": "images/elemental-awakening-reel.jpg"},
         ],
     },
+    # Warrior's Sunset Path — Joshua 2026-11-29: three Instagram reels, a
+    # progress series from March 2025 (work in progress, more progress,
+    # today's progress).
+    "warriors-sunset-path": {
+        "videos": [
+            {"url": "https://www.instagram.com/reel/DHUt0N7PL5u/",
+             "label": "Work in progress — March 17, 2025",
+             "thumb": "images/warriors-sunset-path-reel-1.jpg"},
+            {"url": "https://www.instagram.com/reel/DHZle5WSBgJ/",
+             "label": "More progress — March 19, 2025",
+             "thumb": "images/warriors-sunset-path-reel-2.jpg"},
+            {"url": "https://www.instagram.com/reel/DHcbjPuRr0l/",
+             "label": "Today's progress — March 20, 2025",
+             "thumb": "images/warriors-sunset-path-reel-3.jpg"},
+        ],
+    },
+    # Saguaro Serenade 6 — Joshua 2026-11-29: two Instagram reels, work
+    # in progress, March 3 and 4, 2025.
+    "saguaro-serenade-6": {
+        "videos": [
+            {"url": "https://www.instagram.com/reel/DGwWVfTy-6x/",
+             "label": "Work in progress — March 3, 2025",
+             "thumb": "images/saguaro-serenade-6-reel-1.jpg"},
+            {"url": "https://www.instagram.com/reel/DGy1FRcS5sO/",
+             "label": "More progress — March 4, 2025",
+             "thumb": "images/saguaro-serenade-6-reel-2.jpg"},
+        ],
+    },
 }
 
 

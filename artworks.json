@@ -112,7 +112,24 @@
       "status": "price_to_decide",
       "title": "Warrior's Sunset Path",
       "width": null,
-      "gallery": "oil"
+      "gallery": "oil",
+      "videos": [
+        {
+          "url": "https://www.instagram.com/reel/DHUt0N7PL5u/",
+          "label": "Work in progress \u2014 March 17, 2025",
+          "thumb": "images/warriors-sunset-path-reel-1.jpg"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DHZle5WSBgJ/",
+          "label": "More progress \u2014 March 19, 2025",
+          "thumb": "images/warriors-sunset-path-reel-2.jpg"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DHcbjPuRr0l/",
+          "label": "Today's progress \u2014 March 20, 2025",
+          "thumb": "images/warriors-sunset-path-reel-3.jpg"
+        }
+      ]
     },
     {
       "description": "Original oil on linen by Joshua Patrick Gridley. Sold.",
@@ -782,7 +799,19 @@
       "status": "available",
       "title": "Saguaro Serenade 6",
       "width": 18,
-      "gallery": "acrylics"
+      "gallery": "acrylics",
+      "videos": [
+        {
+          "url": "https://www.instagram.com/reel/DGwWVfTy-6x/",
+          "label": "Work in progress \u2014 March 3, 2025",
+          "thumb": "images/saguaro-serenade-6-reel-1.jpg"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DGy1FRcS5sO/",
+          "label": "More progress \u2014 March 4, 2025",
+          "thumb": "images/saguaro-serenade-6-reel-2.jpg"
+        }
+      ]
     },
     {
       "description": "Original acrylic painting by Joshua Patrick Gridley. Sold.",
