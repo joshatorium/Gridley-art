@@ -155,6 +155,16 @@ KNOWN_FACTS = {
     # Multi Colored Red Mountain — Joshua 2026-11-29: Acrylic on canvas,
     # 24"x48". Photo is landscape, so width 48, height 24. Price to decide.
     "multi-colored-red-mountain": (48, 24, "Acrylic on canvas", "price_to_decide", None, None),
+    # Desert Serenity 2 — Joshua 2026-11-29: Acrylic on canvas, 24"x48".
+    # Photo is landscape, so width 48, height 24. Price to decide.
+    "desert-serenity-2": (48, 24, "Acrylic on canvas", "price_to_decide", None, None),
+    # Prismatic Peaks — Joshua 2026-11-29: Acrylic on canvas, 24"x48".
+    # Photo is landscape, so width 48, height 24. Price to decide.
+    "prismatic-peaks": (48, 24, "Acrylic on canvas", "price_to_decide", None, None),
+    # Vortex of Wind, the Gnarled Tree — Joshua 2026-11-29: Acrylic on wood
+    # panel, 24"x18". Photo is portrait, so width 18, height 24.
+    # Price to decide.
+    "vortex-of-wind-the-gnarled-tree": (18, 24, "Acrylic on wood panel", "price_to_decide", None, None),
     # Natural Wonder — Joshua 2026-11-28: sold the same day it was added.
     # Size and medium not yet given.
     "natural-wonder": (None, None, "Acrylic painting", "sold", None, None),

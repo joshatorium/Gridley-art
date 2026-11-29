@@ -1123,11 +1123,11 @@
       "gallery": "acrylics"
     },
     {
-      "description": "Original acrylic painting by Joshua Patrick Gridley.",
-      "height": null,
+      "description": "Original acrylic on canvas by Joshua Patrick Gridley.",
+      "height": 24,
       "id": "desert-serenity-2",
       "image": "images/desert-serenity-2.jpg",
-      "medium": "Acrylic painting",
+      "medium": "Acrylic on canvas",
       "price": null,
       "photo_width": 1920,
       "photo_height": 960,
@@ -1135,15 +1135,15 @@
       "sold_price": null,
       "status": "price_to_decide",
       "title": "Desert Serenity 2",
-      "width": null,
+      "width": 48,
       "gallery": "acrylics"
     },
     {
-      "description": "Original acrylic painting by Joshua Patrick Gridley.",
-      "height": null,
+      "description": "Original acrylic on canvas by Joshua Patrick Gridley.",
+      "height": 24,
       "id": "prismatic-peaks",
       "image": "images/prismatic-peaks.jpg",
-      "medium": "Acrylic painting",
+      "medium": "Acrylic on canvas",
       "price": null,
       "photo_width": 1920,
       "photo_height": 960,
@@ -1151,7 +1151,7 @@
       "sold_price": null,
       "status": "price_to_decide",
       "title": "Prismatic Peaks",
-      "width": null,
+      "width": 48,
       "gallery": "acrylics"
     },
     {
@@ -1235,11 +1235,11 @@
       "gallery": "acrylics"
     },
     {
-      "description": "Original acrylic painting by Joshua Patrick Gridley.",
-      "height": null,
+      "description": "Original acrylic on wood panel by Joshua Patrick Gridley.",
+      "height": 24,
       "id": "vortex-of-wind-the-gnarled-tree",
       "image": "images/vortex-of-wind-the-gnarled-tree.jpg",
-      "medium": "Acrylic painting",
+      "medium": "Acrylic on wood panel",
       "price": null,
       "photo_width": 1440,
       "photo_height": 1920,
@@ -1247,7 +1247,7 @@
       "sold_price": null,
       "status": "price_to_decide",
       "title": "Vortex of Wind, the Gnarled Tree",
-      "width": null,
+      "width": 18,
       "gallery": "acrylics"
     },
     {
