@@ -1090,7 +1090,7 @@
       "gallery": "acrylics"
     },
     {
-      "description": "Original acrylic painting by Joshua Patrick Gridley.",
+      "description": "Original acrylic painting by Joshua Patrick Gridley. Sold.",
       "height": null,
       "id": "natural-wonder",
       "image": "images/natural-wonder.jpg",
@@ -1100,7 +1100,7 @@
       "photo_height": 1600,
       "shop_url": "https://joshatorium.com",
       "sold_price": null,
-      "status": "price_to_decide",
+      "status": "sold",
       "title": "Natural Wonder",
       "width": null,
       "gallery": "acrylics"

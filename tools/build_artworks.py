@@ -118,6 +118,9 @@ KNOWN_FACTS = {
     "red-rock-in-prismatic-in-bloom": (None, None, "Acrylic painting", "sold", None, None),
     "prismatic-rider": (None, None, "Acrylic painting", "sold", None, None),
     "desert-dreamscapes-a-cowboys-odyssey": (None, None, "Acrylic painting", "sold", None, None),
+    # Natural Wonder — Joshua 2026-11-28: sold the same day it was added.
+    # Size and medium not yet given.
+    "natural-wonder": (None, None, "Acrylic painting", "sold", None, None),
 }
 
 # The five works first put on the site: id -> (width, height, status, sold_price)
