@@ -56,7 +56,11 @@ img { max-width: 100%; height: auto; display: block; }
 
 .wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--pad); }
 .narrow { max-width: 720px; }
-.section { padding: clamp(3rem, 8vw, 5.5rem) 0; }
+/* NOTE: .section and .hero sit on the same elements as .wrap, so their
+   padding must repeat the side padding — a bare "0" here would wipe out
+   the .wrap gutters and let text touch the viewport edges below ~1210 px
+   (found by the margin audit, 2026-11-28). */
+.section { padding: clamp(3rem, 8vw, 5.5rem) var(--pad); }
 .eyebrow {
   margin: 0 0 1rem;
   color: var(--gold);
@@ -130,8 +134,8 @@ img { max-width: 100%; height: auto; display: block; }
 .btn-ghost:hover, .btn-ghost:focus-visible { border-color: var(--gold); color: var(--gold); background: transparent; }
 .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem; }
 
-/* Hero */
-.hero { padding: clamp(4rem, 10vw, 7rem) 0 clamp(1.25rem, 3vw, 2rem); text-align: center; }
+/* Hero — side padding repeats var(--pad) for the same reason as .section. */
+.hero { padding: clamp(4rem, 10vw, 7rem) var(--pad) clamp(1.25rem, 3vw, 2rem); text-align: center; }
 .hero .lede { margin: 0 auto; }
 
 /* Galleries section on Home: sit closer under the hero (Joshua, 2026-11-28). */
@@ -312,6 +316,9 @@ textarea { min-height: 140px; resize: vertical; }
 .site-footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.45rem; }
 .site-footer a { color: var(--bone-dim); text-decoration: none; }
 .site-footer a:hover { color: var(--gold); }
+/* Footer buttons keep white text: the .site-footer a colour above would
+   otherwise beat .btn and leave dark text on the dark button (audit, 2026-11-28). */
+.site-footer a.btn { color: #ffffff; }
 .footer-note { grid-column: 1 / -1; border-top: 1px solid var(--line); padding-top: 1.5rem; }
 
 /* Small screens */
