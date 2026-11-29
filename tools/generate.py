@@ -208,10 +208,16 @@ def media_section(w):
     if len(facades) == 1:
         v, anchor = facades[0]
         provider = providers.pop()
+        if provider == "YouTube":
+            note = "A short film of this painting in progress, on YouTube. It plays here."
+        else:
+            # Instagram embeds do not autoplay: one tap loads the player,
+            # a second tap on its play button plays the reel.
+            note = "A short film of this painting in progress, on Instagram. Tap the thumbnail to load it, then tap play."
         parts.append(
             f'<h2>Watch it come to life</h2>'
             f'{anchor}'
-            f'<p class="video-note">A short film of this painting in progress, on {provider}. It plays here.</p>')
+            f'<p class="video-note">{note}</p>')
     elif facades:
         parts.append('<h2>Watch it come to life</h2>')
         for v, anchor in facades:
@@ -221,8 +227,12 @@ def media_section(w):
         names = " and ".join(sorted(providers))
         n = len(facades)
         word = "film" if n == 1 else "films"
+        if providers == {"YouTube"}:
+            tail = "They play here."
+        else:
+            tail = "Tap a thumbnail to load one, then tap play."
         parts.append(
-            f'<p class="video-note">{n} short {word} of this painting in progress, on {names}. They play here.</p>')
+            f'<p class="video-note">{n} short {word} of this painting in progress, on {names}. {tail}</p>')
     if not parts:
         return ""
     return '<section class="artwork-media" aria-label="More of this painting">\n' + "\n".join(parts) + "\n</section>"

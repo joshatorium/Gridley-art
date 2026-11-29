@@ -215,6 +215,24 @@ MEDIA = {
              "thumb": "images/lateralus-reel-4.jpg"},
         ],
     },
+    # The Adventures of Sparrow & Ziggy: The Rim — Joshua 2026-11-29: one
+    # Instagram reel, work in progress, July 18, 2025.
+    "adventures-sparrow-ziggy-the-rim-arizona": {
+        "videos": [
+            {"url": "https://www.instagram.com/reel/DMQxJXGhJvW/",
+             "label": "Work in progress — July 18, 2025",
+             "thumb": "images/sparrow-ziggy-rim-reel.jpg"},
+        ],
+    },
+    # The Adventures of Sparrow & Ziggy: Horton Creek — Joshua 2026-11-29:
+    # one Instagram reel, work in progress, July 22, 2025.
+    "adventures-sparrow-ziggy-prismatic-horton-creek": {
+        "videos": [
+            {"url": "https://www.instagram.com/reel/DMbXw7nystH/",
+             "label": "Work in progress — July 22, 2025",
+             "thumb": "images/sparrow-ziggy-horton-creek-reel.jpg"},
+        ],
+    },
 }
 
 

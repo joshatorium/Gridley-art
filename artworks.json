@@ -676,7 +676,14 @@
       "status": "available",
       "title": "The Adventures of Sparrow & Ziggy: The Rim",
       "width": 20,
-      "gallery": "acrylics"
+      "gallery": "acrylics",
+      "videos": [
+        {
+          "url": "https://www.instagram.com/reel/DMQxJXGhJvW/",
+          "label": "Work in progress \u2014 July 18, 2025",
+          "thumb": "images/sparrow-ziggy-rim-reel.jpg"
+        }
+      ]
     },
     {
       "description": "Original acrylic on canvas by Joshua Patrick Gridley.",
@@ -692,7 +699,14 @@
       "status": "available",
       "title": "The Adventures of Sparrow & Ziggy: Horton Creek",
       "width": 20,
-      "gallery": "acrylics"
+      "gallery": "acrylics",
+      "videos": [
+        {
+          "url": "https://www.instagram.com/reel/DMbXw7nystH/",
+          "label": "Work in progress \u2014 July 22, 2025",
+          "thumb": "images/sparrow-ziggy-horton-creek-reel.jpg"
+        }
+      ]
     },
     {
       "description": "Original acrylic painting by Joshua Patrick Gridley.",
