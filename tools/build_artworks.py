@@ -150,6 +150,16 @@ EXCLUDED_FLAGS = (
 MEDIA = {
     "desert-jewel-bloom-1": {
         "video_url": "https://youtube.com/shorts/geU-wbnRl9Q",
+        "framed_image": "images/desert-jewel-bloom-inperson.jpg",
+        "framed_caption": "Hanging with Desert Jewel Bloom 2 and 3.",
+    },
+    "desert-jewel-bloom-2": {
+        "framed_image": "images/desert-jewel-bloom-inperson.jpg",
+        "framed_caption": "Hanging with Desert Jewel Bloom 1 and 3.",
+    },
+    "desert-jewel-bloom-3": {
+        "framed_image": "images/desert-jewel-bloom-inperson.jpg",
+        "framed_caption": "Hanging with Desert Jewel Bloom 1 and 2.",
     },
 }
 

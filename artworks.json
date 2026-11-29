@@ -16,7 +16,9 @@
       "title": "Desert Jewel Bloom 1",
       "width": 24,
       "gallery": "oil",
-      "video_url": "https://youtube.com/shorts/geU-wbnRl9Q"
+      "video_url": "https://youtube.com/shorts/geU-wbnRl9Q",
+      "framed_image": "images/desert-jewel-bloom-inperson.jpg",
+      "framed_caption": "Hanging with Desert Jewel Bloom 2 and 3."
     },
     {
       "description": "Original oil on linen by Joshua Patrick Gridley.",
@@ -32,7 +34,9 @@
       "status": "available",
       "title": "Desert Jewel Bloom 2",
       "width": 24,
-      "gallery": "oil"
+      "gallery": "oil",
+      "framed_image": "images/desert-jewel-bloom-inperson.jpg",
+      "framed_caption": "Hanging with Desert Jewel Bloom 1 and 3."
     },
     {
       "description": "Original oil on linen by Joshua Patrick Gridley.",
@@ -48,7 +52,9 @@
       "status": "available",
       "title": "Desert Jewel Bloom 3",
       "width": 24,
-      "gallery": "oil"
+      "gallery": "oil",
+      "framed_image": "images/desert-jewel-bloom-inperson.jpg",
+      "framed_caption": "Hanging with Desert Jewel Bloom 1 and 2."
     },
     {
       "description": "Original oil painting by Joshua Patrick Gridley.",

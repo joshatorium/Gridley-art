@@ -134,10 +134,11 @@ def media_section(w):
     parts = []
     framed = w.get("framed_image")
     if framed and (ROOT / framed).exists():
+        caption = html.escape(w.get("framed_caption") or "Framed")
         parts.append(
             f'<figure class="framed-photo">'
             f'<img src="{html.escape(framed)}" alt="{html.escape(w["title"])} — framed" loading="lazy">'
-            f'<figcaption>Framed</figcaption></figure>')
+            f'<figcaption>{caption}</figcaption></figure>')
     vid = youtube_id(w.get("video_url"))
     if vid:
         vertical = "/shorts/" in (w.get("video_url") or "")
