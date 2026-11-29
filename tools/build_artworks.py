@@ -337,6 +337,46 @@ MEDIA = {
              "thumb": "images/saguaro-serenade-6-reel-2.jpg"},
         ],
     },
+    # Saguaro Serenade 4 — Joshua 2026-11-29: one Instagram photo of the
+    # painting framed and hanging (Feb 28, 2025) and one reel of Joshua
+    # painting it (Feb 26, 2025).
+    "saguaro-serenade-4": {
+        "framed_image": "images/saguaro-serenade-4-framed.jpg",
+        "framed_caption": "Framed and hanging.",
+        "videos": [
+            {"url": "https://www.instagram.com/reel/DGjlnliSa83/",
+             "label": "Work in progress — February 26, 2025",
+             "thumb": "images/saguaro-serenade-4-reel.jpg"},
+        ],
+    },
+    # Saguaro Serenade 5 — Joshua 2026-11-29: two Instagram reels, work
+    # in progress, February 27 and 28, 2025.
+    "saguaro-serenade-5": {
+        "videos": [
+            {"url": "https://www.instagram.com/reel/DGmK8euSjLe/",
+             "label": "Work in progress — February 27, 2025",
+             "thumb": "images/saguaro-serenade-5-reel-1.jpg"},
+            {"url": "https://www.instagram.com/reel/DGoFSpVSsrj/",
+             "label": "More progress — February 28, 2025",
+             "thumb": "images/saguaro-serenade-5-reel-2.jpg"},
+        ],
+    },
+    # Saguaro Serenade 3 — Joshua 2026-11-29: one Instagram photo of the
+    # painting hanging on the wall (Feb 11, 2025). The panel is unframed,
+    # so the caption says so.
+    "saguaro-serenade-3": {
+        "framed_image": "images/saguaro-serenade-3-framed.jpg",
+        "framed_caption": "Hanging on the wall.",
+    },
+    # Saguaro Serenade 2 — Joshua 2026-11-29: one Instagram reel, work
+    # in progress, February 5, 2025.
+    "saguaro-serenade-2": {
+        "videos": [
+            {"url": "https://www.instagram.com/reel/DFtnKpFPgl7/",
+             "label": "Work in progress — February 5, 2025",
+             "thumb": "images/saguaro-serenade-2-reel.jpg"},
+        ],
+    },
 }
 
 

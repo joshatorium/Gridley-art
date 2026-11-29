@@ -843,7 +843,16 @@
       "status": "sold",
       "title": "Saguaro Serenade 4",
       "width": 18,
-      "gallery": "acrylics"
+      "gallery": "acrylics",
+      "framed_image": "images/saguaro-serenade-4-framed.jpg",
+      "framed_caption": "Framed and hanging.",
+      "videos": [
+        {
+          "url": "https://www.instagram.com/reel/DGjlnliSa83/",
+          "label": "Work in progress \u2014 February 26, 2025",
+          "thumb": "images/saguaro-serenade-4-reel.jpg"
+        }
+      ]
     },
     {
       "description": "Original acrylic on canvas by Joshua Patrick Gridley.",
@@ -859,7 +868,19 @@
       "status": "available",
       "title": "Saguaro Serenade 5",
       "width": 18,
-      "gallery": "acrylics"
+      "gallery": "acrylics",
+      "videos": [
+        {
+          "url": "https://www.instagram.com/reel/DGmK8euSjLe/",
+          "label": "Work in progress \u2014 February 27, 2025",
+          "thumb": "images/saguaro-serenade-5-reel-1.jpg"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DGoFSpVSsrj/",
+          "label": "More progress \u2014 February 28, 2025",
+          "thumb": "images/saguaro-serenade-5-reel-2.jpg"
+        }
+      ]
     },
     {
       "description": "Original acrylic on wood panel by Joshua Patrick Gridley. Sold.",
@@ -891,7 +912,14 @@
       "status": "sold",
       "title": "Saguaro Serenade 2",
       "width": 18,
-      "gallery": "acrylics"
+      "gallery": "acrylics",
+      "videos": [
+        {
+          "url": "https://www.instagram.com/reel/DFtnKpFPgl7/",
+          "label": "Work in progress \u2014 February 5, 2025",
+          "thumb": "images/saguaro-serenade-2-reel.jpg"
+        }
+      ]
     },
     {
       "description": "Original acrylic on wood panel by Joshua Patrick Gridley. Sold.",
@@ -907,7 +935,9 @@
       "status": "sold",
       "title": "Saguaro Serenade 3",
       "width": 18,
-      "gallery": "acrylics"
+      "gallery": "acrylics",
+      "framed_image": "images/saguaro-serenade-3-framed.jpg",
+      "framed_caption": "Hanging on the wall."
     },
     {
       "description": "Original acrylic painting by Joshua Patrick Gridley.",
