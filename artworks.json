@@ -664,29 +664,6 @@
       "video_url": "https://youtube.com/shorts/lQyCsnTCu-M"
     },
     {
-      "description": "Original oil painting by Joshua Patrick Gridley.",
-      "height": null,
-      "id": "orl-in-crimson",
-      "image": "images/orl-in-crimson.jpg",
-      "medium": "Oil painting",
-      "price": null,
-      "photo_width": 1200,
-      "photo_height": 1600,
-      "shop_url": "https://joshatorium.com",
-      "sold_price": null,
-      "status": "price_to_decide",
-      "title": "ORL in Crimson",
-      "width": null,
-      "gallery": "oil",
-      "videos": [
-        {
-          "url": "https://www.instagram.com/reel/DC2iPWxy5CK/",
-          "label": "Work in progress \u2014 November 26, 2024",
-          "thumb": "images/orl-in-crimson-reel-1.jpg"
-        }
-      ]
-    },
-    {
       "description": "Original oil on linen by Joshua Patrick Gridley. Sold.",
       "height": 36,
       "id": "lateralus",
@@ -727,6 +704,29 @@
         "text": "An interpretation of the Tool song \u201cLateralus\u201d \u2014 the evolution of self, always trying to reach new levels \u2014 inspired by Genesis and God\u2019s creation of everything.",
         "commission": true
       }
+    },
+    {
+      "description": "Original oil painting by Joshua Patrick Gridley.",
+      "height": null,
+      "id": "orl-in-crimson",
+      "image": "images/orl-in-crimson.jpg",
+      "medium": "Oil painting",
+      "price": null,
+      "photo_width": 1200,
+      "photo_height": 1600,
+      "shop_url": "https://joshatorium.com",
+      "sold_price": null,
+      "status": "price_to_decide",
+      "title": "ORL in Crimson",
+      "width": null,
+      "gallery": "oil",
+      "videos": [
+        {
+          "url": "https://www.instagram.com/reel/DC2iPWxy5CK/",
+          "label": "Work in progress \u2014 November 26, 2024",
+          "thumb": "images/orl-in-crimson-reel-1.jpg"
+        }
+      ]
     },
     {
       "description": "Original acrylic on canvas by Joshua Patrick Gridley. Sold.",

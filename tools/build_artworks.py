@@ -64,7 +64,7 @@ OIL_ORDER = [
     "Dawn Over Red Rock", "Golden Grazing", "Tom's Thumb", "Hike to the Vortex",
     "A Mountain's Secret", "Wild Horses", "Sunrise Over the Desert", "Lake Powell",
     "Breaking the Firmament Naked Rebirth", "Primal Crash Firmaments Fiery Birth",
-    "Evolving Voyage", "Awakening in Cosmic Waters", "ORL in Crimson",
+    "Evolving Voyage", "Awakening in Cosmic Waters", "Lateralus", "ORL in Crimson",
 ]
 
 # Known facts per work id: (width_in, height_in, medium, status, sold_price).
