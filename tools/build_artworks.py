@@ -100,6 +100,10 @@ KNOWN_FACTS = {
     # Awakening in Cosmic Waters — Joshua 2026-11-29: Oil on linen, 24"x36".
     # Photo is landscape, so width 36, height 24. Price to decide.
     "awakening-in-cosmic-waters": (36, 24, "Oil on linen", "price_to_decide", None, None),
+    # The Primal Spark — Joshua 2026-11-29: Mixed Media on Cold Press
+    # Panel, 20"x16". Photo is portrait, so width 16, height 20.
+    # Price to decide.
+    "the-primal-spark": (16, 20, "Mixed Media on Cold Press Panel", "price_to_decide", None, None),
     # Lateralus — Joshua 2026-11-29: Oil on linen, 36"x48". Photo is
     # landscape, so width 48, height 36. Commission painting — not for sale,
     # so it shows Sold. No price given.
@@ -268,6 +272,15 @@ MEDIA = {
             {"url": "https://www.instagram.com/reel/DK5u5pPPJwg/",
              "label": "Work in progress — June 14, 2025",
              "thumb": "images/lake-powell-reel.jpg"},
+        ],
+    },
+    # The Primal Spark — Joshua 2026-11-29: one Instagram reel, work in
+    # progress, April 16, 2025.
+    "the-primal-spark": {
+        "videos": [
+            {"url": "https://www.instagram.com/reel/DIh4hDCv73D/",
+             "label": "Work in progress — April 16, 2025",
+             "thumb": "images/primal-spark-reel.jpg"},
         ],
     },
 }

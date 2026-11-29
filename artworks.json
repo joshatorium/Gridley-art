@@ -1422,7 +1422,14 @@
       "status": "price_to_decide",
       "title": "The Primal Spark",
       "width": null,
-      "gallery": "mixed-media"
+      "gallery": "mixed-media",
+      "videos": [
+        {
+          "url": "https://www.instagram.com/reel/DIh4hDCv73D/",
+          "label": "Work in progress \u2014 April 16, 2025",
+          "thumb": "images/primal-spark-reel.jpg"
+        }
+      ]
     },
     {
       "description": "Original mixed media painting by Joshua Patrick Gridley.",
