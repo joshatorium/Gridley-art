@@ -865,7 +865,19 @@
       "status": "sold",
       "title": "Matisse Polaroid",
       "width": 18,
-      "gallery": "acrylics"
+      "gallery": "acrylics",
+      "videos": [
+        {
+          "url": "https://www.instagram.com/reel/DElaIXbS1iy/",
+          "label": "Work in progress \u2014 January 8, 2025",
+          "thumb": "images/matisse-polaroid-reel-1.jpg"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DEndkh8yxlC/",
+          "label": "More progress \u2014 January 9, 2025",
+          "thumb": "images/matisse-polaroid-reel-2.jpg"
+        }
+      ]
     },
     {
       "description": "Original acrylic on canvas by Joshua Patrick Gridley.",

@@ -448,6 +448,18 @@ MEDIA = {
              "thumb": "images/bloom-and-solitude-reel-3.jpg"},
         ],
     },
+    # Matisse Polaroid — Joshua 2026-11-29: two Instagram reels, a progress
+    # series from January 8 to 9, 2025 (work in progress, more progress).
+    "matisse-polaroid": {
+        "videos": [
+            {"url": "https://www.instagram.com/reel/DElaIXbS1iy/",
+             "label": "Work in progress — January 8, 2025",
+             "thumb": "images/matisse-polaroid-reel-1.jpg"},
+            {"url": "https://www.instagram.com/reel/DEndkh8yxlC/",
+             "label": "More progress — January 9, 2025",
+             "thumb": "images/matisse-polaroid-reel-2.jpg"},
+        ],
+    },
 }
 
 
