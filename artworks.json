@@ -525,6 +525,22 @@
       "gallery": "oil"
     },
     {
+      "description": "Original oil painting by Joshua Patrick Gridley.",
+      "height": null,
+      "id": "lateralus",
+      "image": "images/lateralus.jpg",
+      "medium": "Oil painting",
+      "price": null,
+      "photo_width": 1600,
+      "photo_height": 1200,
+      "shop_url": "https://joshatorium.com",
+      "sold_price": null,
+      "status": "price_to_decide",
+      "title": "Lateralus",
+      "width": null,
+      "gallery": "oil"
+    },
+    {
       "description": "Original acrylic on canvas by Joshua Patrick Gridley. Sold.",
       "height": 16,
       "id": "adventures-sparrow-ziggy-saguaro-walk-arizona",
