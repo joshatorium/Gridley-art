@@ -145,7 +145,14 @@
       "status": "sold",
       "title": "Violet Wanderer",
       "width": 24,
-      "gallery": "oil"
+      "gallery": "oil",
+      "videos": [
+        {
+          "url": "https://www.instagram.com/reel/DBzVXixOM9f/",
+          "label": "Work in progress \u2014 October 31, 2024",
+          "thumb": "images/violet-wanderer-reel-1.jpg"
+        }
+      ]
     },
     {
       "description": "Original oil painting by Joshua Patrick Gridley.",

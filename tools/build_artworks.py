@@ -482,6 +482,15 @@ MEDIA = {
              "thumb": "images/orl-in-crimson-reel-1.jpg"},
         ],
     },
+    # Violet Wanderer — Joshua 2026-11-29: one Instagram reel, October 31,
+    # 2024 (work in progress).
+    "violet-wanderer": {
+        "videos": [
+            {"url": "https://www.instagram.com/reel/DBzVXixOM9f/",
+             "label": "Work in progress — October 31, 2024",
+             "thumb": "images/violet-wanderer-reel-1.jpg"},
+        ],
+    },
 }
 
 
