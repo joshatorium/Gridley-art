@@ -508,6 +508,23 @@
       "gallery": "oil"
     },
     {
+      "description": "Original oil painting by Joshua Patrick Gridley.",
+      "height": null,
+      "id": "awakening-in-cosmic-waters",
+      "image": "images/awakening-in-cosmic-waters.jpg",
+      "medium": "Oil painting",
+      "price": null,
+      "photo_width": 1600,
+      "photo_height": 1067,
+      "shop_url": "https://joshatorium.com",
+      "sold_price": null,
+      "status": "price_to_decide",
+      "title": "Awakening in Cosmic Waters",
+      "width": null,
+      "gallery": "oil",
+      "video_url": "https://youtube.com/shorts/lQyCsnTCu-M"
+    },
+    {
       "description": "Original acrylic on canvas by Joshua Patrick Gridley. Sold.",
       "height": 16,
       "id": "adventures-sparrow-ziggy-saguaro-walk-arizona",
@@ -521,7 +538,8 @@
       "status": "sold",
       "title": "The Adventures of Sparrow & Ziggy: Saguaro Walk",
       "width": 20,
-      "gallery": "acrylics"
+      "gallery": "acrylics",
+      "video_url": "https://youtube.com/shorts/W01iN74rq5I"
     },
     {
       "description": "Original acrylic on canvas by Joshua Patrick Gridley.",

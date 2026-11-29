@@ -9,7 +9,8 @@ images/acrylics-manifest.json ({"files": [...]}) and
 images/gouache-manifest.json ({"files": [...]}), and writes artworks.json.
 
 Rules, all from Joshua 2026-11-28:
-- Oil gallery = the 31 works from the Oils Drive folder only.
+- Oil gallery = the 32 works from the Oils Drive folder only (31 from
+  2026-11-28, plus Awakening in Cosmic Waters, added 2026-11-29).
 - Acrylics gallery = the Acrylics Drive folder, minus the mug and the two
   Polaroids (flagged as not paintings, Joshua has not confirmed them).
 - Gouache gallery = the Gouache Drive folder (12 works, added 2026-11-28).
@@ -168,6 +169,12 @@ MEDIA = {
     },
     "adventures-sparrow-ziggy-prismatic-aspen-trees": {
         "video_url": "https://youtube.com/shorts/Z_hEsXwEaWI",
+    },
+    "awakening-in-cosmic-waters": {
+        "video_url": "https://youtube.com/shorts/lQyCsnTCu-M",
+    },
+    "adventures-sparrow-ziggy-saguaro-walk-arizona": {
+        "video_url": "https://youtube.com/shorts/W01iN74rq5I",
     },
 }
 
