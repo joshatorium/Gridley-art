@@ -179,6 +179,9 @@ MEDIA = {
     "the-architect-of-progress-prismatic-arizona-canyon": {
         "video_url": "https://youtube.com/shorts/3sjWdcvc67o",
     },
+    "the-test-before-the-breakthrough-prismatic-camel-back-mountain": {
+        "video_url": "https://youtube.com/shorts/fiK1cYQ_djs",
+    },
 }
 
 
