@@ -11,8 +11,10 @@ images/gouache-manifest.json ({"files": [...]}), and writes artworks.json.
 Rules, all from Joshua 2026-11-28:
 - Oil gallery = the 33 works from the Oils Drive folder only (31 from
   2026-11-28, plus Awakening in Cosmic Waters and Lateralus, added 2026-11-29).
-- Acrylics gallery = the Acrylics Drive folder, minus the mug and the two
-  Polaroids (flagged as not paintings, Joshua has not confirmed them).
+- Acrylics gallery = the Acrylics Drive folder, minus the mug and the
+  Picasso Polaroid (flagged as not paintings, Joshua has not confirmed
+  them). The Matisse Polaroid was also flagged, but Joshua confirmed it
+  2026-11-29 and it is in (see CONFIRMED_PAINTINGS).
 - Gouache gallery = the Gouache Drive folder (12 works, added 2026-11-28).
   Eight are Adventures Sparrow Ziggy works; they are different files from
   the Sparrow Ziggy works in Acrylics, so they are not duplicates.
@@ -116,6 +118,9 @@ KNOWN_FACTS = {
     # landscape, so width 48, height 36. Commission painting — not for sale,
     # so it shows Sold. No price given.
     "lateralus": (48, 36, "Oil on linen", "sold", None, None),
+    # Matisse Polaroid — Joshua 2026-11-29: Acrylic on wood panel, 24"x18",
+    # SOLD. Photo is portrait, so width 18, height 24. No sold price given.
+    "matisse-polaroid": (18, 24, "Acrylic on wood panel", "sold", None, None),
     # Adventures Sparrow Ziggy acrylics — Joshua 2026-11-28: all 16x20
     # acrylic on canvas, $1,600. Photos are landscape, so width 20, height 16.
     "adventures-sparrow-ziggy-saguaro-walk-arizona": (20, 16, "Acrylic on canvas", "sold", None, None),
@@ -165,6 +170,14 @@ EXCLUDED_FLAGS = (
     "looks-like-merchandise-not-a-painting",
     "looks-like-photo-not-a-painting",
 )
+
+# Slugs Joshua has confirmed ARE paintings, even though their manifest flag
+# says otherwise. Checked before EXCLUDED_FLAGS, so a confirmed work is
+# never re-excluded by a manifest rebuild.
+# Matisse Polaroid — Joshua 2026-11-29: add it to the Acrylics gallery.
+CONFIRMED_PAINTINGS = {
+    "matisse-polaroid",
+}
 
 
 # Extra media per work, from Joshua 2026-11-29. video_url is a single YouTube
@@ -503,7 +516,7 @@ def main():
     works = oil_works
     for e in acrylics:
         flag = e.get("flag") or ""
-        if any(f in flag for f in EXCLUDED_FLAGS):
+        if e["slug"] not in CONFIRMED_PAINTINGS and any(f in flag for f in EXCLUDED_FLAGS):
             print(f"excluded (flagged, not a painting): {e['proposed_title']}")
             continue
         if e["slug"] in FIVE:
@@ -529,14 +542,14 @@ def main():
                                             e["pixel_width"], e["pixel_height"])))
     for e in gouache:
         flag = e.get("flag") or ""
-        if any(f in flag for f in EXCLUDED_FLAGS):
+        if e["slug"] not in CONFIRMED_PAINTINGS and any(f in flag for f in EXCLUDED_FLAGS):
             print(f"excluded (flagged, not a painting): {e['proposed_title']}")
             continue
         works.append(apply_facts(work_from_manifest(e, "gouache", "Gouache painting",
                                         e["pixel_width"], e["pixel_height"])))
     for e in mixed_media:
         flag = e.get("flag") or ""
-        if any(f in flag for f in EXCLUDED_FLAGS):
+        if e["slug"] not in CONFIRMED_PAINTINGS and any(f in flag for f in EXCLUDED_FLAGS):
             print(f"excluded (flagged, not a painting): {e['proposed_title']}")
             continue
         works.append(apply_facts(work_from_manifest(e, "mixed-media", "Mixed media painting",

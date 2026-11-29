@@ -852,6 +852,22 @@
       "gallery": "acrylics"
     },
     {
+      "description": "Original acrylic on wood panel by Joshua Patrick Gridley. Sold.",
+      "height": 24,
+      "id": "matisse-polaroid",
+      "image": "images/matisse-polaroid.jpg",
+      "medium": "Acrylic on wood panel",
+      "price": null,
+      "photo_width": 1440,
+      "photo_height": 1920,
+      "shop_url": "https://joshatorium.com",
+      "sold_price": null,
+      "status": "sold",
+      "title": "Matisse Polaroid",
+      "width": 18,
+      "gallery": "acrylics"
+    },
+    {
       "description": "Original acrylic on canvas by Joshua Patrick Gridley.",
       "height": 24,
       "id": "saguaro-serenade-6",
