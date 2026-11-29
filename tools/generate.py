@@ -185,6 +185,25 @@ def _video_facade(w, v):
     return anchor, provider
 
 
+def story_section(w):
+    """The story behind a painting, in Joshua's own words. Empty when the
+    work has no story. A commission story adds a line that the work was a
+    commission and that Joshua takes commissions, with a link to contact."""
+    story = w.get("story")
+    if not story or not story.get("text"):
+        return ""
+    parts = ['<section class="artwork-media" aria-label="The story of this painting">',
+             "<h2>The story</h2>",
+             f"<p>{html.escape(story['text'])}</p>"]
+    if story.get("commission"):
+        parts.append(
+            '<p>This painting was made as a commission. '
+            'Joshua also takes commissions — '
+            '<a href="contact.html">get in touch</a> to talk about one.</p>')
+    parts.append("</section>")
+    return "\n".join(parts)
+
+
 def media_section(w):
     """Extra media under the painting: framed photo and/or progress videos.
     Empty when the work has neither. Each video is a click-to-play facade:
@@ -316,6 +335,7 @@ def page(w, prev_w, next_w):
         </div>
       </div>
     </div>
+{story_section(w)}
 {media_section(w)}
     <nav class="pager" aria-label="More works">
       <a href="artwork-{prev_w['id']}.html"><span class="pager-label">Previous work</span>← {html.escape(prev_w['title'])}</a>

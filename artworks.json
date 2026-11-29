@@ -622,12 +622,12 @@
       "id": "awakening-in-cosmic-waters",
       "image": "images/awakening-in-cosmic-waters.jpg",
       "medium": "Oil on linen",
-      "price": null,
+      "price": 6500,
       "photo_width": 1600,
       "photo_height": 1067,
       "shop_url": "https://joshatorium.com",
       "sold_price": null,
-      "status": "price_to_decide",
+      "status": "available",
       "title": "Awakening in Cosmic Waters",
       "width": 36,
       "gallery": "oil",
@@ -692,7 +692,11 @@
           "label": "Working on the stars \u2014 April 29, 2025",
           "thumb": "images/lateralus-reel-4.jpg"
         }
-      ]
+      ],
+      "story": {
+        "text": "An interpretation of the Tool song \u201cLateralus\u201d \u2014 the evolution of self, always trying to reach new levels \u2014 inspired by Genesis and God\u2019s creation of everything.",
+        "commission": true
+      }
     },
     {
       "description": "Original acrylic on canvas by Joshua Patrick Gridley. Sold.",

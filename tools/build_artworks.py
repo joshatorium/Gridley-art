@@ -106,8 +106,9 @@ KNOWN_FACTS = {
     # No size given yet. Price to decide.
     "superstition-at-sunset": (None, None, "Oil on canvas", "price_to_decide", None, None),
     # Awakening in Cosmic Waters — Joshua 2026-11-29: Oil on linen, 24"x36".
-    # Photo is landscape, so width 36, height 24. Price to decide.
-    "awakening-in-cosmic-waters": (36, 24, "Oil on linen", "price_to_decide", None, None),
+    # Photo is landscape, so width 36, height 24. Price $6,500 (Joshua,
+    # 2026-11-29).
+    "awakening-in-cosmic-waters": (36, 24, "Oil on linen", "available", None, 6500),
     # The Primal Spark — Joshua 2026-11-29: Mixed Media on Cold Press
     # Panel, 20"x16". Photo is portrait, so width 16, height 20.
     # Price to decide.
@@ -536,6 +537,28 @@ def apply_media(w):
     return w
 
 
+# Stories behind the paintings, in Joshua's own words. A story shows as
+# "The story" under the painting. "commission": True adds a line that the
+# work was a commission and that Joshua takes commissions.
+STORIES = {
+    # Lateralus — Joshua 2026-11-29: yes, add the story, and show that he
+    # does commission work.
+    "lateralus": {
+        "text": "An interpretation of the Tool song “Lateralus” — the evolution of self, always trying to reach new levels — inspired by Genesis and God’s creation of everything.",
+        "commission": True,
+    },
+}
+
+
+def apply_story(w):
+    """Attach Joshua's story for a work, if any."""
+    story = STORIES.get(w["id"])
+    if not story:
+        return w
+    w["story"] = story
+    return w
+
+
 def fix_title(t):
     return TITLE_FIXES.get(t, t)
 
@@ -634,7 +657,7 @@ def main():
 
     data = {
         "_note": "The single file to edit to add or change a work. Set \"gallery\" to oil, acrylics, gouache or mixed-media. Sizes and prices for the 2026-11-28 batch are to be added later — never guess them. Palo Verde Pathway is the only sold work.",
-        "works": [apply_media(w) for w in works],
+        "works": [apply_story(apply_media(w)) for w in works],
         "galleries": old["galleries"],
     }
     (ROOT / "artworks.json").write_text(json.dumps(data, indent=2) + "\n")
