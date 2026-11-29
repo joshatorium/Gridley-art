@@ -1107,11 +1107,11 @@
       "gallery": "acrylics"
     },
     {
-      "description": "Original acrylic painting by Joshua Patrick Gridley.",
-      "height": null,
+      "description": "Original acrylic on canvas by Joshua Patrick Gridley.",
+      "height": 24,
       "id": "multi-colored-red-mountain",
       "image": "images/multi-colored-red-mountain.jpg",
-      "medium": "Acrylic painting",
+      "medium": "Acrylic on canvas",
       "price": null,
       "photo_width": 1920,
       "photo_height": 960,
@@ -1119,7 +1119,7 @@
       "sold_price": null,
       "status": "price_to_decide",
       "title": "Multi Colored Red Mountain",
-      "width": null,
+      "width": 48,
       "gallery": "acrylics"
     },
     {

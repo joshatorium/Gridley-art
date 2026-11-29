@@ -152,6 +152,9 @@ KNOWN_FACTS = {
     "red-rock-in-prismatic-in-bloom": (None, None, "Acrylic painting", "sold", None, None),
     "prismatic-rider": (None, None, "Acrylic painting", "sold", None, None),
     "desert-dreamscapes-a-cowboys-odyssey": (None, None, "Acrylic painting", "sold", None, None),
+    # Multi Colored Red Mountain — Joshua 2026-11-29: Acrylic on canvas,
+    # 24"x48". Photo is landscape, so width 48, height 24. Price to decide.
+    "multi-colored-red-mountain": (48, 24, "Acrylic on canvas", "price_to_decide", None, None),
     # Natural Wonder — Joshua 2026-11-28: sold the same day it was added.
     # Size and medium not yet given.
     "natural-wonder": (None, None, "Acrylic painting", "sold", None, None),
