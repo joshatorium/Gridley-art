@@ -50,7 +50,8 @@ TITLE_FIXES = {
 }
 
 # Oil gallery order set by Joshua 2026-11-28. Works not listed here go after,
-# in manifest order.
+# in manifest order. Awakening in Cosmic Waters moved before ORL in Crimson,
+# 2026-11-29 — the tail order below is now the full Oil order.
 OIL_ORDER = [
     "Desert Jewel Bloom 1", "Desert Jewel Bloom 2", "Desert Jewel Bloom 3",
     "Welcome to AZ", "At the Edge of Light", "Warrior's Sunset Path",
@@ -60,6 +61,8 @@ OIL_ORDER = [
     "Whispers of the River", "Rustic Elegance", "The Gold", "The Summit",
     "Dawn Over Red Rock", "Golden Grazing", "Tom's Thumb", "Hike to the Vortex",
     "A Mountain's Secret", "Wild Horses", "Sunrise Over the Desert", "Lake Powell",
+    "Breaking the Firmament Naked Rebirth", "Primal Crash Firmaments Fiery Birth",
+    "Evolving Voyage", "Awakening in Cosmic Waters", "ORL in Crimson",
 ]
 
 # Known facts per work id: (width_in, height_in, medium, status, sold_price).

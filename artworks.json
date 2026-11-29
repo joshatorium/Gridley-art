@@ -494,22 +494,6 @@
     {
       "description": "Original oil painting by Joshua Patrick Gridley.",
       "height": null,
-      "id": "orl-in-crimson",
-      "image": "images/orl-in-crimson.jpg",
-      "medium": "Oil painting",
-      "price": null,
-      "photo_width": 1200,
-      "photo_height": 1600,
-      "shop_url": "https://joshatorium.com",
-      "sold_price": null,
-      "status": "price_to_decide",
-      "title": "ORL in Crimson",
-      "width": null,
-      "gallery": "oil"
-    },
-    {
-      "description": "Original oil painting by Joshua Patrick Gridley.",
-      "height": null,
       "id": "awakening-in-cosmic-waters",
       "image": "images/awakening-in-cosmic-waters.jpg",
       "medium": "Oil painting",
@@ -523,6 +507,22 @@
       "width": null,
       "gallery": "oil",
       "video_url": "https://youtube.com/shorts/lQyCsnTCu-M"
+    },
+    {
+      "description": "Original oil painting by Joshua Patrick Gridley.",
+      "height": null,
+      "id": "orl-in-crimson",
+      "image": "images/orl-in-crimson.jpg",
+      "medium": "Oil painting",
+      "price": null,
+      "photo_width": 1200,
+      "photo_height": 1600,
+      "shop_url": "https://joshatorium.com",
+      "sold_price": null,
+      "status": "price_to_decide",
+      "title": "ORL in Crimson",
+      "width": null,
+      "gallery": "oil"
     },
     {
       "description": "Original acrylic on canvas by Joshua Patrick Gridley. Sold.",
