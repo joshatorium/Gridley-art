@@ -1090,6 +1090,22 @@
       "gallery": "acrylics"
     },
     {
+      "description": "Original acrylic painting by Joshua Patrick Gridley.",
+      "height": null,
+      "id": "natural-wonder",
+      "image": "images/natural-wonder.jpg",
+      "medium": "Acrylic painting",
+      "price": null,
+      "photo_width": 1600,
+      "photo_height": 1600,
+      "shop_url": "https://joshatorium.com",
+      "sold_price": null,
+      "status": "price_to_decide",
+      "title": "Natural Wonder",
+      "width": null,
+      "gallery": "acrylics"
+    },
+    {
       "description": "Original gouache painting by Joshua Patrick Gridley.",
       "height": null,
       "id": "adventures-sparrow-ziggy-office-hours",
