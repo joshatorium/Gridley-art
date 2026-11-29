@@ -640,7 +640,14 @@
       "status": "price_to_decide",
       "title": "ORL in Crimson",
       "width": null,
-      "gallery": "oil"
+      "gallery": "oil",
+      "videos": [
+        {
+          "url": "https://www.instagram.com/reel/DC2iPWxy5CK/",
+          "label": "Work in progress \u2014 November 26, 2024",
+          "thumb": "images/orl-in-crimson-reel-1.jpg"
+        }
+      ]
     },
     {
       "description": "Original oil on linen by Joshua Patrick Gridley. Sold.",

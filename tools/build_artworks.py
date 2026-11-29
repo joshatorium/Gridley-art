@@ -473,6 +473,15 @@ MEDIA = {
              "thumb": "images/hillside-harmony-reel-1.jpg"},
         ],
     },
+    # ORL in Crimson — Joshua 2026-11-29: one Instagram reel, November 26,
+    # 2024 (work in progress, bringing Omar of The Mars Volta to life).
+    "orl-in-crimson": {
+        "videos": [
+            {"url": "https://www.instagram.com/reel/DC2iPWxy5CK/",
+             "label": "Work in progress — November 26, 2024",
+             "thumb": "images/orl-in-crimson-reel-1.jpg"},
+        ],
+    },
 }
 
 
