@@ -378,6 +378,25 @@ MEDIA = {
              "thumb": "images/saguaro-serenade-2-reel.jpg"},
         ],
     },
+    # River's Wonder — Joshua 2026-11-29: four Instagram reels, a
+    # progress series from January 30 to February 4, 2025 (starting
+    # out, clouds, more progress, nearly finished).
+    "rivers-wonder": {
+        "videos": [
+            {"url": "https://www.instagram.com/reel/DFeR0ZoPIU4/",
+             "label": "Starting out — January 30, 2025",
+             "thumb": "images/rivers-wonder-reel-1.jpg"},
+            {"url": "https://www.instagram.com/reel/DFf85YRyeOe/",
+             "label": "Clouds in progress — January 31, 2025",
+             "thumb": "images/rivers-wonder-reel-2.jpg"},
+            {"url": "https://www.instagram.com/reel/DFoT-Z9yYOB/",
+             "label": "More progress — February 3, 2025",
+             "thumb": "images/rivers-wonder-reel-3.jpg"},
+            {"url": "https://www.instagram.com/reel/DFrDFPtPr8R/",
+             "label": "Nearly finished — February 4, 2025",
+             "thumb": "images/rivers-wonder-reel-4.jpg"},
+        ],
+    },
 }
 
 
