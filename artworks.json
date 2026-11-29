@@ -1455,11 +1455,11 @@
       ]
     },
     {
-      "description": "Original mixed media painting by Joshua Patrick Gridley.",
-      "height": null,
+      "description": "Original mixed media on cold press panel by Joshua Patrick Gridley.",
+      "height": 20,
       "id": "elemental-awakening",
       "image": "images/elemental-awakening.jpg",
-      "medium": "Mixed media painting",
+      "medium": "Mixed Media on Cold Press Panel",
       "price": null,
       "photo_width": 1440,
       "photo_height": 1920,
@@ -1467,8 +1467,15 @@
       "sold_price": null,
       "status": "price_to_decide",
       "title": "Elemental Awakening",
-      "width": null,
-      "gallery": "mixed-media"
+      "width": 16,
+      "gallery": "mixed-media",
+      "videos": [
+        {
+          "url": "https://www.instagram.com/reel/DIaQ0PXJFPI/",
+          "label": "Work in progress \u2014 April 13, 2025",
+          "thumb": "images/elemental-awakening-reel.jpg"
+        }
+      ]
     }
   ],
   "galleries": [

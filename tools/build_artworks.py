@@ -108,6 +108,10 @@ KNOWN_FACTS = {
     # Panel, 20"x16". Photo is portrait, so width 16, height 20.
     # Price to decide.
     "the-birth-of-light": (16, 20, "Mixed Media on Cold Press Panel", "price_to_decide", None, None),
+    # Elemental Awakening — Joshua 2026-11-29: Mixed Media on Cold Press
+    # Panel, 20"x16". Photo is portrait, so width 16, height 20.
+    # Price to decide.
+    "elemental-awakening": (16, 20, "Mixed Media on Cold Press Panel", "price_to_decide", None, None),
     # Lateralus — Joshua 2026-11-29: Oil on linen, 36"x48". Photo is
     # landscape, so width 48, height 36. Commission painting — not for sale,
     # so it shows Sold. No price given.
@@ -294,6 +298,15 @@ MEDIA = {
             {"url": "https://www.instagram.com/reel/DIeQrCxJ2qe/",
              "label": "Work in progress — April 15, 2025",
              "thumb": "images/birth-of-light-reel.jpg"},
+        ],
+    },
+    # Elemental Awakening — Joshua 2026-11-29: one Instagram reel, work
+    # in progress, April 13, 2025.
+    "elemental-awakening": {
+        "videos": [
+            {"url": "https://www.instagram.com/reel/DIaQ0PXJFPI/",
+             "label": "Work in progress — April 13, 2025",
+             "thumb": "images/elemental-awakening-reel.jpg"},
         ],
     },
 }
