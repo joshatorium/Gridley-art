@@ -99,6 +99,12 @@ KNOWN_FACTS = {
     "toms-thumb": (16, 12, "Oil on linen", "available", None, 1300),
     "bloom-and-solitude": (24, 18, "Oil on linen", "available", None, 4000),
     "evolving-voyage": (30, 24, "Oil on linen", "available", None, 6500),
+    # Welcome to AZ — Joshua 2026-11-29: Oil on linen panel, 24"x18".
+    # Photo is portrait, so width 18, height 24. Price to decide.
+    "welcome-to-az": (18, 24, "Oil on linen panel", "price_to_decide", None, None),
+    # Superstition at Sunset — Joshua 2026-11-29: Oils on canvas.
+    # No size given yet. Price to decide.
+    "superstition-at-sunset": (None, None, "Oil on canvas", "price_to_decide", None, None),
     # Awakening in Cosmic Waters — Joshua 2026-11-29: Oil on linen, 24"x36".
     # Photo is landscape, so width 36, height 24. Price to decide.
     "awakening-in-cosmic-waters": (36, 24, "Oil on linen", "price_to_decide", None, None),

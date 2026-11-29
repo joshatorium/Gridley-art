@@ -59,11 +59,11 @@
       "framed_caption": "Hanging with Desert Jewel Bloom 1 and 2."
     },
     {
-      "description": "Original oil painting by Joshua Patrick Gridley.",
-      "height": null,
+      "description": "Original oil on linen panel by Joshua Patrick Gridley.",
+      "height": 24,
       "id": "welcome-to-az",
       "image": "images/welcome-to-az.jpg",
-      "medium": "Oil painting",
+      "medium": "Oil on linen panel",
       "price": null,
       "photo_width": 1200,
       "photo_height": 1600,
@@ -71,7 +71,7 @@
       "sold_price": null,
       "status": "price_to_decide",
       "title": "Welcome to AZ",
-      "width": null,
+      "width": 18,
       "gallery": "oil",
       "videos": [
         {
@@ -155,11 +155,11 @@
       ]
     },
     {
-      "description": "Original oil painting by Joshua Patrick Gridley.",
+      "description": "Original oil on canvas by Joshua Patrick Gridley.",
       "height": null,
       "id": "superstition-at-sunset",
       "image": "images/superstition-at-sunset.jpg",
-      "medium": "Oil painting",
+      "medium": "Oil on canvas",
       "price": null,
       "photo_width": 1333,
       "photo_height": 1600,
