@@ -165,6 +165,9 @@ KNOWN_FACTS = {
     # panel, 24"x18". Photo is portrait, so width 18, height 24.
     # Price to decide.
     "vortex-of-wind-the-gnarled-tree": (18, 24, "Acrylic on wood panel", "price_to_decide", None, None),
+    # Monument Valley Majesty — Joshua 2026-11-29: Acrylic on canvas,
+    # 12"x12". Photo is square, so width 12, height 12. Price to decide.
+    "monument-valley-majesty": (12, 12, "Acrylic on canvas", "price_to_decide", None, None),
     # Natural Wonder — Joshua 2026-11-28: sold the same day it was added.
     # Size and medium not yet given.
     "natural-wonder": (None, None, "Acrylic painting", "sold", None, None),
@@ -180,13 +183,14 @@ FIVE = {
 }
 
 # Per-work medium for the five, when Joshua has given one (2026-11-29:
-# Companions Journey to Red Rock, Golden Trail Through the Desert, and
-# Prismatic Dixie Mine are on wood panel). The rest stay "Acrylic
-# painting" until he says otherwise.
+# Companions Journey to Red Rock, Golden Trail Through the Desert,
+# Prismatic Dixie Mine, and Palo Verde Pathway are on wood panel). The
+# rest stay "Acrylic painting" until he says otherwise.
 FIVE_MEDIUM = {
     "companions-journey-to-red-rock": "Acrylic on wood panel",
     "golden-trail-through-the-desert": "Acrylic on wood panel",
     "prismatic-dixie-mine": "Acrylic on wood panel",
+    "palo-verde-pathway": "Acrylic on wood panel",
 }
 
 EXCLUDED_FLAGS = (

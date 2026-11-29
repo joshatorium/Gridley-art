@@ -857,11 +857,11 @@
       "gallery": "acrylics"
     },
     {
-      "description": "Original acrylic painting by Joshua Patrick Gridley.",
-      "height": null,
+      "description": "Original acrylic on canvas by Joshua Patrick Gridley.",
+      "height": 12,
       "id": "monument-valley-majesty",
       "image": "images/monument-valley-majesty.jpg",
-      "medium": "Acrylic painting",
+      "medium": "Acrylic on canvas",
       "price": null,
       "photo_width": 1920,
       "photo_height": 1920,
@@ -869,7 +869,7 @@
       "sold_price": null,
       "status": "price_to_decide",
       "title": "Monument Valley Majesty",
-      "width": null,
+      "width": 12,
       "gallery": "acrylics"
     },
     {
@@ -932,11 +932,11 @@
       ]
     },
     {
-      "description": "Original acrylic painting by Joshua Patrick Gridley. Sold.",
+      "description": "Original acrylic on wood panel by Joshua Patrick Gridley. Sold.",
       "height": 24,
       "id": "palo-verde-pathway",
       "image": "images/palo-verde-pathway.jpg",
-      "medium": "Acrylic painting",
+      "medium": "Acrylic on wood panel",
       "price": null,
       "shop_url": "https://joshatorium.com",
       "sold_price": null,
