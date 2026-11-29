@@ -706,11 +706,11 @@
       }
     },
     {
-      "description": "Original oil painting by Joshua Patrick Gridley.",
-      "height": null,
+      "description": "Original oil on linen by Joshua Patrick Gridley.",
+      "height": 24,
       "id": "orl-in-crimson",
       "image": "images/orl-in-crimson.jpg",
-      "medium": "Oil painting",
+      "medium": "Oil on linen",
       "price": null,
       "photo_width": 1200,
       "photo_height": 1600,
@@ -718,7 +718,7 @@
       "sold_price": null,
       "status": "price_to_decide",
       "title": "ORL in Crimson",
-      "width": null,
+      "width": 18,
       "gallery": "oil",
       "videos": [
         {

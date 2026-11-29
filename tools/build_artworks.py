@@ -125,6 +125,9 @@ KNOWN_FACTS = {
     # landscape, so width 48, height 36. Commission painting — not for sale,
     # so it shows Sold. No price given.
     "lateralus": (48, 36, "Oil on linen", "sold", None, None),
+    # ORL in Crimson — Joshua 2026-11-29: Oil on linen, 24"x18". Photo is
+    # portrait, so width 18, height 24. Price to decide.
+    "orl-in-crimson": (18, 24, "Oil on linen", "price_to_decide", None, None),
     # Sunrise Over the Desert — Joshua 2026-11-29: sold. No size, medium,
     # or sold price given.
     "sunrise-over-the-desert": (None, None, "Oil painting", "sold", None, None),
