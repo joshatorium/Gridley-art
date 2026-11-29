@@ -163,6 +163,9 @@ MEDIA = {
         "framed_image": "images/desert-jewel-bloom-inperson.jpg",
         "framed_caption": "Hanging with Desert Jewel Bloom 1 and 2.",
     },
+    "at-the-edge-of-light": {
+        "video_url": "https://youtube.com/shorts/iZqASF-75n4",
+    },
 }
 
 
