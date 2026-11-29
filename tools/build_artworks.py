@@ -179,6 +179,13 @@ FIVE = {
     "palo-verde-pathway": (18, 24, "sold", None),
 }
 
+# Per-work medium for the five, when Joshua has given one (2026-11-29:
+# Companions Journey to Red Rock is on wood panel). The rest stay
+# "Acrylic painting" until he says otherwise.
+FIVE_MEDIUM = {
+    "companions-journey-to-red-rock": "Acrylic on wood panel",
+}
+
 EXCLUDED_FLAGS = (
     "looks-like-merchandise-not-a-painting",
     "looks-like-photo-not-a-painting",
@@ -579,14 +586,15 @@ def main():
             # The five: keep their existing entry, move to Acrylics.
             w = dict(old_by_id[e["slug"]])
             width, height, status, sold = FIVE[e["slug"]]
+            medium = FIVE_MEDIUM.get(e["slug"], "Acrylic painting")
             w.update({
-                "medium": "Acrylic painting",
+                "medium": medium,
                 "gallery": "acrylics",
                 "width": width,
                 "height": height,
                 "status": status,
                 "sold_price": sold,
-                "description": "Original acrylic painting by Joshua Patrick Gridley."
+                "description": f"Original {medium.lower()} by Joshua Patrick Gridley."
                                + (" Sold." if status == "sold" else ""),
                 "photo_width": e["pixel_width"],
                 "photo_height": e["pixel_height"],
