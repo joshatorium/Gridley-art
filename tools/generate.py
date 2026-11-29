@@ -302,6 +302,14 @@ def page(w, prev_w, next_w):
     dims = dims_text(w)
     size_bits = f", {dims}" if w.get("width") and w.get("height") else ""
     shop = html.escape(w.get("shop_url") or "https://joshatorium.com")
+    # Buy button: only for works with a Stripe payment link (available and
+    # priced). Sold and price-to-decide works keep Enquire only.
+    buy_url = w.get("buy_url")
+    buy_button = (
+        f'<a class="btn" href="{html.escape(buy_url)}" target="_blank" rel="noopener">Buy this painting</a>\n          '
+        if buy_url
+        else ""
+    )
     # The progress section is appended only when the work has progress
     # photos, so every other page stays byte-identical.
     progress = progress_section(w)
@@ -357,7 +365,7 @@ def page(w, prev_w, next_w):
         {status_html(w)}
         <p>{desc}</p>
         <div class="actions">
-          <a class="btn" href="contact.html?work={quote_plus(w['title'])}">Enquire about this work</a>
+          {buy_button}<a class="btn" href="contact.html?work={quote_plus(w['title'])}">Enquire about this work</a>
           <a class="btn btn-ghost" href="{shop}">Shop prints &amp; merchandise</a>
         </div>
       </div>

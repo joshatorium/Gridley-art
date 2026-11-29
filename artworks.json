@@ -35,6 +35,7 @@
       "title": "Desert Jewel Bloom 2",
       "width": 24,
       "gallery": "oil",
+      "buy_url": "https://buy.stripe.com/5kQ3cwadT3lnggZe9NbII0i",
       "video_url": "https://youtube.com/shorts/hFrZ5PESJPg",
       "framed_image": "images/desert-jewel-bloom-inperson.jpg",
       "framed_caption": "Hanging with Desert Jewel Bloom 1 and 3."
@@ -54,6 +55,7 @@
       "title": "Desert Jewel Bloom 3",
       "width": 24,
       "gallery": "oil",
+      "buy_url": "https://buy.stripe.com/8x25kE5XD3ln4yh0iXbII0j",
       "video_url": "https://youtube.com/shorts/7JOvkCoRyqM",
       "framed_image": "images/desert-jewel-bloom-inperson.jpg",
       "framed_caption": "Hanging with Desert Jewel Bloom 1 and 2."
@@ -126,6 +128,7 @@
       "title": "At the Edge of Light",
       "width": 24,
       "gallery": "oil",
+      "buy_url": "https://buy.stripe.com/bJe6oI99P2hj4yhfdRbII0k",
       "video_url": "https://youtube.com/shorts/iZqASF-75n4"
     },
     {
@@ -242,6 +245,7 @@
       "title": "River's Wonder",
       "width": 18,
       "gallery": "oil",
+      "buy_url": "https://buy.stripe.com/bJecN61Hn9JLc0J7LpbII0c",
       "videos": [
         {
           "url": "https://www.instagram.com/reel/DFeR0ZoPIU4/",
@@ -280,6 +284,7 @@
       "title": "Bloom and Solitude",
       "width": 24,
       "gallery": "oil",
+      "buy_url": "https://buy.stripe.com/9B600k1Hn8FH0i16HlbII0d",
       "videos": [
         {
           "url": "https://www.instagram.com/reel/DE5oHBwzp7d/",
@@ -313,6 +318,7 @@
       "title": "Hillside Harmony",
       "width": 36,
       "gallery": "oil",
+      "buy_url": "https://buy.stripe.com/cNi4gA0Djg895Cle9NbII0e",
       "videos": [
         {
           "url": "https://www.instagram.com/reel/DEXlLO3P4Vf/",
@@ -383,7 +389,8 @@
       "status": "available",
       "title": "Boundless Spirit",
       "width": 20,
-      "gallery": "oil"
+      "gallery": "oil",
+      "buy_url": "https://buy.stripe.com/bJe00kcm1f455Cl3v9bII04"
     },
     {
       "description": "Original oil on linen by Joshua Patrick Gridley.",
@@ -399,7 +406,8 @@
       "status": "available",
       "title": "Whispers of the River",
       "width": 12,
-      "gallery": "oil"
+      "gallery": "oil",
+      "buy_url": "https://buy.stripe.com/bJe9AUadT5tv6GpfdRbII01"
     },
     {
       "description": "Original oil on linen by Joshua Patrick Gridley. Sold.",
@@ -463,7 +471,8 @@
       "status": "available",
       "title": "Dawn Over Red Rock",
       "width": 36,
-      "gallery": "oil"
+      "gallery": "oil",
+      "buy_url": "https://buy.stripe.com/6oU3cwgChf455Cle9NbII0f"
     },
     {
       "description": "Original oil painting by Joshua Patrick Gridley.",
@@ -495,7 +504,8 @@
       "status": "available",
       "title": "Tom's Thumb",
       "width": 16,
-      "gallery": "oil"
+      "gallery": "oil",
+      "buy_url": "https://buy.stripe.com/3cIcN699PbRTfcVghVbII02"
     },
     {
       "description": "Original oil on linen by Joshua Patrick Gridley. Sold.",
@@ -527,7 +537,8 @@
       "status": "available",
       "title": "A Mountain's Secret",
       "width": 12,
-      "gallery": "oil"
+      "gallery": "oil",
+      "buy_url": "https://buy.stripe.com/fZu00k99P6xz5Cl1n1bII03"
     },
     {
       "description": "Original oil painting by Joshua Patrick Gridley.",
@@ -638,6 +649,7 @@
       "title": "Evolving Voyage",
       "width": 30,
       "gallery": "oil",
+      "buy_url": "https://buy.stripe.com/6oU8wQ1Hn6xz5Cld5JbII0g",
       "videos": [
         {
           "url": "https://www.instagram.com/reel/DKiekjXS-i7/",
@@ -661,6 +673,7 @@
       "title": "Awakening in Cosmic Waters",
       "width": 36,
       "gallery": "oil",
+      "buy_url": "https://buy.stripe.com/00wdRa5XD1dfd4N0iXbII0h",
       "video_url": "https://youtube.com/shorts/lQyCsnTCu-M"
     },
     {
@@ -760,6 +773,7 @@
       "title": "The Adventures of Sparrow & Ziggy: Aspen Trees",
       "width": 20,
       "gallery": "acrylics",
+      "buy_url": "https://buy.stripe.com/00w7sM4Tzg896Gpd5JbII05",
       "video_url": "https://youtube.com/shorts/Z_hEsXwEaWI"
     },
     {
@@ -810,7 +824,8 @@
       "status": "available",
       "title": "The Adventures of Sparrow & Ziggy: Sedona Views",
       "width": 20,
-      "gallery": "acrylics"
+      "gallery": "acrylics",
+      "buy_url": "https://buy.stripe.com/aFafZieu97BD1m57LpbII06"
     },
     {
       "description": "Original acrylic on canvas by Joshua Patrick Gridley.",
@@ -826,7 +841,8 @@
       "status": "available",
       "title": "The Adventures of Sparrow & Ziggy: Tonto National Forest",
       "width": 20,
-      "gallery": "acrylics"
+      "gallery": "acrylics",
+      "buy_url": "https://buy.stripe.com/cNi4gAeu9g893ud7LpbII07"
     },
     {
       "description": "Original acrylic on canvas by Joshua Patrick Gridley.",
@@ -843,6 +859,7 @@
       "title": "The Adventures of Sparrow & Ziggy: The Rim",
       "width": 20,
       "gallery": "acrylics",
+      "buy_url": "https://buy.stripe.com/8x200keu91df2q9d5JbII08",
       "videos": [
         {
           "url": "https://www.instagram.com/reel/DMQxJXGhJvW/",
@@ -866,6 +883,7 @@
       "title": "The Adventures of Sparrow & Ziggy: Horton Creek",
       "width": 20,
       "gallery": "acrylics",
+      "buy_url": "https://buy.stripe.com/5kQ6oI4Tz3ln7Kt2r5bII09",
       "videos": [
         {
           "url": "https://www.instagram.com/reel/DMbXw7nystH/",
@@ -904,7 +922,8 @@
       "status": "available",
       "title": "Monument Valley Majesty",
       "width": 12,
-      "gallery": "acrylics"
+      "gallery": "acrylics",
+      "buy_url": "https://buy.stripe.com/3cI14ogCh3lne8Rc1FbII00"
     },
     {
       "description": "Original acrylic on wood panel by Joshua Patrick Gridley. Sold.",
@@ -952,6 +971,7 @@
       "title": "Saguaro Serenade 6",
       "width": 18,
       "gallery": "acrylics",
+      "buy_url": "https://buy.stripe.com/28EfZieu97BD7KtaXBbII0a",
       "videos": [
         {
           "url": "https://www.instagram.com/reel/DGwWVfTy-6x/",
@@ -1021,6 +1041,7 @@
       "title": "Saguaro Serenade 5",
       "width": 18,
       "gallery": "acrylics",
+      "buy_url": "https://buy.stripe.com/14A28s2Lr7BD8Ox5DhbII0b",
       "videos": [
         {
           "url": "https://www.instagram.com/reel/DGmK8euSjLe/",

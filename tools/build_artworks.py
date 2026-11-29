@@ -586,6 +586,43 @@ def apply_story(w):
     return w
 
 
+# Stripe payment links for the 21 sellable originals (available and priced).
+# A Buy button shows on the artwork page only for works listed here. When a
+# work sells, remove its line here (and mark it sold in KNOWN_FACTS) so the
+# button goes away on the next rebuild.
+BUY_LINKS = {
+    "monument-valley-majesty": "https://buy.stripe.com/3cI14ogCh3lne8Rc1FbII00",
+    "whispers-of-the-river": "https://buy.stripe.com/bJe9AUadT5tv6GpfdRbII01",
+    "toms-thumb": "https://buy.stripe.com/3cIcN699PbRTfcVghVbII02",
+    "a-mountains-secret": "https://buy.stripe.com/fZu00k99P6xz5Cl1n1bII03",
+    "boundless-spirit": "https://buy.stripe.com/bJe00kcm1f455Cl3v9bII04",
+    "adventures-sparrow-ziggy-prismatic-aspen-trees": "https://buy.stripe.com/00w7sM4Tzg896Gpd5JbII05",
+    "adventures-sparrow-ziggy-prismatic-sedona-views": "https://buy.stripe.com/aFafZieu97BD1m57LpbII06",
+    "adventures-sparrow-ziggy-prismatic-tonto-national-forest": "https://buy.stripe.com/cNi4gAeu9g893ud7LpbII07",
+    "adventures-sparrow-ziggy-the-rim-arizona": "https://buy.stripe.com/8x200keu91df2q9d5JbII08",
+    "adventures-sparrow-ziggy-prismatic-horton-creek": "https://buy.stripe.com/5kQ6oI4Tz3ln7Kt2r5bII09",
+    "saguaro-serenade-6": "https://buy.stripe.com/28EfZieu97BD7KtaXBbII0a",
+    "saguaro-serenade-5": "https://buy.stripe.com/14A28s2Lr7BD8Ox5DhbII0b",
+    "rivers-wonder": "https://buy.stripe.com/bJecN61Hn9JLc0J7LpbII0c",
+    "bloom-and-solitude": "https://buy.stripe.com/9B600k1Hn8FH0i16HlbII0d",
+    "hillside-harmony": "https://buy.stripe.com/cNi4gA0Djg895Cle9NbII0e",
+    "dawn-over-red-rock": "https://buy.stripe.com/6oU3cwgChf455Cle9NbII0f",
+    "evolving-voyage": "https://buy.stripe.com/6oU8wQ1Hn6xz5Cld5JbII0g",
+    "awakening-in-cosmic-waters": "https://buy.stripe.com/00wdRa5XD1dfd4N0iXbII0h",
+    "desert-jewel-bloom-2": "https://buy.stripe.com/5kQ3cwadT3lnggZe9NbII0i",
+    "desert-jewel-bloom-3": "https://buy.stripe.com/8x25kE5XD3ln4yh0iXbII0j",
+    "at-the-edge-of-light": "https://buy.stripe.com/bJe6oI99P2hj4yhfdRbII0k",
+}
+
+
+def apply_buy(w):
+    """Attach the Stripe payment link for a work, if it has one."""
+    link = BUY_LINKS.get(w["id"])
+    if not link:
+        return w
+    w["buy_url"] = link
+    return w
+
 def fix_title(t):
     return TITLE_FIXES.get(t, t)
 
@@ -684,7 +721,7 @@ def main():
 
     data = {
         "_note": "The single file to edit to add or change a work. Set \"gallery\" to oil, acrylics, gouache or mixed-media. Sizes and prices for the 2026-11-28 batch are to be added later — never guess them. Palo Verde Pathway is the only sold work.",
-        "works": [apply_story(apply_media(w)) for w in works],
+        "works": [apply_story(apply_media(apply_buy(w))) for w in works],
         "galleries": old["galleries"],
     }
     (ROOT / "artworks.json").write_text(json.dumps(data, indent=2) + "\n")
