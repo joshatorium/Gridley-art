@@ -516,7 +516,7 @@
       "gallery": "oil"
     },
     {
-      "description": "Original oil painting by Joshua Patrick Gridley.",
+      "description": "Original oil painting by Joshua Patrick Gridley. Sold.",
       "height": null,
       "id": "sunrise-over-the-desert",
       "image": "images/sunrise-over-the-desert.jpg",
@@ -526,7 +526,7 @@
       "photo_height": 1280,
       "shop_url": "https://joshatorium.com",
       "sold_price": null,
-      "status": "price_to_decide",
+      "status": "sold",
       "title": "Sunrise Over the Desert",
       "width": null,
       "gallery": "oil"
