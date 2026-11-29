@@ -259,6 +259,29 @@ def media_section(w):
     return '<section class="artwork-media" aria-label="More of this painting">\n' + "\n".join(parts) + "\n</section>"
 
 
+def progress_section(w):
+    """A photo strip that shows how the painting grew, earliest first.
+    Empty when the work has no progress photos. The grid reuses the
+    gallery grid class and the framed-photo figure style, so no CSS
+    change is needed."""
+    photos = w.get("progress_photos")
+    if not photos:
+        return ""
+    parts = ['<section class="artwork-media" aria-label="How this painting grew">',
+             "<h2>How it grew</h2>",
+             '<p class="video-note">From the first sketch to nearly finished. '
+             'The easel shots show the panel&rsquo;s real size.</p>',
+             '<div class="gallery">']
+    for p in photos:
+        parts.append(
+            f'<figure class="framed-photo">'
+            f'<img src="{html.escape(p["image"])}" alt="{html.escape(p["caption"])}" loading="lazy">'
+            f'<figcaption>{html.escape(p["caption"])}</figcaption></figure>')
+    parts.append("</div>")
+    parts.append("</section>")
+    return "\n".join(parts)
+
+
 def meta_description(title, medium, size_bits, desc):
     """Search-result description: at most 155 characters, cut at a word
     boundary with an ellipsis when shortened. Inputs are already
@@ -279,6 +302,10 @@ def page(w, prev_w, next_w):
     dims = dims_text(w)
     size_bits = f", {dims}" if w.get("width") and w.get("height") else ""
     shop = html.escape(w.get("shop_url") or "https://joshatorium.com")
+    # The progress section is appended only when the work has progress
+    # photos, so every other page stays byte-identical.
+    progress = progress_section(w)
+    media_block = media_section(w) + (f"\n{progress}" if progress else "")
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -336,7 +363,7 @@ def page(w, prev_w, next_w):
       </div>
     </div>
 {story_section(w)}
-{media_section(w)}
+{media_block}
     <nav class="pager" aria-label="More works">
       <a href="artwork-{prev_w['id']}.html"><span class="pager-label">Previous work</span>← {html.escape(prev_w['title'])}</a>
       <a href="gallery-{w.get('gallery', 'oil')}.html">All {GALLERY_NAMES.get(w.get('gallery', 'oil'), 'Oil')} works</a>

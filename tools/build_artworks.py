@@ -176,8 +176,9 @@ KNOWN_FACTS = {
     # Price to decide.
     "vortex-of-wind-the-gnarled-tree": (18, 24, "Acrylic on wood panel", "price_to_decide", None, None),
     # Monument Valley Majesty — Joshua 2026-11-29: Acrylic on canvas,
-    # 12"x12". Photo is square, so width 12, height 12. Price to decide.
-    "monument-valley-majesty": (12, 12, "Acrylic on canvas", "price_to_decide", None, None),
+    # 12"x12". Photo is square, so width 12, height 12. Price $720 (Joshua,
+    # 2026-11-29).
+    "monument-valley-majesty": (12, 12, "Acrylic on canvas", "available", None, 720),
     # Natural Wonder — Joshua 2026-11-28: sold the same day it was added.
     # Size and medium not yet given.
     "natural-wonder": (None, None, "Acrylic painting", "sold", None, None),
@@ -297,12 +298,32 @@ MEDIA = {
     },
     # Welcome to AZ — Joshua 2026-11-29: one Instagram reel from the
     # Channel 3 set in Phoenix, November 12, 2026. Welcome to AZ is one of
-    # three paintings on display in the video.
+    # three paintings on display in the video. Plus seven progress photos
+    # from the Instagram carousel of November 11, 2026, earliest first
+    # (the carousel itself runs finished-first). Slide 1 of the carousel
+    # is the finished painting, already the page's main photo, so it is
+    # not repeated here.
     "welcome-to-az": {
         "videos": [
             {"url": "https://www.instagram.com/reel/Dfp-PyGAg-m/",
              "label": "On the Channel 3 set in Phoenix — November 12, 2026",
              "thumb": "images/welcome-to-az-reel.jpg"},
+        ],
+        "progress_photos": [
+            {"image": "images/welcome-to-az-progress-1.jpg",
+             "caption": "The first sketch — pencil on a pink ground."},
+            {"image": "images/welcome-to-az-progress-2.jpg",
+             "caption": "The figure takes shape in flesh tones."},
+            {"image": "images/welcome-to-az-progress-3.jpg",
+             "caption": "Warm color goes in — the figure and the saguaro."},
+            {"image": "images/welcome-to-az-progress-4.jpg",
+             "caption": "The pink ground gives way to blue-grey."},
+            {"image": "images/welcome-to-az-progress-5.jpg",
+             "caption": "More detail — the figure, the book, the saguaro."},
+            {"image": "images/welcome-to-az-progress-6.jpg",
+             "caption": "Nearly finished — the book takes color."},
+            {"image": "images/welcome-to-az-progress-7.jpg",
+             "caption": "Nearly finished — the book shows the Arizona flag."},
         ],
     },
     # Evolving Voyage — Joshua 2026-11-29: one Instagram reel, more

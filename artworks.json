@@ -79,6 +79,36 @@
           "label": "On the Channel 3 set in Phoenix \u2014 November 12, 2026",
           "thumb": "images/welcome-to-az-reel.jpg"
         }
+      ],
+      "progress_photos": [
+        {
+          "image": "images/welcome-to-az-progress-1.jpg",
+          "caption": "The first sketch \u2014 pencil on a pink ground."
+        },
+        {
+          "image": "images/welcome-to-az-progress-2.jpg",
+          "caption": "The figure takes shape in flesh tones."
+        },
+        {
+          "image": "images/welcome-to-az-progress-3.jpg",
+          "caption": "Warm color goes in \u2014 the figure and the saguaro."
+        },
+        {
+          "image": "images/welcome-to-az-progress-4.jpg",
+          "caption": "The pink ground gives way to blue-grey."
+        },
+        {
+          "image": "images/welcome-to-az-progress-5.jpg",
+          "caption": "More detail \u2014 the figure, the book, the saguaro."
+        },
+        {
+          "image": "images/welcome-to-az-progress-6.jpg",
+          "caption": "Nearly finished \u2014 the book takes color."
+        },
+        {
+          "image": "images/welcome-to-az-progress-7.jpg",
+          "caption": "Nearly finished \u2014 the book shows the Arizona flag."
+        }
       ]
     },
     {
@@ -866,12 +896,12 @@
       "id": "monument-valley-majesty",
       "image": "images/monument-valley-majesty.jpg",
       "medium": "Acrylic on canvas",
-      "price": null,
+      "price": 720,
       "photo_width": 1920,
       "photo_height": 1920,
       "shop_url": "https://joshatorium.com",
       "sold_price": null,
-      "status": "price_to_decide",
+      "status": "available",
       "title": "Monument Valley Majesty",
       "width": 12,
       "gallery": "acrylics"
