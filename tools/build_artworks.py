@@ -155,8 +155,12 @@ EXCLUDED_FLAGS = (
 )
 
 
-# Extra media per work, from Joshua 2026-11-29. video_url is a YouTube link
-# (a Short or a normal video); framed_image is a photo of the work framed,
+# Extra media per work, from Joshua 2026-11-29. video_url is a single YouTube
+# link (a Short or a normal video). videos is a list of one or more videos,
+# each {"url", "label", "thumb"}: url is a YouTube or Instagram reel link,
+# label is a short note in our own words, thumb is a local image in images/
+# used as the facade thumbnail (Instagram thumbs are signed links that
+# expire, so we host a copy). framed_image is a photo of the work framed,
 # a path in images/, shown under the painting on the work's page.
 MEDIA = {
     "desert-jewel-bloom-1": {
@@ -191,6 +195,25 @@ MEDIA = {
     },
     "the-test-before-the-breakthrough-prismatic-camel-back-mountain": {
         "video_url": "https://youtube.com/shorts/fiK1cYQ_djs",
+    },
+    # Lateralus — Joshua 2026-11-29: four Instagram reels, a progress series
+    # from April 2025 (early work, more progress, details, stars). Labels are
+    # our own short notes, not the reel captions.
+    "lateralus": {
+        "videos": [
+            {"url": "https://www.instagram.com/reel/DI2UkgYTJVA/",
+             "label": "Early progress — April 24, 2025",
+             "thumb": "images/lateralus-reel-1.jpg"},
+            {"url": "https://www.instagram.com/reel/DI7DPP7T6n2/",
+             "label": "More progress — April 26, 2025",
+             "thumb": "images/lateralus-reel-2.jpg"},
+            {"url": "https://www.instagram.com/reel/DJA1rzaPtOv/",
+             "label": "Details and the orange reflection — April 28, 2025",
+             "thumb": "images/lateralus-reel-3.jpg"},
+            {"url": "https://www.instagram.com/reel/DJDSZ1xP4RB/",
+             "label": "Working on the stars — April 29, 2025",
+             "thumb": "images/lateralus-reel-4.jpg"},
+        ],
     },
 }
 

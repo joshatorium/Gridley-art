@@ -140,16 +140,25 @@
     }
   }
   // Progress-video facade (artwork pages): tap the thumbnail to load the
-  // YouTube player in place. Without JavaScript the facade is a plain
-  // link to the video on YouTube.
+  // player in place. YouTube uses the privacy-enhanced embed; Instagram
+  // reels use the Instagram embed. Without JavaScript the facade is a
+  // plain link to the video.
   document.addEventListener("click", function (e) {
-    var btn = e.target.closest ? e.target.closest("[data-youtube]") : null;
+    var btn = e.target.closest ? e.target.closest("[data-youtube],[data-instagram]") : null;
     if (!btn) return;
     e.preventDefault();
     var frame = document.createElement("iframe");
-    frame.src = "https://www.youtube-nocookie.com/embed/" + btn.getAttribute("data-youtube") + "?autoplay=1&rel=0";
-    frame.title = btn.getAttribute("data-youtube-title") || "Watch the video";
-    frame.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+    var yt = btn.getAttribute("data-youtube");
+    if (yt) {
+      frame.src = "https://www.youtube-nocookie.com/embed/" + yt + "?autoplay=1&rel=0";
+      frame.title = btn.getAttribute("data-youtube-title") || "Watch the video";
+      frame.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+    } else {
+      var ig = btn.getAttribute("data-instagram");
+      frame.src = "https://www.instagram.com/reel/" + ig + "/embed/";
+      frame.title = btn.getAttribute("data-instagram-title") || "Watch the video";
+      frame.allow = "autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share";
+    }
     frame.allowFullscreen = true;
     frame.className = "video-player" + (btn.classList.contains("vertical") ? " vertical" : "");
     btn.replaceWith(frame);

@@ -538,7 +538,29 @@
       "status": "sold",
       "title": "Lateralus",
       "width": 48,
-      "gallery": "oil"
+      "gallery": "oil",
+      "videos": [
+        {
+          "url": "https://www.instagram.com/reel/DI2UkgYTJVA/",
+          "label": "Early progress \u2014 April 24, 2025",
+          "thumb": "images/lateralus-reel-1.jpg"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DI7DPP7T6n2/",
+          "label": "More progress \u2014 April 26, 2025",
+          "thumb": "images/lateralus-reel-2.jpg"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DJA1rzaPtOv/",
+          "label": "Details and the orange reflection \u2014 April 28, 2025",
+          "thumb": "images/lateralus-reel-3.jpg"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DJDSZ1xP4RB/",
+          "label": "Working on the stars \u2014 April 29, 2025",
+          "thumb": "images/lateralus-reel-4.jpg"
+        }
+      ]
     },
     {
       "description": "Original acrylic on canvas by Joshua Patrick Gridley. Sold.",

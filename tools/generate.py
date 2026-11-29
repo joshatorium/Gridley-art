@@ -126,11 +126,70 @@ def youtube_id(url):
     return None
 
 
+def instagram_shortcode(url):
+    """Instagram reel shortcode from a /reel/<code>/ link; else None."""
+    if not url:
+        return None
+    u = urlparse(url)
+    host = (u.hostname or "").lower()
+    if host.endswith("instagram.com"):
+        parts = [p for p in u.path.split("/") if p]
+        if len(parts) >= 2 and parts[0] in ("reel", "reels", "p"):
+            return parts[1]
+    return None
+
+
+def _video_entries(w):
+    """The work's videos as a list of dicts, in display order. A 'videos'
+    list wins; a single 'video_url' becomes a one-item list."""
+    videos = w.get("videos")
+    if isinstance(videos, list) and videos:
+        return videos
+    if w.get("video_url"):
+        return [{"url": w["video_url"]}]
+    return []
+
+
+def _video_facade(w, v):
+    """Click-to-play facade for one video. YouTube keeps its i.ytimg.com
+    thumbnail; Instagram uses the local thumb from the entry (its CDN links
+    expire, so we host a copy). Returns (anchor_html, provider)."""
+    url = v["url"]
+    title = html.escape(w["title"])
+    label = v.get("label")
+    yt = youtube_id(url)
+    ig = instagram_shortcode(url)
+    if yt:
+        vertical = "/shorts/" in url
+        thumb = f"https://i.ytimg.com/vi/{yt}/hqdefault.jpg"
+        attrs = f'data-youtube="{yt}" data-youtube-title="Watch {title} come to life"'
+        provider = "YouTube"
+    elif ig:
+        vertical = True  # reels are vertical
+        thumb = v.get("thumb") or ""
+        attrs = f'data-instagram="{ig}" data-instagram-title="Watch {title} come to life"'
+        provider = "Instagram"
+    else:
+        return "", None
+    cls = "video-facade vertical" if vertical else "video-facade"
+    aria = f"Play the video: {title} in progress"
+    if label:
+        aria += f" — {html.escape(label)}"
+    anchor = (
+        f'<a class="{cls}" href="{html.escape(url)}" target="_blank" rel="noopener" '
+        f'{attrs} aria-label="{aria}">'
+        f'<img src="{html.escape(thumb)}" alt="" loading="lazy">'
+        f'<span class="video-play" aria-hidden="true">'
+        f'<svg viewBox="0 0 24 24" width="64" height="64"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>'
+        f'</span></a>')
+    return anchor, provider
+
+
 def media_section(w):
-    """Extra media under the painting: framed photo and/or progress video.
-    Empty when the work has neither. The video is a click-to-play facade:
-    a thumbnail that loads the YouTube player only when tapped, so the page
-    stays fast. Without JavaScript the facade is a plain link to YouTube."""
+    """Extra media under the painting: framed photo and/or progress videos.
+    Empty when the work has neither. Each video is a click-to-play facade:
+    a thumbnail that loads the player only when tapped, so the page stays
+    fast. Without JavaScript each facade is a plain link to the video."""
     parts = []
     framed = w.get("framed_image")
     if framed and (ROOT / framed).exists():
@@ -139,21 +198,31 @@ def media_section(w):
             f'<figure class="framed-photo">'
             f'<img src="{html.escape(framed)}" alt="{html.escape(w["title"])} — framed" loading="lazy">'
             f'<figcaption>{caption}</figcaption></figure>')
-    vid = youtube_id(w.get("video_url"))
-    if vid:
-        vertical = "/shorts/" in (w.get("video_url") or "")
-        cls = "video-facade vertical" if vertical else "video-facade"
-        title = html.escape(w["title"])
+    facades = []
+    providers = set()
+    for v in _video_entries(w):
+        anchor, provider = _video_facade(w, v)
+        if anchor:
+            facades.append((v, anchor))
+            providers.add(provider)
+    if len(facades) == 1:
+        v, anchor = facades[0]
+        provider = providers.pop()
         parts.append(
             f'<h2>Watch it come to life</h2>'
-            f'<a class="{cls}" href="{html.escape(w["video_url"])}" target="_blank" rel="noopener" '
-            f'data-youtube="{vid}" data-youtube-title="Watch {title} come to life" '
-            f'aria-label="Play the video: {title} in progress">'
-            f'<img src="https://i.ytimg.com/vi/{vid}/hqdefault.jpg" alt="" loading="lazy">'
-            f'<span class="video-play" aria-hidden="true">'
-            f'<svg viewBox="0 0 24 24" width="64" height="64"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>'
-            f'</span></a>'
-            f'<p class="video-note">A short film of this painting in progress, on YouTube. It plays here.</p>')
+            f'{anchor}'
+            f'<p class="video-note">A short film of this painting in progress, on {provider}. It plays here.</p>')
+    elif facades:
+        parts.append('<h2>Watch it come to life</h2>')
+        for v, anchor in facades:
+            if v.get("label"):
+                parts.append(f'<p class="video-note">{html.escape(v["label"])}</p>')
+            parts.append(anchor)
+        names = " and ".join(sorted(providers))
+        n = len(facades)
+        word = "film" if n == 1 else "films"
+        parts.append(
+            f'<p class="video-note">{n} short {word} of this painting in progress, on {names}. They play here.</p>')
     if not parts:
         return ""
     return '<section class="artwork-media" aria-label="More of this painting">\n' + "\n".join(parts) + "\n</section>"
@@ -201,7 +270,7 @@ def page(w, prev_w, next_w):
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261129-media">
+  <link rel="stylesheet" href="styles.css?v=20261129-reels">
   <link rel="icon" href="favicon.ico">
 </head>
 <body>
@@ -267,7 +336,7 @@ def page(w, prev_w, next_w):
       <p class="small footer-note">© Joshua Patrick Gridley. <a href="contact.html">Contact Joshua</a> to enquire about any work.</p>
     </div>
   </footer>
-  <script src="site.js?v=20261129-media" defer></script>
+  <script src="site.js?v=20261129-reels" defer></script>
 </body>
 </html>
 """
