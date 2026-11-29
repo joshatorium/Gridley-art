@@ -375,12 +375,12 @@ def page(w, prev_w, next_w):
       <div>
         <h2>Gridley.art</h2>
         <p class="small">Original paintings by Joshua Patrick Gridley. Love, Light, and Creativity.</p>
-        <div class="actions"><a class="btn" href="galleries.html">View the galleries</a></div>
+        <div class="actions"><a class="btn" href="index.html">View the galleries</a></div>
       </div>
       <div>
         <h3>Visit</h3>
         <ul>
-          <li><a href="galleries.html">Galleries</a></li>
+          <li><a href="index.html">Galleries</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
@@ -444,11 +444,11 @@ def main():
         if n:
             path.write_text(t2)
             print(f"refreshed gallery-{slug}.html noscript list")
-    urls = ["", "galleries.html", "gallery-oil.html", "gallery-acrylics.html", "gallery-gouache.html", "gallery-mixed-media.html", "about.html", "contact.html"] + [f"artwork-{w['id']}.html" for w in works]
+    urls = ["", "gallery-oil.html", "gallery-acrylics.html", "gallery-gouache.html", "gallery-mixed-media.html", "about.html", "contact.html"] + [f"artwork-{w['id']}.html" for w in works]
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u in urls:
-        pri = "1.0" if u == "" else "0.9" if u.startswith("artwork-") else "0.8" if u in ("about.html", "galleries.html") or u.startswith("gallery-") else "0.7"
+        pri = "1.0" if u == "" else "0.9" if u.startswith("artwork-") else "0.8" if u in ("about.html",) or u.startswith("gallery-") else "0.7"
         lines.append(f'  <url><loc>{BASE}/{u}</loc><changefreq>monthly</changefreq><priority>{pri}</priority></url>')
     lines.append("</urlset>")
     (ROOT / "sitemap.xml").write_text("\n".join(lines) + "\n")
