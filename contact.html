@@ -35,16 +35,11 @@
     <h1>Enquire about a work</h1>
     <p class="lede">This site shows the originals. It does not sell them. To enquire, use the form, email, or Instagram DM.</p>
 
-    <!-- TODO — FORM ENDPOINT NOT LIVE YET.
-         The form below points at a Formspree placeholder.
-         Replace REPLACE_WITH_YOUR_FORM_ID with a real free Formspree
-         form ID (or another free endpoint) before launch, and remove
-         this notice. Until then, do not treat the form as working. -->
-    <div class="notice" role="note">
-      <p><strong>Draft note:</strong> this form is not live yet. The form endpoint is a placeholder. Email and Instagram below are the working ways to reach Joshua for now.</p>
-    </div>
-
-    <form action="https://formspree.io/f/REPLACE_WITH_YOUR_FORM_ID" method="POST">
+    <form action="https://formsubmit.co/jpg@joshatorium.com" method="POST">
+      <input type="hidden" name="_subject" value="New enquiry — Gridley.art">
+      <input type="hidden" name="_next" value="https://joshatorium.github.io/Gridley-art/thank-you.html">
+      <input type="hidden" name="_autoresponse" value="Thank you for your enquiry about Joshua Patrick Gridley's work. He will reply soon. — Gridley.art">
+      <input type="text" name="_honey" style="display:none">
       <div>
         <label for="name">Your name</label>
         <input id="name" name="name" type="text" autocomplete="name" required>

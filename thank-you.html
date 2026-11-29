@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thank you — Gridley.art</title>
+  <meta name="description" content="Thank you. Your enquiry is on its way to Joshua Patrick Gridley.">
+  <link rel="canonical" href="https://gridley.art/thank-you.html">
+  <meta name="robots" content="noindex">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Thank you — Gridley.art">
+  <meta property="og:description" content="Thank you. Your enquiry is on its way to Joshua Patrick Gridley.">
+  <meta property="og:url" content="https://gridley.art/thank-you.html">
+  <meta property="og:site_name" content="Gridley.art">
+  <meta name="twitter:card" content="summary">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=20261128-audit">
+  <link rel="icon" href="favicon.ico">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="wordmark" href="index.html"><img src="images/gridley-logo.png" alt="Gridley.art" width="900" height="185"></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="about.html">About</a>
+        <a href="https://joshatorium.com">Shop</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section wrap narrow">
+    <p class="eyebrow">Thank you</p>
+    <h1>Enquiry sent</h1>
+    <p class="lede">Thank you. Your enquiry is on its way to Joshua. He will reply soon.</p>
+    <div class="actions">
+      <a class="btn" href="index.html#gallery">Back to the gallery</a>
+      <a class="btn btn-ghost" href="about.html">About Joshua</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <h2>Gridley.art</h2>
+        <p class="small">Original oil paintings by Joshua Patrick Gridley. Love, Light, and Creativity.</p>
+        <div class="actions"><a class="btn" href="galleries.html">View the galleries</a></div>
+      </div>
+      <div>
+        <h3>Visit</h3>
+        <ul>
+          <li><a href="galleries.html">Galleries</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Elsewhere</h3>
+        <ul>
+          <li><a href="https://joshatorium.com">Shop prints &amp; merchandise</a></li>
+          <li><a href="https://www.instagram.com/artbygridley/">Instagram — @artbygridley</a></li>
+        </ul>
+      </div>
+      <p class="small footer-note">© Joshua Patrick Gridley. <a href="index.html#gallery">View the gallery</a> to enquire about any work.</p>
+    </div>
+  </footer>
+  <script src="site.js?v=20261128-audit" defer></script>
+  <script>
+    // Pre-select the work from ?work=<title> links on artwork pages.
+    var w = new URLSearchParams(location.search).get("work");
+    if (w) { var m = document.getElementById("message"); if (m) m.value = "I am asking about: " + w + "\n\n"; }
+  </script>
+</body>
+</html>
