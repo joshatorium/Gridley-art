@@ -100,6 +100,10 @@ KNOWN_FACTS = {
     # Awakening in Cosmic Waters — Joshua 2026-11-29: Oil on linen, 24"x36".
     # Photo is landscape, so width 36, height 24. Price to decide.
     "awakening-in-cosmic-waters": (36, 24, "Oil on linen", "price_to_decide", None, None),
+    # Lateralus — Joshua 2026-11-29: Oil on linen, 36"x48". Photo is
+    # landscape, so width 48, height 36. Commission painting — not for sale,
+    # so it shows Sold. No price given.
+    "lateralus": (48, 36, "Oil on linen", "sold", None, None),
     # Adventures Sparrow Ziggy acrylics — Joshua 2026-11-28: all 16x20
     # acrylic on canvas, $1,600. Photos are landscape, so width 20, height 16.
     "adventures-sparrow-ziggy-saguaro-walk-arizona": (20, 16, "Acrylic on canvas", "sold", None, None),
