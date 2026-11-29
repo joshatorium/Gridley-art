@@ -41,6 +41,11 @@ TITLE_FIXES = {
     "Rivers Wonder": "River's Wonder",
     "Superstition At Sunset": "Superstition at Sunset",
     "Adventures Sparrow Ziggy Saguaro Walk Arizona": "The Adventures of Sparrow & Ziggy: Saguaro Walk",
+    "Adventures Sparrow Ziggy Prismatic Aspen Trees": "The Adventures of Sparrow & Ziggy: Aspen Trees",
+    "Adventures Sparrow Ziggy Prismatic Sedona Views": "The Adventures of Sparrow & Ziggy: Sedona Views",
+    "Adventures Sparrow Ziggy Prismatic Tonto National Forest": "The Adventures of Sparrow & Ziggy: Tonto National Forest",
+    "Adventures Sparrow Ziggy the Rim Arizona": "The Adventures of Sparrow & Ziggy: The Rim",
+    "Adventures Sparrow Ziggy Prismatic Horton Creek": "The Adventures of Sparrow & Ziggy: Horton Creek",
 }
 
 # Oil gallery order set by Joshua 2026-11-28. Works not listed here go after,
