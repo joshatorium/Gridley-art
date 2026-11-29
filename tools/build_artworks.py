@@ -176,6 +176,9 @@ MEDIA = {
     "adventures-sparrow-ziggy-saguaro-walk-arizona": {
         "video_url": "https://youtube.com/shorts/W01iN74rq5I",
     },
+    "the-architect-of-progress-prismatic-arizona-canyon": {
+        "video_url": "https://youtube.com/shorts/3sjWdcvc67o",
+    },
 }
 
 
