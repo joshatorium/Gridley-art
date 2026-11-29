@@ -180,10 +180,13 @@ FIVE = {
 }
 
 # Per-work medium for the five, when Joshua has given one (2026-11-29:
-# Companions Journey to Red Rock is on wood panel). The rest stay
-# "Acrylic painting" until he says otherwise.
+# Companions Journey to Red Rock, Golden Trail Through the Desert, and
+# Prismatic Dixie Mine are on wood panel). The rest stay "Acrylic
+# painting" until he says otherwise.
 FIVE_MEDIUM = {
     "companions-journey-to-red-rock": "Acrylic on wood panel",
+    "golden-trail-through-the-desert": "Acrylic on wood panel",
+    "prismatic-dixie-mine": "Acrylic on wood panel",
 }
 
 EXCLUDED_FLAGS = (
