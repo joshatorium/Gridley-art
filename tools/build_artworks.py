@@ -159,6 +159,7 @@ MEDIA = {
         "framed_caption": "Hanging with Desert Jewel Bloom 1 and 3.",
     },
     "desert-jewel-bloom-3": {
+        "video_url": "https://youtube.com/shorts/7JOvkCoRyqM",
         "framed_image": "images/desert-jewel-bloom-inperson.jpg",
         "framed_caption": "Hanging with Desert Jewel Bloom 1 and 2.",
     },
