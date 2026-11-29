@@ -18,6 +18,9 @@
      to bring the margins in 5 px more on each side, so 5 px is added here. */
   --pad: calc(clamp(1.25rem, 4vw, 2.5rem) + 5px);
   --radius: 2px;
+  /* Hover easing (Joshua, 2026-11-28): quick and professional — 200 ms,
+     standard ease-out curve. Nothing here should feel slow. */
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 * { box-sizing: border-box; }
@@ -48,7 +51,7 @@ h1 { font-size: clamp(2.4rem, 6vw, 4.2rem); letter-spacing: 0.01em; }
 h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); }
 h3 { font-size: 1.5rem; }
 
-a { color: var(--gold); text-underline-offset: 3px; }
+a { color: var(--gold); text-underline-offset: 3px; transition: color 200ms var(--ease); }
 a:hover, a:focus-visible { color: var(--bone); }
 :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
 
@@ -124,6 +127,7 @@ img { max-width: 100%; height: auto; display: block; }
   font-size: 0.95rem;
   letter-spacing: 0.04em;
   cursor: pointer;
+  transition: background-color 200ms var(--ease), border-color 200ms var(--ease), color 200ms var(--ease);
 }
 .btn:hover, .btn:focus-visible { background: #2e213d; border-color: #2e213d; color: #ffffff; }
 .btn-ghost {
@@ -160,10 +164,11 @@ img { max-width: 100%; height: auto; display: block; }
   padding: 2rem 1.5rem;
   text-decoration: none;
   color: inherit;
+  transition: border-color 200ms var(--ease), transform 250ms var(--ease), box-shadow 250ms var(--ease);
 }
-.gallery-tile a:hover { border-color: var(--gold); }
+.gallery-tile a:hover { border-color: var(--gold); transform: translateY(-2px); box-shadow: 0 6px 20px rgba(59, 42, 77, 0.12); }
 .gallery-tile a:hover h3 { color: var(--gold); }
-.gallery-tile h3 { font-size: 1.8rem; margin: 0 0 0.5rem; }
+.gallery-tile h3 { font-size: 1.8rem; margin: 0 0 0.5rem; transition: color 200ms var(--ease); }
 .gallery-tile p { margin: 0.15rem 0; color: var(--bone-dim); font-size: 0.95rem; }
 .gallery-tile .count { color: var(--gold); font-size: 0.78rem; letter-spacing: 0.22em; text-transform: uppercase; }
 
@@ -188,7 +193,7 @@ img { max-width: 100%; height: auto; display: block; }
 }
 .card a { text-decoration: none; color: inherit; display: block; }
 .card a:hover .art-title { color: var(--gold); }
-.card .art-title { font-size: 1.6rem; margin: 1rem 0 0.25rem; }
+.card .art-title { font-size: 1.6rem; margin: 1rem 0 0.25rem; transition: color 200ms var(--ease); }
 .card p { margin: 0.15rem 0; color: var(--bone-dim); font-size: 0.95rem; }
 
 /* Real artwork photo (shown when the file exists in /images). */
@@ -330,4 +335,5 @@ textarea { min-height: 140px; resize: vertical; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; }
 }
