@@ -143,7 +143,6 @@ def page(w, prev_w, next_w):
     <div class="wrap">
       <a class="wordmark" href="index.html"><img src="images/gridley-logo.png" alt="Gridley.art" width="900" height="185"></a>
       <nav class="nav" aria-label="Main navigation">
-        <a href="galleries.html">Galleries</a>
         <a href="about.html">About</a>
         <a href="https://joshatorium.com">Shop</a>
         <a href="contact.html">Contact</a>
