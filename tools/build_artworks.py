@@ -464,6 +464,15 @@ MEDIA = {
         "framed_caption": "Hanging on the wall.",
         "framed_alt": "Matisse Polaroid — hanging on the wall",
     },
+    # Hillside Harmony — Joshua 2026-11-29: one Instagram reel, January 3,
+    # 2025 (work in progress, flowers in progress).
+    "hillside-harmony": {
+        "videos": [
+            {"url": "https://www.instagram.com/reel/DEXlLO3P4Vf/",
+             "label": "Work in progress — January 3, 2025",
+             "thumb": "images/hillside-harmony-reel-1.jpg"},
+        ],
+    },
 }
 
 

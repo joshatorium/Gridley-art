@@ -275,7 +275,14 @@
       "status": "available",
       "title": "Hillside Harmony",
       "width": 36,
-      "gallery": "oil"
+      "gallery": "oil",
+      "videos": [
+        {
+          "url": "https://www.instagram.com/reel/DEXlLO3P4Vf/",
+          "label": "Work in progress \u2014 January 3, 2025",
+          "thumb": "images/hillside-harmony-reel-1.jpg"
+        }
+      ]
     },
     {
       "description": "Original oil on linen by Joshua Patrick Gridley. Sold.",
