@@ -367,6 +367,7 @@ MEDIA = {
     "saguaro-serenade-3": {
         "framed_image": "images/saguaro-serenade-3-framed.jpg",
         "framed_caption": "Hanging on the wall.",
+        "framed_alt": "Saguaro Serenade 3 — hanging on the wall",
     },
     # Saguaro Serenade 2 — Joshua 2026-11-29: one Instagram reel, work
     # in progress, February 5, 2025.

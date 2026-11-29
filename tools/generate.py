@@ -196,7 +196,7 @@ def media_section(w):
         caption = html.escape(w.get("framed_caption") or "Framed")
         parts.append(
             f'<figure class="framed-photo">'
-            f'<img src="{html.escape(framed)}" alt="{html.escape(w["title"])} — framed" loading="lazy">'
+            f'<img src="{html.escape(framed)}" alt="{html.escape(w.get("framed_alt") or (w["title"] + " — framed"))}" loading="lazy">'
             f'<figcaption>{caption}</figcaption></figure>')
     facades = []
     providers = set()
