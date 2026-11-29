@@ -166,6 +166,9 @@ MEDIA = {
     "at-the-edge-of-light": {
         "video_url": "https://youtube.com/shorts/iZqASF-75n4",
     },
+    "adventures-sparrow-ziggy-prismatic-aspen-trees": {
+        "video_url": "https://youtube.com/shorts/Z_hEsXwEaWI",
+    },
 }
 
 
