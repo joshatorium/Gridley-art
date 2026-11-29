@@ -40,6 +40,7 @@ TITLE_FIXES = {
     "Warriors Sunset Path": "Warrior's Sunset Path",
     "Rivers Wonder": "River's Wonder",
     "Superstition At Sunset": "Superstition at Sunset",
+    "Adventures Sparrow Ziggy Saguaro Walk Arizona": "The Adventures of Sparrow & Ziggy: Saguaro Walk",
 }
 
 # Oil gallery order set by Joshua 2026-11-28. Works not listed here go after,
