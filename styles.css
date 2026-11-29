@@ -14,7 +14,9 @@
   --gold-deep: #7a5f2e;
   --line: rgba(59, 42, 77, 0.18);
   --max: 1120px;
-  --pad: clamp(1.25rem, 4vw, 2.5rem);
+  /* Side gutters: the clamp sets the base padding; Joshua asked 2026-11-28
+     to bring the margins in 5 px more on each side, so 5 px is added here. */
+  --pad: calc(clamp(1.25rem, 4vw, 2.5rem) + 5px);
   --radius: 2px;
 }
 
