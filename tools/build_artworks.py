@@ -449,7 +449,8 @@ MEDIA = {
         ],
     },
     # Matisse Polaroid — Joshua 2026-11-29: two Instagram reels, a progress
-    # series from January 8 to 9, 2025 (work in progress, more progress).
+    # series from January 8 to 9, 2025 (work in progress, more progress),
+    # plus a photo of the finished panel hanging on the wall (Jan 13, 2025).
     "matisse-polaroid": {
         "videos": [
             {"url": "https://www.instagram.com/reel/DElaIXbS1iy/",
@@ -459,6 +460,9 @@ MEDIA = {
              "label": "More progress — January 9, 2025",
              "thumb": "images/matisse-polaroid-reel-2.jpg"},
         ],
+        "framed_image": "images/matisse-polaroid-framed.jpg",
+        "framed_caption": "Hanging on the wall.",
+        "framed_alt": "Matisse Polaroid — hanging on the wall",
     },
 }
 

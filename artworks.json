@@ -877,7 +877,10 @@
           "label": "More progress \u2014 January 9, 2025",
           "thumb": "images/matisse-polaroid-reel-2.jpg"
         }
-      ]
+      ],
+      "framed_image": "images/matisse-polaroid-framed.jpg",
+      "framed_caption": "Hanging on the wall.",
+      "framed_alt": "Matisse Polaroid \u2014 hanging on the wall"
     },
     {
       "description": "Original acrylic on canvas by Joshua Patrick Gridley.",
