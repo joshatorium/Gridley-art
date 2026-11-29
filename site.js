@@ -1,4 +1,4 @@
-// Gridley.art — tiny, dependency-free gallery script (DRAFT).
+// Gridley.art — tiny, dependency-free gallery script.
 // Reads artworks.json, the single data file, and renders the grid.
 // Every work also has a static page, so the site works with no JavaScript.
 (function () {
@@ -23,7 +23,10 @@
   function artVisual(w) {
     var dims = dimsText(w);
     var alt = w.title + " — original " + w.medium.toLowerCase() + ((w.width && w.height) ? ", " + dims : "");
-    return '<img src="' + w.image + '" alt="' + alt + '" loading="lazy" class="art-photo ' + frameClass(w) + '" onerror="gridleyImgFallback(this, \'' + w.title.replace(/'/g, "\\'") + "', '" + dims + "')\">" +
+    // Width/height reserve the photo's space before it loads, so the grid
+    // does not jump (layout shift). Photo pixels come from artworks.json.
+    var sizeAttrs = (w.photo_width && w.photo_height) ? ' width="' + w.photo_width + '" height="' + w.photo_height + '"' : "";
+    return '<img src="' + w.image + '"' + sizeAttrs + ' alt="' + alt + '" loading="lazy" class="art-photo ' + frameClass(w) + '" onerror="gridleyImgFallback(this, \'' + w.title.replace(/'/g, "\\'") + "', '" + dims + "')\">" +
       '<div class="art-frame ' + frameClass(w) + '" role="img" aria-label="Photo coming soon: ' + w.title + '" hidden>' +
       '<div class="art-frame-inner"><p class="art-frame-title">' + w.title + '</p>' +
       '<p class="art-frame-note">PHOTO COMING SOON · ' + dims.toUpperCase() + '</p></div></div>';

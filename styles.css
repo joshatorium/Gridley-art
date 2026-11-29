@@ -111,6 +111,8 @@ img { max-width: 100%; height: auto; display: block; }
   text-decoration: none;
   font-size: 0.92rem;
   letter-spacing: 0.06em;
+  display: inline-block;
+  padding-block: 2px;
 }
 .nav a[aria-current="page"] { color: var(--gold); }
 .nav a:hover { color: var(--bone); }
@@ -167,10 +169,10 @@ img { max-width: 100%; height: auto; display: block; }
   transition: border-color 200ms var(--ease), transform 250ms var(--ease), box-shadow 250ms var(--ease);
 }
 .gallery-tile a:hover { border-color: var(--gold); transform: translateY(-2px); box-shadow: 0 6px 20px rgba(59, 42, 77, 0.12); }
-.gallery-tile a:hover h3 { color: var(--gold); }
-.gallery-tile h3 { font-size: 1.8rem; margin: 0 0 0.5rem; transition: color 200ms var(--ease); }
+.gallery-tile a:hover h2, .gallery-tile a:hover h3 { color: var(--gold); }
+.gallery-tile h2, .gallery-tile h3 { font-size: 1.8rem; margin: 0 0 0.5rem; transition: color 200ms var(--ease); }
 .gallery-tile p { margin: 0.15rem 0; color: var(--bone-dim); font-size: 0.95rem; }
-.gallery-tile .count { color: var(--gold); font-size: 0.78rem; letter-spacing: 0.22em; text-transform: uppercase; }
+.gallery-tile .count { color: var(--gold-deep); font-size: 0.78rem; letter-spacing: 0.22em; text-transform: uppercase; }
 
 /* Tile slideshow — a small rotating image on the Oil and Acrylics tiles.
    Two stacked images crossfade; site.js swaps them every 4 seconds.
@@ -235,7 +237,7 @@ img { max-width: 100%; height: auto; display: block; }
 }
 .art-frame .art-frame-note { margin: 0; font-size: 0.85rem; color: var(--bone-dim); letter-spacing: 0.08em; }
 
-/* Status badges — sold works are unmistakable, and the sold price is shown. */
+/* Status badges — sold works are unmistakable, and show only a Sold badge — never a sold price. */
 .badge {
   display: inline-block;
   padding: 0.2rem 0.65rem;
@@ -321,6 +323,10 @@ textarea { min-height: 140px; resize: vertical; }
 .site-footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.45rem; }
 .site-footer a { color: var(--bone-dim); text-decoration: none; }
 .site-footer a:hover { color: var(--gold); }
+/* Tap targets — WCAG 2.2 wants 24px minimum. Inline links are only as
+   tall as their line box (19–22px), so give them a little padding. */
+.site-footer a:not(.btn) { display: inline-block; padding-block: 3px; }
+.link-list a { display: inline-block; padding-block: 2px; }
 /* Footer buttons keep white text: the .site-footer a colour above would
    otherwise beat .btn and leave dark text on the dark button (audit, 2026-11-28). */
 .site-footer a.btn { color: #ffffff; }

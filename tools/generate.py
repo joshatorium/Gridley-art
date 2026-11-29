@@ -89,7 +89,11 @@ def art_visual(w):
     if w.get("width") and w.get("height"):
         alt += f", {dims}"
     if (ROOT / w["image"]).exists():
-        return (f'<img src="{html.escape(w["image"])}" '
+        # Width/height reserve the photo's space before it loads, so the
+        # page does not jump (layout shift). Photo pixels are in artworks.json.
+        size = (f' width="{w["photo_width"]}" height="{w["photo_height"]}"'
+                if w.get("photo_width") and w.get("photo_height") else "")
+        return (f'<img src="{html.escape(w["image"])}"{size} '
                 f'alt="{alt}" '
                 f'class="art-photo {frame(w)}">')
     return (f'<div class="art-frame {frame(w)}" role="img" aria-label="Photo coming soon: {html.escape(w["title"])}">'
@@ -136,7 +140,8 @@ def page(w, prev_w, next_w):
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261128-ease">
+  <link rel="stylesheet" href="styles.css?v=20261128-audit">
+  <link rel="icon" href="favicon.ico">
 </head>
 <body>
   <header class="site-header">
@@ -224,9 +229,16 @@ def noscript_block(works):
 def main():
     data = json.loads((ROOT / "artworks.json").read_text())
     works = data["works"]
-    for i, w in enumerate(works):
-        prev_w = works[i - 1]
-        next_w = works[(i + 1) % len(works)]
+    # Previous/next stay inside the same gallery (wrapping within it), so a
+    # reader browsing Oil never lands in Mixed Media (audit, 2026-11-28).
+    by_gallery = {}
+    for w in works:
+        by_gallery.setdefault(w["gallery"], []).append(w)
+    for w in works:
+        gal = by_gallery[w["gallery"]]
+        i = gal.index(w)
+        prev_w = gal[i - 1]
+        next_w = gal[(i + 1) % len(gal)]
         (ROOT / f"artwork-{w['id']}.html").write_text(page(w, prev_w, next_w))
         print(f"wrote artwork-{w['id']}.html")
     import re
