@@ -233,6 +233,34 @@ MEDIA = {
              "thumb": "images/sparrow-ziggy-horton-creek-reel.jpg"},
         ],
     },
+    # Welcome to AZ — Joshua 2026-11-29: one Instagram reel from the
+    # Channel 3 set in Phoenix, November 12, 2026. Welcome to AZ is one of
+    # three paintings on display in the video.
+    "welcome-to-az": {
+        "videos": [
+            {"url": "https://www.instagram.com/reel/Dfp-PyGAg-m/",
+             "label": "On the Channel 3 set in Phoenix — November 12, 2026",
+             "thumb": "images/welcome-to-az-reel.jpg"},
+        ],
+    },
+    # Evolving Voyage — Joshua 2026-11-29: one Instagram reel, more
+    # progress, June 5, 2025.
+    "evolving-voyage": {
+        "videos": [
+            {"url": "https://www.instagram.com/reel/DKiekjXS-i7/",
+             "label": "More progress — June 5, 2025",
+             "thumb": "images/evolving-voyage-reel.jpg"},
+        ],
+    },
+    # Primal Crash Firmaments Fiery Birth — Joshua 2026-11-29: one
+    # Instagram reel, work in progress, October 28, 2025.
+    "primal-crash-firmaments-fiery-birth": {
+        "videos": [
+            {"url": "https://www.instagram.com/reel/DQXxoOYDoyE/",
+             "label": "Work in progress — October 28, 2025",
+             "thumb": "images/primal-crash-reel.jpg"},
+        ],
+    },
 }
 
 

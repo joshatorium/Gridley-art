@@ -212,8 +212,10 @@ def media_section(w):
             note = "A short film of this painting in progress, on YouTube. It plays here."
         else:
             # Instagram embeds do not autoplay: one tap loads the player,
-            # a second tap on its play button plays the reel.
-            note = "A short film of this painting in progress, on Instagram. Tap the thumbnail to load it, then tap play."
+            # a second tap on its play button plays the reel. The note says
+            # "about" because not every Instagram video is in-progress
+            # footage (e.g. the Channel 3 set video on Welcome to AZ).
+            note = "A short film about this painting, on Instagram. Tap the thumbnail to load it, then tap play."
         parts.append(
             f'<h2>Watch it come to life</h2>'
             f'{anchor}'

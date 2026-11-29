@@ -72,7 +72,14 @@
       "status": "price_to_decide",
       "title": "Welcome to AZ",
       "width": null,
-      "gallery": "oil"
+      "gallery": "oil",
+      "videos": [
+        {
+          "url": "https://www.instagram.com/reel/Dfp-PyGAg-m/",
+          "label": "On the Channel 3 set in Phoenix \u2014 November 12, 2026",
+          "thumb": "images/welcome-to-az-reel.jpg"
+        }
+      ]
     },
     {
       "description": "Original oil on linen by Joshua Patrick Gridley.",
@@ -473,7 +480,14 @@
       "status": "price_to_decide",
       "title": "Primal Crash Firmaments Fiery Birth",
       "width": null,
-      "gallery": "oil"
+      "gallery": "oil",
+      "videos": [
+        {
+          "url": "https://www.instagram.com/reel/DQXxoOYDoyE/",
+          "label": "Work in progress \u2014 October 28, 2025",
+          "thumb": "images/primal-crash-reel.jpg"
+        }
+      ]
     },
     {
       "description": "Original oil on linen by Joshua Patrick Gridley.",
@@ -489,7 +503,14 @@
       "status": "available",
       "title": "Evolving Voyage",
       "width": 30,
-      "gallery": "oil"
+      "gallery": "oil",
+      "videos": [
+        {
+          "url": "https://www.instagram.com/reel/DKiekjXS-i7/",
+          "label": "More progress \u2014 June 5, 2025",
+          "thumb": "images/evolving-voyage-reel.jpg"
+        }
+      ]
     },
     {
       "description": "Original oil on linen by Joshua Patrick Gridley.",
