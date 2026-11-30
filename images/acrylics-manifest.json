@@ -453,39 +453,6 @@
    "flag": null
   },
   {
-   "drive_id": "1O93JsCy2G5DVnUki6siMbSUCC2MXKZpe",
-   "drive_filename": "jazz1.jpg",
-   "slug": "sonic-strokes-a-visual-jazz-experience",
-   "web_filename": "sonic-strokes-a-visual-jazz-experience.jpg",
-   "pixel_width": 1440,
-   "pixel_height": 1920,
-   "web_file_size_bytes": 615697,
-   "proposed_title": "Sonic Strokes: A Visual Jazz Experience",
-   "flag": null
-  },
-  {
-   "drive_id": "1pS36aowNEOYyllAGdjZoBVuD9IzAUFoR",
-   "drive_filename": "Jazz2.jpg",
-   "slug": "sonic-strokes-a-visual-jazz-experience-sonny-rollins",
-   "web_filename": "sonic-strokes-a-visual-jazz-experience-sonny-rollins.jpg",
-   "pixel_width": 1440,
-   "pixel_height": 1920,
-   "web_file_size_bytes": 636140,
-   "proposed_title": "Sonic Strokes: A Visual Jazz Experience - Sonny Rollins",
-   "flag": null
-  },
-  {
-   "drive_id": "1DUOz2ZEnuklAEDgufNi6vZw2nEvE5NdF",
-   "drive_filename": "Jazz3.jpg",
-   "slug": "sonic-strokes-a-visual-jazz-experience-buddy-rich",
-   "web_filename": "sonic-strokes-a-visual-jazz-experience-buddy-rich.jpg",
-   "pixel_width": 1440,
-   "pixel_height": 1920,
-   "web_file_size_bytes": 649857,
-   "proposed_title": "Sonic Strokes: A Visual Jazz Experience - Buddy Rich",
-   "flag": null
-  },
-  {
    "drive_id": "1WBf0s59NVPbhhf9GMvie4BFvB-qeg_aG",
    "drive_filename": "ChromaticMirage.jpg",
    "slug": "chromatic-mirage",
@@ -516,6 +483,39 @@
    "pixel_height": 1920,
    "web_file_size_bytes": 452613,
    "proposed_title": "Crimson Horizons",
+   "flag": null
+  },
+  {
+   "drive_id": "1O93JsCy2G5DVnUki6siMbSUCC2MXKZpe",
+   "drive_filename": "jazz1.jpg",
+   "slug": "sonic-strokes-a-visual-jazz-experience",
+   "web_filename": "sonic-strokes-a-visual-jazz-experience.jpg",
+   "pixel_width": 1440,
+   "pixel_height": 1920,
+   "web_file_size_bytes": 615697,
+   "proposed_title": "Sonic Strokes: A Visual Jazz Experience",
+   "flag": null
+  },
+  {
+   "drive_id": "1pS36aowNEOYyllAGdjZoBVuD9IzAUFoR",
+   "drive_filename": "Jazz2.jpg",
+   "slug": "sonic-strokes-a-visual-jazz-experience-sonny-rollins",
+   "web_filename": "sonic-strokes-a-visual-jazz-experience-sonny-rollins.jpg",
+   "pixel_width": 1440,
+   "pixel_height": 1920,
+   "web_file_size_bytes": 636140,
+   "proposed_title": "Sonic Strokes: A Visual Jazz Experience - Sonny Rollins",
+   "flag": null
+  },
+  {
+   "drive_id": "1DUOz2ZEnuklAEDgufNi6vZw2nEvE5NdF",
+   "drive_filename": "Jazz3.jpg",
+   "slug": "sonic-strokes-a-visual-jazz-experience-buddy-rich",
+   "web_filename": "sonic-strokes-a-visual-jazz-experience-buddy-rich.jpg",
+   "pixel_width": 1440,
+   "pixel_height": 1920,
+   "web_file_size_bytes": 649857,
+   "proposed_title": "Sonic Strokes: A Visual Jazz Experience - Buddy Rich",
    "flag": null
   }
  ]
