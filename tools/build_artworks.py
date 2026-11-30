@@ -316,6 +316,32 @@ MEDIA = {
              "thumb": "images/lateralus-reel-4.jpg"},
         ],
     },
+    # Chromatic Peaks — Joshua 2026-11-30: five Instagram reels, a progress
+    # series, September 2023. All five have NO video_url in the Instagram
+    # API response, so all five render as "Watch on Instagram" poster
+    # links (same rule as the other 13 link-outs). Captions: Sep 16 "Working
+    # on a new commission painting. Chromatic Red Rock and Four Peaks";
+    # Sep 17 "More work in progress"; Sep 20 "Some more progress on this
+    # commission"; Sep 21 "Still painting"; Sep 23 "Getting there".
+    "chromatic-peaks": {
+        "videos": [
+            {"url": "https://www.instagram.com/reel/CxRSIKQvMYV/",
+             "label": "The first outline — September 16, 2023",
+             "thumb": "images/chromatic-peaks-reel-1.jpg"},
+            {"url": "https://www.instagram.com/reel/CxUJ8_TrsS3/",
+             "label": "More progress — September 17, 2023",
+             "thumb": "images/chromatic-peaks-reel-2.jpg"},
+            {"url": "https://www.instagram.com/reel/CxcI03jLwpj/",
+             "label": "More progress — September 20, 2023",
+             "thumb": "images/chromatic-peaks-reel-3.jpg"},
+            {"url": "https://www.instagram.com/reel/Cxeqx_cr_da/",
+             "label": "Still painting — September 21, 2023",
+             "thumb": "images/chromatic-peaks-reel-4.jpg"},
+            {"url": "https://www.instagram.com/reel/CxjXKEFP-sQ/",
+             "label": "Nearly finished — September 23, 2023",
+             "thumb": "images/chromatic-peaks-reel-5.jpg"},
+        ],
+    },
     # The Adventures of Sparrow & Ziggy: The Rim — Joshua 2026-11-29: one
     # Instagram reel, work in progress, July 18, 2025.
     "adventures-sparrow-ziggy-the-rim-arizona": {

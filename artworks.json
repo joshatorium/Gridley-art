@@ -1554,6 +1554,33 @@
       "title": "Chromatic Peaks",
       "width": 48,
       "gallery": "acrylics",
+      "videos": [
+        {
+          "url": "https://www.instagram.com/reel/CxRSIKQvMYV/",
+          "label": "The first outline \u2014 September 16, 2023",
+          "thumb": "images/chromatic-peaks-reel-1.jpg"
+        },
+        {
+          "url": "https://www.instagram.com/reel/CxUJ8_TrsS3/",
+          "label": "More progress \u2014 September 17, 2023",
+          "thumb": "images/chromatic-peaks-reel-2.jpg"
+        },
+        {
+          "url": "https://www.instagram.com/reel/CxcI03jLwpj/",
+          "label": "More progress \u2014 September 20, 2023",
+          "thumb": "images/chromatic-peaks-reel-3.jpg"
+        },
+        {
+          "url": "https://www.instagram.com/reel/Cxeqx_cr_da/",
+          "label": "Still painting \u2014 September 21, 2023",
+          "thumb": "images/chromatic-peaks-reel-4.jpg"
+        },
+        {
+          "url": "https://www.instagram.com/reel/CxjXKEFP-sQ/",
+          "label": "Nearly finished \u2014 September 23, 2023",
+          "thumb": "images/chromatic-peaks-reel-5.jpg"
+        }
+      ],
       "story": {
         "text": "",
         "commission": true
