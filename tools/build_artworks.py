@@ -672,6 +672,8 @@ def apply_story(w):
 # work sells, remove its line here (and mark it sold in KNOWN_FACTS) so the
 # button goes away on the next rebuild.
 BUY_LINKS = {
+    "chromatic-mirage": "https://buy.stripe.com/4gM28sgCh7BD8Ox6HlbII0P",
+    "crimson-horizons": "https://buy.stripe.com/28E5kEfyd2hj9SB5DhbII0Q",
     "sonic-strokes-a-visual-jazz-experience": "https://buy.stripe.com/6oU4gAadT7BDc0Jd5JbII0M",
     "sonic-strokes-a-visual-jazz-experience-sonny-rollins": "https://buy.stripe.com/bJeeVecm1g89aWFd5JbII0N",
     "sonic-strokes-a-visual-jazz-experience-buddy-rich": "https://buy.stripe.com/6oUbJ2adTe014yh7LpbII0O",
