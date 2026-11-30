@@ -176,8 +176,8 @@ KNOWN_FACTS = {
     "prismatic-peaks": (48, 24, "Acrylic on canvas", "price_to_decide", None, None),
     # Vortex of Wind, the Gnarled Tree — Joshua 2026-11-29: Acrylic on wood
     # panel, 24"x18". Photo is portrait, so width 18, height 24.
-    # Price to decide.
-    "vortex-of-wind-the-gnarled-tree": (18, 24, "Acrylic on wood panel", "price_to_decide", None, None),
+    # Price $2,160 (Joshua, 2026-11-29: all 24x18 and 18x24 acrylics $2,160).
+    "vortex-of-wind-the-gnarled-tree": (18, 24, "Acrylic on wood panel", "available", None, 2160),
     # Monument Valley Majesty — Joshua 2026-11-29: Acrylic on canvas,
     # 12"x12". Photo is square, so width 12, height 12. Price $720 (Joshua,
     # 2026-11-29).
@@ -185,15 +185,29 @@ KNOWN_FACTS = {
     # Natural Wonder — Joshua 2026-11-28: sold the same day it was added.
     # Size and medium not yet given.
     "natural-wonder": (None, None, "Acrylic painting", "sold", None, None),
+    # Gouache — Joshua 2026-11-29: all 8"x10" on illustration board,
+    # $400 each. Photos are landscape, so width 10, height 8.
+    "adventures-sparrow-ziggy-aspen-trees": (10, 8, "Gouache on illustration board", "available", None, 400),
+    "adventures-sparrow-ziggy-cliff-climb": (10, 8, "Gouache on illustration board", "available", None, 400),
+    "adventures-sparrow-ziggy-desert-plains-craigs": (10, 8, "Gouache on illustration board", "available", None, 400),
+    "adventures-sparrow-ziggy-flower-hill-sunset": (10, 8, "Gouache on illustration board", "available", None, 400),
+    "adventures-sparrow-ziggy-horseshoe-bend": (10, 8, "Gouache on illustration board", "available", None, 400),
+    "adventures-sparrow-ziggy-office-hours": (10, 8, "Gouache on illustration board", "available", None, 400),
+    "adventures-sparrow-ziggy-saguaro-nation-forest": (10, 8, "Gouache on illustration board", "available", None, 400),
+    "adventures-sparrow-ziggy-sedona-views": (10, 8, "Gouache on illustration board", "available", None, 400),
+    "grand-tetons": (10, 8, "Gouache on illustration board", "available", None, 400),
+    "lake-side-mountain-range": (10, 8, "Gouache on illustration board", "available", None, 400),
+    "playa-del-carmen": (10, 8, "Gouache on illustration board", "available", None, 400),
+    "red-mountain": (10, 8, "Gouache on illustration board", "available", None, 400),
 }
 
 # The five works first put on the site: id -> (width, height, status, sold_price)
 FIVE = {
-    "companions-journey-to-red-rock": (18, 24, "price_to_decide", None),
-    "prismatic-dixie-mine": (24, 18, "price_to_decide", None),
-    "golden-trail-through-the-desert": (24, 18, "price_to_decide", None),
-    "a-world-awaits": (24, 18, "price_to_decide", None),
-    "palo-verde-pathway": (18, 24, "sold", None),
+    "companions-journey-to-red-rock": (18, 24, "available", None, 2160),
+    "prismatic-dixie-mine": (24, 18, "available", None, 2160),
+    "golden-trail-through-the-desert": (24, 18, "available", None, 2160),
+    "a-world-awaits": (24, 18, "available", None, 2160),
+    "palo-verde-pathway": (18, 24, "sold", None, None),
 }
 
 # Per-work medium for the five, when Joshua has given one (2026-11-29:
@@ -685,7 +699,7 @@ def main():
         if e["slug"] in FIVE:
             # The five: keep their existing entry, move to Acrylics.
             w = dict(old_by_id[e["slug"]])
-            width, height, status, sold = FIVE[e["slug"]]
+            width, height, status, sold, price = FIVE[e["slug"]]
             medium = FIVE_MEDIUM.get(e["slug"], "Acrylic painting")
             w.update({
                 "medium": medium,
@@ -694,6 +708,7 @@ def main():
                 "height": height,
                 "status": status,
                 "sold_price": sold,
+                "price": price,
                 "description": f"Original {medium.lower()} by Joshua Patrick Gridley."
                                + (" Sold." if status == "sold" else ""),
                 "photo_width": e["pixel_width"],
