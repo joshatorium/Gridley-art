@@ -78,6 +78,7 @@ OIL_ORDER = [
 # Tuple: (width, height, medium, status, sold_price, price). Sold works
 # never carry a sold price: sold prices live in Joshua's private records.
 KNOWN_FACTS = {
+    "reflecting-cathedral": (48, 24, "Acrylic on canvas", "available", None, 5760),
     "desert-jewel-bloom-1": (24, 30, "Oil on linen", "sold", None, None),
     "desert-jewel-bloom-2": (24, 30, "Oil on linen", "available", None, 8000),
     "desert-jewel-bloom-3": (24, 30, "Oil on linen", "available", None, 8000),

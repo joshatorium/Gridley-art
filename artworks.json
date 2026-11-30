@@ -1605,6 +1605,22 @@
       }
     },
     {
+      "description": "Original acrylic on canvas by Joshua Patrick Gridley.",
+      "height": 24,
+      "id": "reflecting-cathedral",
+      "image": "images/images/reflecting-cathedral.jpg",
+      "medium": "Acrylic on canvas",
+      "price": 5760,
+      "photo_width": 1920,
+      "photo_height": 960,
+      "shop_url": "https://joshatorium.com",
+      "sold_price": null,
+      "status": "available",
+      "title": "Reflecting Cathedral",
+      "width": 48,
+      "gallery": "acrylics"
+    },
+    {
       "description": "Original gouache on illustration board by Joshua Patrick Gridley.",
       "height": 8,
       "id": "adventures-sparrow-ziggy-office-hours",
