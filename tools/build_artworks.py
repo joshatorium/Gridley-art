@@ -100,8 +100,9 @@ KNOWN_FACTS = {
     "bloom-and-solitude": (24, 18, "Oil on linen", "available", None, 4000),
     "evolving-voyage": (30, 24, "Oil on linen", "available", None, 6500),
     # Welcome to AZ — Joshua 2026-11-29: Oil on linen panel, 24"x18".
-    # Photo is portrait, so width 18, height 24. Price to decide.
-    "welcome-to-az": (18, 24, "Oil on linen panel", "price_to_decide", None, None),
+    # Photo is portrait, so width 18, height 24. Price $23,456 (Joshua,
+    # 2026-11-29).
+    "welcome-to-az": (18, 24, "Oil on linen panel", "available", None, 23456),
     # Superstition at Sunset — Joshua 2026-11-29: Oils on canvas.
     # No size given yet. Price to decide.
     "superstition-at-sunset": (None, None, "Oil on canvas", "price_to_decide", None, None),
