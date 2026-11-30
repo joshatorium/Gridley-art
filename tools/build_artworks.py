@@ -138,9 +138,9 @@ KNOWN_FACTS = {
     "matisse-polaroid": (18, 24, "Acrylic on wood panel", "available", None, 2160),
     # Sonic Strokes jazz series — Joshua 2026-11-29: all 24"x18" acrylic on
     # canvas. Photos are portrait, so width 18, height 24. Prices to decide.
-    "sonic-strokes-a-visual-jazz-experience": (18, 24, "Acrylic on canvas", "price_to_decide", None, None),
-    "sonic-strokes-a-visual-jazz-experience-sonny-rollins": (18, 24, "Acrylic on canvas", "price_to_decide", None, None),
-    "sonic-strokes-a-visual-jazz-experience-buddy-rich": (18, 24, "Acrylic on canvas", "price_to_decide", None, None),
+    "sonic-strokes-a-visual-jazz-experience": (18, 24, "Acrylic on canvas", "available", None, 2160),
+    "sonic-strokes-a-visual-jazz-experience-sonny-rollins": (18, 24, "Acrylic on canvas", "available", None, 2160),
+    "sonic-strokes-a-visual-jazz-experience-buddy-rich": (18, 24, "Acrylic on canvas", "available", None, 2160),
     # Adventures Sparrow Ziggy acrylics — Joshua 2026-11-28: all 16x20
     # acrylic on canvas, $1,600. Photos are landscape, so width 20, height 16.
     "adventures-sparrow-ziggy-saguaro-walk-arizona": (20, 16, "Acrylic on canvas", "sold", None, None),
