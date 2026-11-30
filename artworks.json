@@ -1474,7 +1474,11 @@
       "status": "price_to_decide",
       "title": "Sonic Strokes: A Visual Jazz Experience",
       "width": 18,
-      "gallery": "acrylics"
+      "gallery": "acrylics",
+      "story": {
+        "text": "Since high school, I\u2019ve been captivated by the vivid visual stories hidden within the world of music. The dancing colors, the pulsing imagery \u2014 it\u2019s a passion that\u2019s driven me for years. In these paintings, I\u2019ve poured my heart into translating the energy and essence of music onto the canvas.",
+        "commission": false
+      }
     },
     {
       "description": "Original acrylic on canvas by Joshua Patrick Gridley.",
@@ -1490,7 +1494,11 @@
       "status": "price_to_decide",
       "title": "Sonic Strokes: A Visual Jazz Experience - Sonny Rollins",
       "width": 18,
-      "gallery": "acrylics"
+      "gallery": "acrylics",
+      "story": {
+        "text": "Since high school, I\u2019ve been captivated by the vivid visual stories hidden within the world of music. The dancing colors, the pulsing imagery \u2014 it\u2019s a passion that\u2019s driven me for years. In these paintings, I\u2019ve poured my heart into translating the energy and essence of music onto the canvas.",
+        "commission": false
+      }
     },
     {
       "description": "Original acrylic on canvas by Joshua Patrick Gridley.",
@@ -1506,7 +1514,11 @@
       "status": "price_to_decide",
       "title": "Sonic Strokes: A Visual Jazz Experience - Buddy Rich",
       "width": 18,
-      "gallery": "acrylics"
+      "gallery": "acrylics",
+      "story": {
+        "text": "Since high school, I\u2019ve been captivated by the vivid visual stories hidden within the world of music. The dancing colors, the pulsing imagery \u2014 it\u2019s a passion that\u2019s driven me for years. In these paintings, I\u2019ve poured my heart into translating the energy and essence of music onto the canvas.",
+        "commission": false
+      }
     },
     {
       "description": "Original gouache on illustration board by Joshua Patrick Gridley.",

@@ -601,6 +601,20 @@ STORIES = {
         "text": "An interpretation of the Tool song “Lateralus” — the evolution of self, always trying to reach new levels — inspired by Genesis and God’s creation of everything.",
         "commission": True,
     },
+    # Sonic Strokes jazz series — Joshua 2026-11-29: the same write-up for
+    # all three paintings. ("In this paintings" fixed to "In these paintings".)
+    "sonic-strokes-a-visual-jazz-experience": {
+        "text": "Since high school, I’ve been captivated by the vivid visual stories hidden within the world of music. The dancing colors, the pulsing imagery — it’s a passion that’s driven me for years. In these paintings, I’ve poured my heart into translating the energy and essence of music onto the canvas.",
+        "commission": False,
+    },
+    "sonic-strokes-a-visual-jazz-experience-sonny-rollins": {
+        "text": "Since high school, I’ve been captivated by the vivid visual stories hidden within the world of music. The dancing colors, the pulsing imagery — it’s a passion that’s driven me for years. In these paintings, I’ve poured my heart into translating the energy and essence of music onto the canvas.",
+        "commission": False,
+    },
+    "sonic-strokes-a-visual-jazz-experience-buddy-rich": {
+        "text": "Since high school, I’ve been captivated by the vivid visual stories hidden within the world of music. The dancing colors, the pulsing imagery — it’s a passion that’s driven me for years. In these paintings, I’ve poured my heart into translating the energy and essence of music onto the canvas.",
+        "commission": False,
+    },
 }
 
 
