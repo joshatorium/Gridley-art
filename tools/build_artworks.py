@@ -113,22 +113,22 @@ KNOWN_FACTS = {
     # The Primal Spark — Joshua 2026-11-29: Mixed Media on Cold Press
     # Panel, 20"x16". Photo is portrait, so width 16, height 20.
     # Price to decide.
-    "the-primal-spark": (16, 20, "Mixed Media on Cold Press Panel", "price_to_decide", None, None),
+    "the-primal-spark": (16, 20, "Mixed Media on Cold Press Panel", "available", None, 1500),
     # The Birth of Light — Joshua 2026-11-29: Mixed Media on Cold Press
     # Panel, 20"x16". Photo is portrait, so width 16, height 20.
     # Price to decide.
-    "the-birth-of-light": (16, 20, "Mixed Media on Cold Press Panel", "price_to_decide", None, None),
+    "the-birth-of-light": (16, 20, "Mixed Media on Cold Press Panel", "available", None, 1500),
     # Elemental Awakening — Joshua 2026-11-29: Mixed Media on Cold Press
     # Panel, 20"x16". Photo is portrait, so width 16, height 20.
     # Price to decide.
-    "elemental-awakening": (16, 20, "Mixed Media on Cold Press Panel", "price_to_decide", None, None),
+    "elemental-awakening": (16, 20, "Mixed Media on Cold Press Panel", "available", None, 1500),
     # Lateralus — Joshua 2026-11-29: Oil on linen, 36"x48". Photo is
     # landscape, so width 48, height 36. Commission painting — not for sale,
     # so it shows Sold. No price given.
     "lateralus": (48, 36, "Oil on linen", "sold", None, None),
     # ORL in Crimson — Joshua 2026-11-29: Oil on linen, 24"x18". Photo is
     # portrait, so width 18, height 24. Price to decide.
-    "orl-in-crimson": (18, 24, "Oil on linen", "price_to_decide", None, None),
+    "orl-in-crimson": (18, 24, "Oil on linen", "available", None, 4000),
     # Sunrise Over the Desert — Joshua 2026-11-29: sold. No size, medium,
     # or sold price given.
     "sunrise-over-the-desert": (None, None, "Oil painting", "sold", None, None),
