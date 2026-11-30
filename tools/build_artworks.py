@@ -134,7 +134,7 @@ KNOWN_FACTS = {
     "sunrise-over-the-desert": (None, None, "Oil painting", "sold", None, None),
     # Matisse Polaroid — Joshua 2026-11-29: Acrylic on wood panel, 24"x18",
     # SOLD. Photo is portrait, so width 18, height 24. No sold price given.
-    "matisse-polaroid": (18, 24, "Acrylic on wood panel", "sold", None, None),
+    "matisse-polaroid": (18, 24, "Acrylic on wood panel", "available", None, 2160),
     # Adventures Sparrow Ziggy acrylics — Joshua 2026-11-28: all 16x20
     # acrylic on canvas, $1,600. Photos are landscape, so width 20, height 16.
     "adventures-sparrow-ziggy-saguaro-walk-arizona": (20, 16, "Acrylic on canvas", "sold", None, None),
@@ -168,13 +168,13 @@ KNOWN_FACTS = {
     "desert-dreamscapes-a-cowboys-odyssey": (None, None, "Acrylic painting", "sold", None, None),
     # Multi Colored Red Mountain — Joshua 2026-11-29: Acrylic on canvas,
     # 24"x48". Photo is landscape, so width 48, height 24. Price to decide.
-    "multi-colored-red-mountain": (48, 24, "Acrylic on canvas", "price_to_decide", None, None),
+    "multi-colored-red-mountain": (48, 24, "Acrylic on canvas", "available", None, 5760),
     # Desert Serenity 2 — Joshua 2026-11-29: Acrylic on canvas, 24"x48".
     # Photo is landscape, so width 48, height 24. Price to decide.
-    "desert-serenity-2": (48, 24, "Acrylic on canvas", "price_to_decide", None, None),
+    "desert-serenity-2": (48, 24, "Acrylic on canvas", "available", None, 5760),
     # Prismatic Peaks — Joshua 2026-11-29: Acrylic on canvas, 24"x48".
     # Photo is landscape, so width 48, height 24. Price to decide.
-    "prismatic-peaks": (48, 24, "Acrylic on canvas", "price_to_decide", None, None),
+    "prismatic-peaks": (48, 24, "Acrylic on canvas", "available", None, 5760),
     # Vortex of Wind, the Gnarled Tree — Joshua 2026-11-29: Acrylic on wood
     # panel, 24"x18". Photo is portrait, so width 18, height 24.
     # Price $2,160 (Joshua, 2026-11-29: all 24x18 and 18x24 acrylics $2,160).
@@ -200,6 +200,13 @@ KNOWN_FACTS = {
     "lake-side-mountain-range": (10, 8, "Gouache on illustration board", "available", None, 400),
     "playa-del-carmen": (10, 8, "Gouache on illustration board", "available", None, 400),
     "red-mountain": (10, 8, "Gouache on illustration board", "available", None, 400),
+    # 20x16 acrylics — Joshua 2026-11-29: The Test Before the Breakthrough
+    # and The Architect of Progress are 20"x16" on canvas panel, $1,600;
+    # Prismatic Ascent is 20"x16" acrylic on canvas, $1,600. Photos are
+    # portrait, so width 16, height 20.
+    "the-test-before-the-breakthrough-prismatic-camel-back-mountain": (16, 20, "Acrylic on canvas panel", "available", None, 1600),
+    "the-architect-of-progress-prismatic-arizona-canyon": (16, 20, "Acrylic on canvas panel", "available", None, 1600),
+    "prismatic-ascent": (16, 20, "Acrylic on canvas", "available", None, 1600),
 }
 
 # The five works first put on the site: id -> (width, height, status, sold_price)
