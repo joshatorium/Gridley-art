@@ -679,7 +679,7 @@ BUY_LINKS = {
     "lake-side-mountain-range": "https://buy.stripe.com/8x28wQ0Dj1df4yhd5JbII0z",
     "playa-del-carmen": "https://buy.stripe.com/bJecN63Pvf454yhghVbII0A",
     "red-mountain": "https://buy.stripe.com/cNi7sMdq5aNP3udfdRbII0B",
-    "welcome-to-az": "https://buy.stripe.com/28E00k1Hng890i18PtbII0C",
+    "welcome-to-az": "https://buy.stripe.com/5kQcN6cm1cVX0i16HlbII0L",
 }
 
 
