@@ -1524,6 +1524,58 @@
       }
     },
     {
+      "description": "Original acrylic on canvas by Joshua Patrick Gridley.",
+      "height": 12,
+      "id": "chromatic-mirage",
+      "image": "images/chromatic-mirage.jpg",
+      "medium": "Acrylic on canvas",
+      "price": 720,
+      "photo_width": 1920,
+      "photo_height": 1920,
+      "shop_url": "https://joshatorium.com",
+      "sold_price": null,
+      "status": "available",
+      "title": "Chromatic Mirage",
+      "width": 12,
+      "gallery": "acrylics"
+    },
+    {
+      "description": "Original acrylic on canvas by Joshua Patrick Gridley. Sold.",
+      "height": 24,
+      "id": "chromatic-peaks",
+      "image": "images/chromatic-peaks.jpg",
+      "medium": "Acrylic on canvas",
+      "price": null,
+      "photo_width": 1920,
+      "photo_height": 960,
+      "shop_url": "https://joshatorium.com",
+      "sold_price": null,
+      "status": "sold",
+      "title": "Chromatic Peaks",
+      "width": 48,
+      "gallery": "acrylics",
+      "story": {
+        "text": "",
+        "commission": true
+      }
+    },
+    {
+      "description": "Original acrylic on canvas by Joshua Patrick Gridley.",
+      "height": 12,
+      "id": "crimson-horizons",
+      "image": "images/crimson-horizons.jpg",
+      "medium": "Acrylic on canvas",
+      "price": 720,
+      "photo_width": 1920,
+      "photo_height": 1920,
+      "shop_url": "https://joshatorium.com",
+      "sold_price": null,
+      "status": "available",
+      "title": "Crimson Horizons",
+      "width": 12,
+      "gallery": "acrylics"
+    },
+    {
       "description": "Original gouache on illustration board by Joshua Patrick Gridley.",
       "height": 8,
       "id": "adventures-sparrow-ziggy-office-hours",

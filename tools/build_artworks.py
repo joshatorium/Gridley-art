@@ -141,6 +141,13 @@ KNOWN_FACTS = {
     "sonic-strokes-a-visual-jazz-experience": (18, 24, "Acrylic on canvas", "available", None, 2160),
     "sonic-strokes-a-visual-jazz-experience-sonny-rollins": (18, 24, "Acrylic on canvas", "available", None, 2160),
     "sonic-strokes-a-visual-jazz-experience-buddy-rich": (18, 24, "Acrylic on canvas", "available", None, 2160),
+    # Chromatic trio — Joshua 2026-11-30. Mirage 12"x12" acrylic on canvas
+    # $720; Peaks 24"x48" acrylic on canvas, sold, a commission; Horizons
+    # 12"x12" acrylic on canvas $720. Photos: Mirage and Horizons square,
+    # Peaks landscape (48 wide, 24 high).
+    "chromatic-mirage": (12, 12, "Acrylic on canvas", "available", None, 720),
+    "chromatic-peaks": (48, 24, "Acrylic on canvas", "sold", None, None),
+    "crimson-horizons": (12, 12, "Acrylic on canvas", "available", None, 720),
     # Adventures Sparrow Ziggy acrylics — Joshua 2026-11-28: all 16x20
     # acrylic on canvas, $1,600. Photos are landscape, so width 20, height 16.
     "adventures-sparrow-ziggy-saguaro-walk-arizona": (20, 16, "Acrylic on canvas", "sold", None, None),
@@ -615,6 +622,12 @@ STORIES = {
     "sonic-strokes-a-visual-jazz-experience-buddy-rich": {
         "text": "Since high school, I’ve been captivated by the vivid visual stories hidden within the world of music. The dancing colors, the pulsing imagery — it’s a passion that’s driven me for years. In these paintings, I’ve poured my heart into translating the energy and essence of music onto the canvas.",
         "commission": False,
+    },
+    # Chromatic Peaks — Joshua 2026-11-30: "This was a commission painting.
+    # Note this." No story text given, so only the commission line shows.
+    "chromatic-peaks": {
+        "text": "",
+        "commission": True,
     },
 }
 

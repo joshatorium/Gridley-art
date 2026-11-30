@@ -188,9 +188,19 @@ def _video_facade(w, v):
 def story_section(w):
     """The story behind a painting, in Joshua's own words. Empty when the
     work has no story. A commission story adds a line that the work was a
-    commission and that Joshua takes commissions, with a link to contact."""
+    commission and that Joshua takes commissions, with a link to contact.
+    A commission work with no story text shows only that line, with no
+    "The story" heading."""
     story = w.get("story")
-    if not story or not story.get("text"):
+    if not story:
+        return ""
+    if story.get("commission") and not story.get("text"):
+        return ('<section class="artwork-media" aria-label="About this painting">'
+                "<p>This painting was made as a commission. "
+                "Joshua also takes commissions — "
+                '<a href="contact.html">get in touch</a> to talk about one.</p>'
+                "</section>")
+    if not story.get("text"):
         return ""
     parts = ['<section class="artwork-media" aria-label="The story of this painting">',
              "<h2>The story</h2>",
